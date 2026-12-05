@@ -9,7 +9,7 @@
  *   CLOUDFLARE_API_TOKEN
  *
  * 或者直接用 wrangler:
- *   wrangler r2 object put question-bank/rewrite/Marx_singleChoice.json --file new/rewrite/Marx_singleChoice.json
+ *   wrangler r2 object put question-bank/rewrite/Marx_singleChoice.json --file new/rewrite/Marx_singleChoice.json --remote
  */
 
 const fs = require('fs');
