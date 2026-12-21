@@ -2506,5 +2506,1770 @@
     "collectedAt": "2026-06-01",
     "appearCount": 689,
     "type": "multipleChoice"
+  },
+  {
+    "questionStem": "（）内在贯通、有机统一，凝结着我们党认识世界、改造世界的宝贵经验和重大成果，体现了理论和实际相结合、认识论和方法论相统一的鲜明特色，共同构成了习近平新时代中国特色社会主义思想的科学体系。",
+    "option": [
+      "“十个明确”",
+      "“十三个方面成就”",
+      "“十四个坚持”",
+      "“六个必须坚持”"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713581854720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "习近平新时代中国特色社会主义思想的历史地位体现在（）。",
+    "option": [
+      "当代中国的马克思主义",
+      "二十一世纪的马克思主义",
+      "中华文化和中国精神的时代精华",
+      "实现了马克思主义中国化新的飞跃"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713581854721",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "习近平新时代中国特色社会主义思想，从理论和实践的结合上科学回答了（）等重大时代课题，以崭新的思想内容丰富发展了马克思主义，形成了完整的科学体系。",
+    "option": [
+      "新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义",
+      "建设什么样的国家、怎样建设新时代的国家",
+      "建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国",
+      "建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党"
+    ],
+    "answer": "ACD",
+    "id": "1798736713577660417",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“两个确立”,是党在新时代取得的重大政治成果，对新时代党和国家事业发展、对推进中华民族伟大复兴历史进程具有决定性意义。“两个确立”指的是（）",
+    "option": [
+      "确立习近平同志党中央的核心、全党的核心地位",
+      "确立习近平新时代中国特色社会主义思想的指导地位",
+      "确立全面建设社会主义现代化国家的行动指南",
+      "确立马克思主义在意识形态领域的指导地位"
+    ],
+    "answer": "AB",
+    "id": "1798736713581854722",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新时代坚持和发展中国特色社会主义要一以贯之，必须做到()。",
+    "option": [
+      "全面贯彻党的基本理论、基本路线、基本方略",
+      "统筹推进“五位一体”总体布局和协调推进“四个全面”战略布局",
+      "推动中国特色社会主义不断开拓前进",
+      "放开资本管制，与国际社会全面接轨"
+    ],
+    "answer": "ABC",
+    "id": "1798736713602826240",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党一经诞生，就把（）确立为自己的初心使命。",
+    "option": [
+      "为中国人民谋幸福",
+      "为中华民族谋复兴",
+      "为国家谋富强",
+      "为世界谋大同"
+    ],
+    "answer": "AB",
+    "id": "1798736713598631937",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“五位一体”总体布局包括经济建设、政治建设（）。",
+    "option": [
+      "国防建设",
+      "文化建设",
+      "社会建设",
+      "生态文明建设"
+    ],
+    "answer": "BCD",
+    "id": "1798736713598631936",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国产生了共产党，这是开天辟地的大事变。这()。",
+    "option": [
+      "深刻改变了近代以后中华民族发展的方向和进程",
+      "深刻改变了中国人民和中华民族的前途和命运",
+      "深刻改变了世界发展的趋势和格局",
+      "深刻改变了时代主题"
+    ],
+    "answer": "ABC",
+    "id": "1798736713598631938",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面建成小康社会，强调的不仅是“小康”，而且更重要的也是更难做到的是“全面”，“小康”讲的是发展水平，“全面”讲的是发展的（）。",
+    "option": [
+      "平衡性",
+      "协调性",
+      "开放性",
+      "可持续性"
+    ],
+    "answer": "ABD",
+    "id": "1798736713627992065",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中华民族伟大复兴的“中国梦”本质是（）。",
+    "option": [
+      "国家富强",
+      "民族振兴",
+      "人民幸福",
+      "全面建成小康社会"
+    ],
+    "answer": "ABC",
+    "id": "1798736713623797761",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十大集中概括了中国式现代化的中国特色，包含人口规模最大的现代化、（）。",
+    "option": [
+      "全体人民共同富裕的现代化",
+      "物质文明和精神文明相协调的现代化",
+      "人与自然和谐共生的现代化",
+      "走和平发展道路的现代化"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713623797762",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进中国式现代化需要牢牢把握的重大原则，除了坚持和加强党的全面领导以外，还有（）。",
+    "option": [
+      "坚持中国特色社会主义道路",
+      "坚持以人民为中心的发展思想",
+      "坚持深化改革开放",
+      "坚持发扬斗争精神"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713627992064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "确保党始终总揽全局、协调各方，必须增强“四个意识”、（），自觉维护党中央权威和集中统一领导，自觉在思想上政治上行动上同党中央保持高度一致。",
+    "option": [
+      "坚定“四个自信”",
+      "做到“两个维护”",
+      "中心意识",
+      "看齐意识"
+    ],
+    "answer": "AB",
+    "id": "1798736713644769280",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的领导是全面的，体现在（）。",
+    "option": [
+      "领导对象要全面",
+      "领导内容要全面",
+      "领导过程要全面",
+      "领导方式要全面"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713644769281",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的领导是（），必须必须贯穿到治国理政的方方面面。",
+    "option": [
+      "全面的",
+      "持续的",
+      "系统的",
+      "整体的"
+    ],
+    "answer": "ACD",
+    "id": "1798736713644769282",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持和加强党的全面领导，使党的（）显著增强。",
+    "option": [
+      "政治领导力",
+      "思想引领力",
+      "群众组织力",
+      "社会号召力"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713648963585",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国最大的国情就是中国共产党的领导。这是因为（）",
+    "option": [
+      "中国共产党的领导地位是在历史奋斗中形成的",
+      "中国共产党领导是人民当家作主的可靠保障",
+      "中国共产党领导关系中国特色社会主义的性质、方向和命运",
+      "中国共产党领导是实现中华民族伟大复兴的根本保证"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713648963584",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "从建党的开天辟地，到新中国成立的改天换地，到改革开放的发翻天覆地，再到党的十八大以来党和国家事业取得历史性成就、发生历史性变革，根本原因就在于我们党始终坚守了（）的初心使命。",
+    "option": [
+      "为中国人民谋幸福",
+      "为中华民族谋复兴",
+      "为世界谋大同",
+      "构建人类命运共同体"
+    ],
+    "answer": "AB",
+    "id": "1798736713682518016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人民是我们党的（）。",
+    "option": [
+      "生命之根",
+      "执政之基",
+      "力量之源",
+      "建设之基"
+    ],
+    "answer": "ABC",
+    "id": "1798736713686712320",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "4.共同富裕是全体人民共同富裕，是人民群众物质生活和精神生活都富裕，不是（）",
+    "option": [
+      "少数人的富裕",
+      "整齐划一的平均主义",
+      "所有人都同时富裕",
+      "所有地区同时达到一个富裕水准"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713686712321",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推动全体人民共同富裕的过程，必须是（）",
+    "option": [
+      "人民的物质生活不断提升",
+      "精神世界不断丰富的过程",
+      "按需分配的过程",
+      "不断促进人的全面发展的过程"
+    ],
+    "answer": "ABD",
+    "id": "1798736713686712322",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我们党要做到长期执政，就必须牢记党的（）始终同人民群众想在一起、干在一起，风雨同舟、同甘共苦。",
+    "option": [
+      "根基在人民",
+      "血脉在人民",
+      "力量在人民",
+      "发展在人民"
+    ],
+    "answer": "ABC",
+    "id": "1798736713682518017",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国要前进，就要全面深化改革开放。改革开放是（）。",
+    "option": [
+      "党和人民大踏步赶上时代的重要法宝",
+      "坚持和发展中国特色社会主义的必由之路",
+      "完成新时代目标任务的必然要求",
+      "决定当代中国命运的关键一招"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713699295233",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面深化改革必须牢牢把握总目标，紧紧围绕（）；紧紧围绕建设美丽中国，深化生态文明体制改革；紧紧围绕提高科学执政、民主执政、依法执政水平，深化党的建设制度改革。",
+    "option": [
+      "紧紧围绕使市场在资源配置中起决定性作用和更好发挥政府作用，深化经济体制改革",
+      "紧紧围绕坚持党的领导、人民当家作主、依法治国有机统一，深化政治体制改革",
+      "紧紧围绕建设社会主义核心价值体系、社会主义文化强国，深化文化体制改革",
+      "紧紧围绕更好保障和改善民生、促进社会公平正义，深化社会体制改革"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713707683840",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新时代全面深化改革开放，就其（）来说，是一场深刻的革命。",
+    "option": [
+      "艰巨性",
+      "复杂性",
+      "系统性",
+      "长期性"
+    ],
+    "answer": "ABC",
+    "id": "1798736713703489536",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持全面深化改革开放的正确方向，必须做到（）",
+    "option": [
+      "必须坚持和改善党的全面领导",
+      "坚持和完善中国特色社会主义制度",
+      "坚持以人民为中心，促进社会公平正义、增进人民福祉",
+      "有利于进一步解放思想、进一步解放和发展社会生产力、进一步解放和增强社会活力"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713703489538",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面深化改革开放是一场（）。",
+    "option": [
+      "思想理论的深刻变革",
+      "改革组织方式的深刻变革",
+      "国家制度和治理体系的深刻变革",
+      "人民广泛参与的深刻变革"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713703489537",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "办好中国特色社会主义教育，必须坚持（）。",
+    "option": [
+      "党对教育工作的全面领导",
+      "党的教育方针",
+      "社会主义办学方向",
+      "自由主义办学方向"
+    ],
+    "answer": "ABC",
+    "id": "1798736713405693954",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实施（）战略、（）战略、（）战略，是增强综合国力、满足人民群众美好生活需要的必然要求，是建设教育强国、科技强国、人才强国的重大举措，对于全面建设社会主义现代化国家具有重要战略意义。",
+    "option": [
+      "科教兴国",
+      "人才强国",
+      "创新驱动",
+      "军事强国"
+    ],
+    "answer": "ABC",
+    "id": "1798736713405693952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现高水平科技自立自强是（）。",
+    "option": [
+      "应对风险挑战和维护国家利益的必然选择",
+      "构建新发展格局的内在要求",
+      "推动高质量发展的内在要求",
+      "满足人民美好生活需要的内在要求"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713409888257",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "办好人民满意的教育，（）。",
+    "option": [
+      "大力促进教育公平",
+      "加快建设高质量教育体系",
+      "提升教育服务经济社会发展能力",
+      "坚持深化教育改革创新",
+      "坚持把教师队伍建设作为基础工作"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713409888256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实施创新驱动发展战略，要坚持面向（）、面向（）、面向（）、面向（），以国家战略需求为导向，坚持科技创新和体制机制创新双轮驱动，增强自主创新能力，集聚力量进行原创性引领性科技攻关，坚决打赢关键核心技术攻坚，让创新成为全社会的共同行动。",
+    "option": [
+      "世界科技前沿",
+      "经济主战场",
+      "国家重大需求",
+      "人民生命健康",
+      "“卡脖子”问题"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713405693953",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在人民民主的共同旗帜下，中国共产党与各民主党派（），形成“共产党领导、多党派合作，共产党执政、多党派参政”这一具有鲜明中国特色的新型政党制度。\n\n",
+    "option": [
+      "长期共存",
+      "互相监督",
+      "肝胆相照",
+      "荣辱与共"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713443442688",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全过程人民民主把（）紧密融合在一起，充分彰显了人民的主体地位，彰显了人民民主的真实性。",
+    "option": [
+      "党的主张",
+      "国家意志",
+      "人民意愿",
+      "社会需求"
+    ],
+    "answer": "ABC",
+    "id": "1798736713443442689",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国特色社会主义政治制度是由（ ）等组成的制度体系。     ",
+    "option": [
+      "根本政治制度",
+      "基本政治制度",
+      "重要政治制度",
+      "特殊政治制度"
+    ],
+    "answer": "ABC",
+    "id": "1798736713439248384",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人民行使国家权力的机关是（）。",
+    "option": [
+      "全国人民代表大会",
+      "中央人民政府",
+      "地方各级人民代表大会",
+      "地方各级人民政府"
+    ],
+    "answer": "AC",
+    "id": "1798736713443442690",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人民代表大会制度是坚持（ ）有机统一的根本政治制度安排。",
+    "option": [
+      "党的领导",
+      "全面深化改革",
+      "人民当家作主",
+      "依法治国"
+    ],
+    "answer": "ACD",
+    "id": "1798736713439248385",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "要坚持和完善中国共产党领导的多党合作和政治协商制度，坚持（）有机结合，发挥人民政协作为专门协商机构的作用，加强制度化、规范化、程序化等功能建设。",
+    "option": [
+      "党的领导",
+      "统一战线",
+      "协商民主",
+      "政治参与"
+    ],
+    "answer": "ABC",
+    "id": "1798736713447636993",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "铸牢中华民族共同体意识，就是要引导各族人民牢固树立（）的共同体理念。",
+    "option": [
+      "休戚与共",
+      "荣辱与共",
+      "生死与共",
+      "命运与共"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713447636992",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "关于政治和法治的关系，下列说法正确的是()。",
+    "option": [
+      "法治要脱离政治的影响，才能确保公平正义",
+      "法治当中有政治，没有脱离政治的法治",
+      "政治和法治相互依存，相互作用，密不可分",
+      "党和法的关系是政治和法治关系的集中反映"
+    ],
+    "answer": "BCD",
+    "id": "1798736713472802816",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "要坚持（）相结合，实现法治和德治相辅相成、相得益彰。",
+    "option": [
+      "依法治国",
+      "协同发展",
+      "全面发展",
+      "以德治国"
+    ],
+    "answer": "AD",
+    "id": "1798736713468608514",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）是中国特色社会主义法治体系的根本制度基础，是全面推进依法治国的根本制度保障。",
+    "option": [
+      "中国特色社会主义制度",
+      "党的领导马克思主义指导",
+      "以德治国"
+    ],
+    "answer": "A",
+    "id": "1798736713456025600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面依法治国是（）。",
+    "option": [
+      "国家治理的一场深刻革命，关系党执政兴国，关系人民幸福安康",
+      "完善和发展中国特色社会主义制度、推进国家治理体系和治理能力现代化的重要方面",
+      "坚持和发展中国特色社会主义的本质要求和重要保障",
+      "“四个全面”战略布局之一"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713468608512",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国特色社会主义法治道路的核心要义是()。",
+    "option": [
+      "坚持党的领导",
+      "坚持中国特色社会主义制度",
+      "贯彻中国特色社会主义法治理论",
+      "坚持社会主义根本制度"
+    ],
+    "answer": "ABC",
+    "id": "1798736713468608513",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "走中国特色社会主义法治道路，必须长期坚持以下哪些基本原则。（）",
+    "option": [
+      "坚持中国共产党的领导",
+      "坚持以人民为中心",
+      "坚持法律面前人人平等",
+      "坚持依法治国与以德治国相结合",
+      "从中国实际出发"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713472802817",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持中国特色社会主义文化建设的“二为”方向，“二为”是（）。",
+    "option": [
+      "为中国共产党治国理政服务",
+      "为建设社会主义现代化国家",
+      "为人民服务",
+      "为社会主义服务"
+    ],
+    "answer": "CD",
+    "id": "1798736713497968640",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持马克思主义在意识形态领域指导地位的根本制度，必须（）。",
+    "option": [
+      "牢牢掌握党对意识形态工作领导权",
+      "坚持以立为本、立破并举，提高政治自觉，把意识形态阵地建设和管理工作摆在重要位置",
+      "全面落实意识形态工作责任制，压紧压实做好意识形态工作的政治责任",
+      "要切实把坚持以马克思主义为指导体现到理论武装、舆论引导、思想道德建设、文化文艺等各方面"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713497968641",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持举旗帜、聚民心、育新人、兴文化、展形象。举旗帜，就是要（）。",
+    "option": [
+      "高举马克思主义的旗帜",
+      "高举中国特色社会主义的旗帜",
+      "坚持不懈用习近平新时代中国特色社会主义思想武装全党、教育人民",
+      "高举无产阶级专政的旗帜"
+    ],
+    "answer": "ABC",
+    "id": "1798736713493774337",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚定中国特色社会主义文化自信的底气来自（）。",
+    "option": [
+      "中华优秀传统文化，这是我们坚定文化自信的深厚基础",
+      "马克思主义指导下形成的革命文化和社会主义先进文化。这是我们坚定文化自信的根本所在",
+      "中国特色社会主义的伟大实践。这是我们坚定文化自信的不竭源泉",
+      "世界各国文明的交流互鉴"
+    ],
+    "answer": "ABC",
+    "id": "1798736713489580034",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "必须坚持中国特色社会主义文化发展道路，增强文化自信，必须（）。",
+    "option": [
+      "围绕举旗帜、聚民心、育新人、兴文化、展形象建设社会主义文化强国",
+      "发展面向现代化、面向世界、面向未来的，民族的科学的大众的社会主义文化",
+      "激发全民族文化创新创造活力，增强实现中华民族伟大复兴的精神力量",
+      "以马克思主义为指导，坚守中华文化立场"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713493774336",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "文化繁荣兴盛是（）。",
+    "option": [
+      "实现中华民族伟大复兴的必然要求",
+      "建设社会主义现代化强国的应有之义",
+      "满足人民日益增长的美好生活需要的内在要求",
+      "在世界文化激荡中站稳脚跟的基础"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713489580033",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "增进民生福祉是（）。",
+    "option": [
+      "坚持立党为公、执政为民的本质要求",
+      "社会主义生产的根本目的",
+      "全面建设社会主义现代化国家的应有之义",
+      "社会主义和资本主义的根本区别之一"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713518940161",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在脱贫攻坚战中，稳定实现贫困人口“两不愁三保障”，即（）。",
+    "option": [
+      "不愁吃",
+      "不愁穿",
+      "义务教育",
+      "基本医疗",
+      "住房安全有保障。"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713518940162",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实施就业优先战略,必须（）。",
+    "option": [
+      "健全就业公共服务体系",
+      "完善重点群体就业支持体系",
+      "扩大高校毕业生就业渠道",
+      "稳定农民工等重点群体就业",
+      "加强困难群体就业兜底帮扶"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713523134465",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "()是保障和改善民生的重要方针。",
+    "option": [
+      "尽力而为",
+      "量力而行",
+      "突出重点",
+      "正确把握民生和发展的关系"
+    ],
+    "answer": "AB",
+    "id": "1798736713523134464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对共同但有区别的责任原则的理解，正确的说法是（）。",
+    "option": [
+      "必须充分考虑历史责任、各国国情和生态治理能力",
+      "坚持各尽所能、国家自主决定贡献的制度安排",
+      "必须充分肯定发展中国家应对气候变化所作的贡献，照顾其特殊困难和关切",
+      "发达国家应该主动承担历史责任，为发展中国家提供资金、技术、能力建设等方面支持",
+      "发达国家和发展中国家处于不同发展阶段，但在环境问题上的历史责任相同"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713552494593",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对“绿水青山就是金山银山”的理解，正确的观点是（）。",
+    "option": [
+      "\n这是重要的发展理念",
+      "也是推进现代化建设的重大原则",
+      "阐明了经济发展与生态环境保护之间的关系",
+      "揭示了保护生态环境就是保护生产力、改善生态环境就是发展生产力的道理",
+      "指明了实现发展和保护协同共生的新路径"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713548300289",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "生态文明建设是（）。",
+    "option": [
+      "重大的经济问题",
+      "关系党的使命宗旨的重大政治问题",
+      "关系民生福祉的重大社会问题",
+      "“五位一体”总体布局之一"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713548300288",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现（）是我国向世界作出的庄严承诺，也是一场广泛而深刻的经济社会变革，绝不是轻轻松松就能实现的。",
+    "option": [
+      "碳达峰",
+      "碳中和",
+      "建设美丽世界",
+      "构建人与自然的生命共同体"
+    ],
+    "answer": "AB",
+    "id": "1798736713552494592",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "绿水青山是（）。",
+    "option": [
+      "自然财富",
+      "生态财富",
+      "社会财富",
+      "经济财富"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713544105985",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共建清洁美丽世界，必须（）。",
+    "option": [
+      "坚持以人为本",
+      "坚持多边主义",
+      "坚持共同但有区别的责任原则",
+      "坚持科学治理"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713548300290",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "构建人工智能安全监测预警机制，确保人工智能（）。",
+    "option": [
+      "安全",
+      "可靠",
+      "可控",
+      "高效"
+    ],
+    "answer": "ABC",
+    "id": "1798736713351168001",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持（），建立大安全大应急框架，完善公共安全体系。",
+    "option": [
+      "以人民为中心",
+      "安全第一",
+      "预防为主",
+      "防治结合"
+    ],
+    "answer": "BC",
+    "id": "1798736713355362304",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚决反对一切分列祖国的活动，深入打击（）“三股势力”。",
+    "option": [
+      "原教旨主义",
+      "恐怖主义",
+      "分裂主义",
+      "极端主义"
+    ],
+    "answer": "BCD",
+    "id": "1798736713351168000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加快和统筹各领域安全的新安全格局，推进（），为强国建设、民族复兴提供坚强安全保障。",
+    "option": [
+      "国家安全体系现代化",
+      "国家安全体系和能力现代化",
+      "国家安全能力现代化"
+    ],
+    "answer": "B",
+    "id": "1798736713296642050",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加快涉外法治工作战略布局，健全（）机制。",
+    "option": [
+      "反制裁",
+      "反干涉",
+      "反“长臂管辖”"
+    ],
+    "answer": "ABC",
+    "id": "1798736713351168002",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我们既要高度警惕“黑天鹅”事件，也要防范（）事件。",
+    "option": [
+      "“白天鹅”",
+      "“灰犀牛”",
+      "“黑犀牛”"
+    ],
+    "answer": "B",
+    "id": "1798736713305030657",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "政治安全涉及国家（）和意识形态的稳固，是一个国家最根本的需求。",
+    "option": [
+      "主权",
+      "政权",
+      "制度",
+      "政体"
+    ],
+    "answer": "ABC",
+    "id": "1798736713346973698",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持走好人才自主培养之路，落实（）发展战略，建强新型军事人才培养体系。",
+    "option": [
+      "国家优先",
+      "院校优先",
+      "基层优先"
+    ],
+    "answer": "B",
+    "id": "1798736713313419265",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "围绕新时代建设一支什么样的强大人民军队、怎样建设强大人民军队，形成了（）。",
+    "option": [
+      "新时代治军方略",
+      "习近平强军思想",
+      "中国特色强军思想"
+    ],
+    "answer": "B",
+    "id": "1798736713305030658",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "增强全民国防意识和国防素养，使（）成为全社会的思想共识和自觉行动。",
+    "option": [
+      "关心国防",
+      "热爱国防",
+      "建设国防",
+      "保卫国防"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713363750912",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "必须做到（），永葆人民军队政治本色",
+    "option": [
+      "信念不动摇",
+      "思想不松懈",
+      "斗志不衰退",
+      "作风不涣散"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713359556609",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持一切建设和工作向能打胜仗聚焦，锻造（）的精兵劲旅。",
+    "option": [
+      "召之即来",
+      "来之能战",
+      "战之能胜"
+    ],
+    "answer": "ABC",
+    "id": "1798736713355362305",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "作风优良是保证，关系军队的（）。",
+    "option": [
+      "性质",
+      "宗旨",
+      "本色",
+      "使命"
+    ],
+    "answer": "ABC",
+    "id": "1798736713359556608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "军队最高领导权和指挥权属于（）。",
+    "option": [
+      "党中央",
+      "中央军委",
+      "国务院",
+      "全国人大"
+    ],
+    "answer": "AB",
+    "id": "1798736713359556610",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "当今世界，国家安全面临的风险和挑战明显增多，（）生乱成乱的可能性增大。",
+    "option": [
+      "海峡对面",
+      "区域内",
+      "家门口"
+    ],
+    "answer": "C",
+    "id": "1798736713309224960",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "强大国防为巩固中国共产党和我国（）提供战略支撑。",
+    "option": [
+      "社会主义制度",
+      "中国特色社会主义制度",
+      "人民民主专政"
+    ],
+    "answer": "A",
+    "id": "1798736713309224961",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）是港澳长期繁荣稳定的希望和未来。",
+    "option": [
+      "爱国者",
+      "港澳同胞",
+      "青少年"
+    ],
+    "answer": "C",
+    "id": "1798736713321807872",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持一个中国原则和(),这是统一的政治基础。",
+    "option": [
+      "“九二共识”",
+      "“北京共识”",
+      "“新加坡共识”"
+    ],
+    "answer": "A",
+    "id": "1798736713321807874",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "基本法是根据（）指定的基本法律，规定了在特别行政区实行的制度和政策。",
+    "option": [
+      "宪法",
+      "刑法",
+      "民法典"
+    ],
+    "answer": "A",
+    "id": "1798736713317613569",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "率先实现金门、马祖同福建沿海地区（），推动两岸贸易和台商对大陆投资增长。",
+    "option": [
+      "通水",
+      "通电",
+      "通气",
+      "通桥"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713367945216",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "完善坚决防范和遏制外部势力干预港澳事务和进行（）活动的体制机制。",
+    "option": [
+      "分裂",
+      "颠覆",
+      "渗透",
+      "破坏"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713363750914",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "贯彻“一国两制”方针要坚持两点，一是坚定不移，确保不会变、不动摇；二是（），确保不走样、不变形。",
+    "option": [
+      "全面准确",
+      "全面完善",
+      "准确完备"
+    ],
+    "answer": "A",
+    "id": "1798736713313419266",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "民族复兴、国家统一是（）。",
+    "option": [
+      "大势所趋",
+      "大义所在",
+      "民心所向",
+      "大道至简"
+    ],
+    "answer": "ABC",
+    "id": "1798736713367945217",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "香港、澳门特别行政区，享有高度自治权，包括（）。",
+    "option": [
+      "行政管理权",
+      "立法权",
+      "独立的司法权",
+      "终审权"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713363750913",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）是在一个国家、两种制度、三个关税区、三种货币的条件下建设的国家战略。",
+    "option": [
+      "长三角一体化",
+      "粤港澳大湾区",
+      "京津冀协同发展"
+    ],
+    "answer": "B",
+    "id": "1798736713321807873",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中央授予多少权力，特别行政区就享有多少权力，不存在所谓（）。",
+    "option": [
+      "“多余权力”",
+      "“剩余权力”",
+      "“其他权利”"
+    ],
+    "answer": "B",
+    "id": "1798736713317613568",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推动落实全球闻名倡议，就要坚持文明（）的理念。",
+    "option": [
+      "平等",
+      "互鉴",
+      "对话",
+      "包容"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713380528130",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "反对一切形式的（），人为造成互相隔离甚至隔绝等错误做法。",
+    "option": [
+      "单边主义",
+      "脱钩",
+      "断供",
+      "对抗"
+    ],
+    "answer": "ABC",
+    "id": "1798736713384722432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "当前世界经济复苏步履维艰，（）有增无减。",
+    "option": [
+      "和平赤字",
+      "发展赤字",
+      "安全赤字",
+      "治理赤字"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713367945218",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "维护多边主义，积极做全球治理变革进程的（）。",
+    "option": [
+      "参与者",
+      "推动者",
+      "引领者",
+      "倡导者"
+    ],
+    "answer": "ABC",
+    "id": "1798736713372139521",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国外交始终坚守外交为民宗旨，把（）作为重要职责。",
+    "option": [
+      "为民请命",
+      "为民服务",
+      "为民解忧",
+      "为民牺牲"
+    ],
+    "answer": "BC",
+    "id": "1798736713380528128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国走（），不是权宜之计，更不是外交辞令。",
+    "option": [
+      "和平崛起道路",
+      "优先发展道路",
+      "和平发展道路"
+    ],
+    "answer": "C",
+    "id": "1798736713334390784",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国特色大国外交建立在正确的（）基础之上。",
+    "option": [
+      "历史观",
+      "大局观",
+      "角色观",
+      "发展观"
+    ],
+    "answer": "ABC",
+    "id": "1798736713372139520",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "开创中国特色大国外交新境界，展现出（）的大国气派。",
+    "option": [
+      "守正创新",
+      "和合万邦",
+      "天下大同"
+    ],
+    "answer": "A",
+    "id": "1798736713330196480",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持以（）为底线维护国家主权、安全、发展利益。",
+    "option": [
+      "国家利益",
+      "国家安全",
+      "国家制度"
+    ],
+    "answer": "A",
+    "id": "1798736713326002176",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "建设共同繁荣的世界，就要坚持你好我好大家好的理念，推进（）的经济全球化。",
+    "option": [
+      "开放",
+      "包容",
+      "普惠",
+      "平衡",
+      "共赢"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713380528129",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "提出构建人类命运共同体重大理念，提出“一带一路”倡议，提出（）。",
+    "option": [
+      "全球发展倡议",
+      "全球安全倡议",
+      "全球文明倡议",
+      "全球和平倡议"
+    ],
+    "answer": "ABC",
+    "id": "1798736713376333824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "2013年，习近平提出了共同建设“丝绸之路经济带”和（）的倡议。",
+    "option": [
+      "“海上丝绸之路”",
+      "“21世纪海上丝绸之路”",
+      "“新时代海上丝绸之路”"
+    ],
+    "answer": "B",
+    "id": "1798736713338585090",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "秉持（）理念，构建新型政党关系。",
+    "option": [
+      "求同存异",
+      "相互尊重",
+      "互学互鉴",
+      "协同发展"
+    ],
+    "answer": "ABC",
+    "id": "1798736713376333826",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "构建新型国际关系，就是要秉持（）原则，走出一条对话而不对抗、结伴而不结盟的国与国交往新路。",
+    "option": [
+      "相互尊重",
+      "公平正义",
+      "合作共赢",
+      "区域联合"
+    ],
+    "answer": "ABC",
+    "id": "1798736713376333825",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "成立（），巩固党总揽全局、协调各方的对外工作大协同局面。",
+    "option": [
+      "中央外事工作委员会",
+      "中央外交工作委员会国家外事工作委员",
+      "国家外交工作委员会"
+    ],
+    "answer": "A",
+    "id": "1798736713330196482",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "倡导共商共建共享的全球治理观，坚持真正的（）。",
+    "option": [
+      "双边主义",
+      "多边主义",
+      "全球主义"
+    ],
+    "answer": "B",
+    "id": "1798736713330196481",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "四个自信是指中国特色社会主义（）。",
+    "option": [
+      "道路自信",
+      "理论自信",
+      "制度自信",
+      "文化自信",
+      "旗帜自信"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713388916737",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "健全（）的干部选拔任用体系。",
+    "option": [
+      "以德为先",
+      "任人唯贤",
+      "人事相宜",
+      "德才兼备"
+    ],
+    "answer": "ABC",
+    "id": "1798736713393111040",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党，核心是（），基础在全面，关键在严，要害在治。",
+    "option": [
+      "健全党的领导",
+      "加强党的领导",
+      "深化党的领导"
+    ],
+    "answer": "B",
+    "id": "1798736713342779394",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "法规制度带有（）。",
+    "option": [
+      "根本性",
+      "全局性",
+      "稳定性",
+      "长期性"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713393111041",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新时代好干部的标准是（）。",
+    "option": [
+      "信念坚定",
+      "为民服务",
+      "勤政务实",
+      "敢于担当",
+      "清正廉洁"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736713388916738",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持制度治党、依规治党，就是要靠制度（）。",
+    "option": [
+      "管权",
+      "管事",
+      "管人",
+      "管钱"
+    ],
+    "answer": "ABC",
+    "id": "1798736713393111042",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "有些党员、干部政治信仰出现严重违纪，一些地方和部门（）和奢靡之风盛行，特权思想和特权现象较为严重。",
+    "option": [
+      "形式主义",
+      "官僚主义",
+      "享乐主义",
+      "个人主义"
+    ],
+    "answer": "ABC",
+    "id": "1798736713384722433",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "四个意识是指（）。",
+    "option": [
+      "政治意识",
+      "大局意识",
+      "核心意识",
+      "看齐意识",
+      "团结意识"
+    ],
+    "answer": "ABCD",
+    "id": "1798736713388916736",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "XiIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]
