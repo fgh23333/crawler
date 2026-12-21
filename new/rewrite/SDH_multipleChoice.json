@@ -20,7 +20,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 8000,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "晚年列宁认为，在俄国这样一个文盲占人口多数的国家建设社会主义，需要一场深刻的“文化革命”，具体内容包括：()。",
@@ -37,7 +41,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1319,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "傅立叶认为，理想社会的婚姻制度应该建立在这样一些原则之上：()。",
@@ -54,7 +62,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1194,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "1954年2月召开的中共七届四中全会确定了党在过渡时期的总路线，其基本内容是要逐步实现()。",
@@ -71,7 +83,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1361,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "毛泽东对科学社会主义发展的理论创新主要集中于以下几个基本问题：()",
@@ -88,7 +104,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1286,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "()是伯恩施坦主义在俄国的变种。",
@@ -105,7 +125,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1331,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "社会主义制度基本建立之后，生产资料公有制成为我国基本经济制度，这种公有制的具体形式是：()。",
@@ -122,7 +146,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1109,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "马克思认为：资本的文明面之一是，它榨取劳动者剩余劳动的方式和条件，同以前的奴隶制、农奴制等形式相比，都更有利于()。",
@@ -139,7 +167,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1198,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "晚年列宁提出了改造国家机关的一系列具体措施，其中包括：()。",
@@ -156,7 +188,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1099,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "关于社会主义发展史，正确的说法是（）",
@@ -173,7 +209,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1133,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "西方资本主义的发展经历了（）、（）、（）三个阶段。",
@@ -192,7 +232,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1192,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "“三个代表”重要思想创造性地回答了()的问题，丰富和发展了中国特色社会主义理论体系。",
@@ -209,7 +253,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1300,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "以毛泽东发表的()为主要标志，我们党对怎样建设社会主义有了自己新的重要认识。",
@@ -226,7 +274,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1185,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "非公有制经济是我国社会主义市场经济的重要组成部分，包括：()。",
@@ -243,7 +295,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1180,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "十八大以来，以习近平为主要代表的中国共产党人，深入探索和系统回答了()的问题，深化了对中国特色社会主义的认识。",
@@ -260,7 +316,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1197,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "科学社会主义主要的、直接的理论来源有：()。",
@@ -277,7 +337,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 944,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "1925年前后，对一国建成社会主义的理论持明确否定态度的人是：()。",
@@ -294,7 +358,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1275,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国共产党人的初心使命是：()。",
@@ -311,7 +379,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1012,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "斯大林认为，列宁主义是：()。",
@@ -328,7 +400,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1266,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我国社会主义制度的确立具有十分重大的历史意义，主要表现为：()。",
@@ -345,7 +421,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1126,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "二战后，为了集中各国社会主义的力量，以应对西方资本主义国家的封锁和威胁，在苏联的支持和主导下，先后成立了（）",
@@ -362,7 +442,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1279,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "科学社会主义基本原理中的“两个绝不会”指的是：()",
@@ -379,7 +463,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1319,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义初步回答了在中国这样经济、文化比较落后的国家()等一系列基本问题。",
@@ -396,7 +484,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1154,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "科学发展观创造性地回答了()问题，开拓了马克思主义中国化的新境界。",
@@ -413,7 +505,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1289,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "公有制是我国社会主义经济制度的基础，包括：()。",
@@ -430,7 +526,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1256,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "邓小平南方谈话大大深化了对()问题的认识，标志着邓小平理论的成熟。",
@@ -447,7 +547,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1258,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在19世纪初的空想社会主义者中，反对使用暴力手段实现理想社会的人有：()。",
@@ -464,7 +568,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1148,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我国公有制的主体地位主要体现在：()。",
@@ -481,7 +589,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1072,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在十月革命的影响和激励下，殖民地、半殖民地国家争取民族独立和民族解放的革命运动风起云涌，其中包括：()。",
@@ -498,7 +610,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1466,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "近代中国，压在人民头上的两座大山是：()。",
@@ -515,7 +631,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1207,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "世纪之交，党中央领导全国人民战胜了来自国内和国际、经济社会和自然的多方面挑战，其中包括（）。",
@@ -532,7 +652,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1144,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义的基本观点和主张有（）",
@@ -551,7 +675,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1300,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党在社会主义初级阶段的总路线可概括为“一个中心，两个基本点”，其中，“两个基本点”指的是：()。",
@@ -568,7 +696,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1173,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "《乌托邦》采用的写作方式有（）",
@@ -585,7 +717,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1276,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "欧文认为在未来理想社会中应该消灭的三大差别是：()。",
@@ -602,7 +738,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1134,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义的产生、发展和变化，同时伴随着以下过程：()。",
@@ -619,7 +759,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1339,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "1842—1844年间，马克思和恩格斯在进行科学研究和参加革命实践的过程中，各自完成了以下重大转变：()。",
@@ -636,7 +780,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1351,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "十月革命的历史意义表现为：（）。",
@@ -653,7 +801,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1255,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "马克思、恩格斯晚年特别关注资本主义的新变化，提出了一些新的观点和设想，包括（）",
@@ -670,7 +822,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1305,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "傅立叶认为，人类要最终摆脱一切苦难和折磨，必须具备的条件是：()。",
@@ -687,7 +843,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1352,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "关于科学社会主义的产生，以下说法正确的有（）",
@@ -704,7 +864,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1183,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "近代中国人民反侵略、反压迫的三大斗争是：()。",
@@ -721,7 +885,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1157,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "以下国家和地区中，属于20世纪70年代以来经济获得快速发展，被誉为“亚洲四小龙”的国家和地区是：()。",
@@ -738,7 +906,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1163,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "1978年12月召开的党的十一届三中全会，实现了党的历史上具有深远意义的伟大转折：",
@@ -755,7 +927,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1325,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "近代中国社会的主要矛盾是：()。",
@@ -772,7 +948,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1235,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "从现实的、直接的原因看，苏东剧变的主要原因是：()。",
@@ -789,7 +969,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1265,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "被欧文称为阻碍社会改革的三大障碍的是：()。",
@@ -806,7 +990,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1307,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "马克思、恩格斯给予了高度评价，称他们是“三个伟大的空想社会主义者”和“社会主义创始人”，他们是（）",
@@ -823,7 +1011,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1148,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "二战结束后，社会主义越出苏联一国范围向世界扩展，在亚洲相继走上社会主义道路的国家有：()。",
@@ -840,7 +1032,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1412,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "列宁认为，帝国主义是()的资本主义。",
@@ -857,7 +1053,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1295,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "1956年，毛泽东在《关于无产阶级专政的历史经验》中指出，社会发展总是在不断的矛盾中进行的，社会主义社会仍然有自己的基本矛盾，它们是：()。",
@@ -874,7 +1074,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1403,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "新经济政策的主要内容包括：()。",
@@ -891,7 +1095,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1221,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "科学社会主义的理论体系()",
@@ -908,7 +1116,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1307,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "赫鲁晓夫时期的对苏联的调整和改革在政治领域的表现是：()。",
@@ -925,7 +1137,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1175,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义是()的产物",
@@ -942,7 +1158,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1238,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义的局限性有（）",
@@ -959,7 +1179,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1116,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "从1918年夏天在苏俄开始实施的战时共产主义政策，其内容包括（）",
@@ -976,7 +1200,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1096,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "德国古典哲学家中，对马克思、恩格斯影响非常大的有（）",
@@ -993,7 +1221,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1247,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "《共产党宣言》指出：无产阶级是（）。",
@@ -1010,7 +1242,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1179,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "晚年恩格斯对无产阶级革命的斗争形式问题的基本观点是：()。",
@@ -1027,7 +1263,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1177,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "国际工人协会成立之后所进行的卓有成效的工作包括：()。",
@@ -1044,7 +1284,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1158,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "社会主义从根本上改变了中国人民和中华民族的历史命运，不可逆转地()",
@@ -1061,7 +1305,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1129,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我国新民主主义社会的主要经济成分包括：（）。",
@@ -1078,7 +1326,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1261,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "列宁的建党学说包括（）",
@@ -1095,7 +1347,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1161,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "十月革命胜利之初，为了巩固苏维埃政权，布尔什维克着重进行了以下事项：()。",
@@ -1112,7 +1368,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1115,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "苏联社会主义制度的建立具有重大的历史意义，主要表现在：（）。",
@@ -1129,7 +1389,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1237,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "二战结束后，东欧的8个国家相继建立起人民民主国家，走上了社会主义道路。其中包括()",
@@ -1149,7 +1413,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1306,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "关于《乌托邦》，正确的说法有（）",
@@ -1168,7 +1436,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1233,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义的价值在于：()",
@@ -1185,7 +1457,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1285,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "世界社会主义的发展经历了()的过程。",
@@ -1202,7 +1478,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1365,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "苏联社会主义工业化过程中的一些弊端和问题主要表现在：()。",
@@ -1219,7 +1499,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1337,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "苏联及东欧社会主义国家长期僵化对待社会主义的表现是：()。",
@@ -1236,7 +1520,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1238,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "十月革命是特殊历史条件下的产物，是各种主客观因素综合作用的结果，其中主要起作用的因素有：()。",
@@ -1253,7 +1541,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1271,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "社会主义的涵义，包含着（）几个方面的内容",
@@ -1270,7 +1562,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1274,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "马克思、恩格斯认为，社会主义生产和资本主义生产的根本区别是：()。",
@@ -1287,7 +1583,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1304,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义时期，资本主义生产方式相对比较发达的国家和地区是：()",
@@ -1304,7 +1604,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1195,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "圣西门认为一种理想的社会制度应该实现以下两个目的：()。",
@@ -1321,7 +1625,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1298,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "下列事件中，属于东欧国家改革苏联模式，探索本国特色社会主义道路时期的是：()。",
@@ -1338,7 +1646,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1115,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "标志着无产阶级作为一支独立的政治力量，开始进行有组织的自觉的阶级斗争的政治事件有：()。",
@@ -1355,7 +1667,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1397,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "毛泽东提出的中国社会主义工业化的基本内容包括：()。",
@@ -1372,7 +1688,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1174,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "近代以来，除马克思主义之外曾经在中国思想舞台上你方唱罢我登场的思想流派有：()。",
@@ -1389,7 +1709,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1173,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "科学社会主义的理论基石是：()",
@@ -1406,7 +1730,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1070,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "下列人物中属于18世纪启蒙思想家的有：()。",
@@ -1423,7 +1751,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1157,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "下列关于《资本论》的说法中正确的有：()。",
@@ -1440,7 +1772,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1165,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在社会主义500年历史过程中，主要发生了具有划时代意义的重大变迁有（）",
@@ -1457,7 +1793,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1088,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在《哥达纲领批判》中，马克思()。",
@@ -1474,7 +1814,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1197,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "19世纪末世界资本主义进入帝国主义时代所表现出的新变化是：()。",
@@ -1491,7 +1835,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1044,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "空想社会主义是一种()",
@@ -1508,7 +1856,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1058,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "关于空想社会主义，正确的说法是（）",
@@ -1525,7 +1877,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1284,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "苏东剧变期间，虽然东欧各国发生剧变的方式不同，但目标和结局都是：()。",
@@ -1542,7 +1898,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1187,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "进入（）、贯彻（）、构建（），是由我国经济社会发展的理论逻辑、历史逻辑、现实逻辑决定的，三者紧密关联。",
@@ -1559,7 +1919,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1098,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "资本主义生产方式的确立，必须具备的两个基本条件是：()。",
@@ -1576,7 +1940,11 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1057,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "圣西门把社会权力分为两部分，即（），分别由实业家和学者掌管。",
@@ -1593,6 +1961,10 @@
     "abbreviationSubject": "SDH",
     "collectedAt": "2026-06-01",
     "appearCount": 1136,
-    "type": "multipleChoice"
+    "type": "multipleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   }
 ]

@@ -14,7 +14,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 934,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国共产党人追求的共产主义最高理想，只有在社会主义社会（?）的基础上才能实现。",
@@ -31,7 +35,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1046,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "标志着我国社会主义市场经济发展进入一个新发展阶段的重要论断是()。",
@@ -48,7 +56,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1001,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "深入学习习近平新时代中国特色社会主义思想要抓中的“关键少数”是（）。",
@@ -65,7 +77,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 911,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十年来，我们深入贯彻（）的发展思想，在幼有所育、学有所教、劳有所得、病有所医、老有所养、住有所居、弱有所扶上持续用力，建成世界上规模最大的教育体系、社会保障体系、医疗卫生体系，人民群众获得感、幸福感、安全感更加充实、更有保障、更可持续，共同富裕取得新成效",
@@ -82,7 +98,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 953,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在我国基本制度体系中具有基础性决定性地位的是（）。",
@@ -99,7 +119,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 945,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "摸着石头过河，是（）对中国改革开放方法和策略的一个形象比喻。",
@@ -116,7 +140,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1034,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "站在新时代，我们必须建设的伟大工程是（）。",
@@ -133,7 +161,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 963,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我们党最鲜明的品格，也是我们党最大的优势是（）。",
@@ -150,7 +182,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 943,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "必须坚定文化自信，牢牢把握社会主义先进文化前进方向，围绕（）的使命任务，坚持为人民服务、为社会主义服务，坚持百花齐放、百家争鸣，坚持创造性转化、创新性发展，激发全民族文化创造活力，更好构筑中国精神、中国价值、中国力量。",
@@ -167,7 +203,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1142,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "马克思列宁主义揭示了（?）的规律，它的基本原理是正确的，具有强大的生命力。",
@@ -184,7 +224,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1031,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "健全以国家发展规划为战略导向，以（）为主要手段，就业、产业、投资、消费、区域等政策协同发力的宏观调控制度体系。",
@@ -201,7 +245,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 977,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，经过不懈努力，党找到了（）这一跳出治乱兴衰历史周期率的第二个答案，确保党永远不变质、不变色、不变味。",
@@ -218,7 +266,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 868,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "构建（）新机制，形成主题功能明显、优势互补、高质量发展的区域经济布局。",
@@ -235,7 +287,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 904,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十八届三中全会提出全面深化改革对（）的深刻结论",
@@ -252,7 +308,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 916,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的生命线是（）。",
@@ -269,7 +329,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1082,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "健全基层党组织领导的基层（）机制，在城乡社区治理、基层公共事务和公益事业中广泛实行群众自我管理、自我服务、自我教育、自我监督，拓宽人民群众反映意见和建议的渠道，着力推进基层直接民主制度化、规范化、程序化。",
@@ -286,7 +350,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 895,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平总书记在十九届中共中央政治局第二十九次集体学习时强调，生态环境保护和经济发展是（）和相辅相成的。",
@@ -303,7 +371,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 918,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十八届三中全会提出全面深化改革的客观需要是（）。",
@@ -320,7 +392,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 815,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "加快形成完善的（）体系，全面推进科学立法、严格执法、公正司法、全民守法，推进法治中国建设。",
@@ -337,7 +413,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 932,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "建立健全把（）放在首位、社会效益和经济效益相统一的文化创作生产体制机制。",
@@ -354,7 +434,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 837,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大的主题是：高举中国特色社会主义伟大旗帜，全面贯彻新时代中国特色社会主义思想，弘扬（），自信自强、守正创新，踔厉奋发、勇毅前行，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴而团结奋斗。",
@@ -371,7 +455,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 958,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "2021年4月30日，中共中央政治局展开会议，()是党的光荣传统和独特优势，制定出台了《中国共产党组织工作条例》。",
@@ -388,7 +476,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 763,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "必须践行绿水青山就是金山银山的理念，坚持（）的基本国策，坚持节约优先、保护优先、自然恢复为主的方针，坚定走生产发展、生活富裕、生态良好的文明发展道路，建设美丽中国。",
@@ -405,7 +497,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 929,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面从严治党的治本之策是（）。",
@@ -422,7 +518,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1023,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "江山就是人民，人民就是江山。中国共产党领导人民打江山、守江山，守的是（）。",
@@ -439,7 +539,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 934,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在新时代，党和国家围绕（）重大问题，明细了坚持与发展中国特色社会主义的总任务。",
@@ -456,7 +560,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 798,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "从减贫规模上来看，世界上减贫人口最多的国家（）。",
@@ -473,7 +581,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 663,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "弘扬科学精神和（）精神，加快建设创新型国家，强化国家战略科技力量，健全国家实验室体系，构建社会主义市场经济条件下关键核心技术攻关新型举国体制。",
@@ -490,7 +602,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1093,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "人民民主之所以是全过程民主，最为关键的是（）。",
@@ -507,7 +623,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 990,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "吹响全面深化改革号角的会议是（）。",
@@ -524,7 +644,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 844,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "坚持（）工作格局，坚持一致性和多样性统一，完善照顾同盟者利益政策，做好民族工作和宗教工作，健全党外代表人士队伍建设制度，凝聚港澳同胞、台湾同胞、海外侨胞力量，谋求最大公约数，画出最大同心圆，促进政党关系、民族关系、宗教关系、阶层关系、海内外同胞关系和谐。",
@@ -541,7 +665,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 886,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义进入新时代，我国社会主要矛盾已经转变为（）。",
@@ -558,7 +686,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 870,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平新时代中国特色社会主义思想的历史使命是（）。",
@@ -575,7 +707,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 946,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义制度的显著特征（）。",
@@ -592,7 +728,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 824,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义在国体上实行（）。",
@@ -609,7 +749,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 934,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义有很多特点和特征，其中最重要的本质特征是（）。",
@@ -626,7 +770,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 825,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "顺应时代潮流，适应我国社会主要矛盾变化，统揽伟大斗争、伟大工程、伟大事业、伟大梦想，不断满足人民对美好生活新期待，战胜前进道路上的各种风险挑战，必须在坚持和完善（）、推进（）上下更大功夫。",
@@ -643,7 +791,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 906,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "毛泽东思想是马克思列宁主义在中国的运用和发展，是被实践证明了的关于（?）的正确的理论原则和经验总结，是中国共产党集体智慧的结晶。",
@@ -660,7 +812,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1047,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十年来，我们经过接续奋斗，实现了（）这个中华民族的千年梦想，打赢了人类历史上规模最大的脱贫攻坚战，历史性地解决了绝对贫困问题，为全球减贫事业作出了重大贡献。",
@@ -677,7 +833,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 887,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "必须坚持社会主义基本经济制度，充分发挥市场在资源配置中的决定性作用，更好发挥政府作用，全面贯彻新发展理念，坚持以（）为主线，加快建设现代化经济体系。",
@@ -694,7 +854,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 923,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是实现中华民族伟大复兴的必由之路。",
@@ -711,7 +875,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1020,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "必须完整、准确、全面贯彻新发展理念，坚持社会主义市场经济改革方向，坚持高水平对外开放，加快构建以国内大循环为主体、（??）的新发展格局。",
@@ -728,7 +896,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1093,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平新时代中国特色社会主义思想坚持（）。",
@@ -745,7 +917,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 953,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我们党面临的最威胁是（）。",
@@ -762,7 +938,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 968,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十八大以来，我们党领导人民统筹推进“五位一体”总体布局、协调推进“四个全面”战略布局，推动中国特色社会主义制度更加完善、（）明显提高，为政治稳定、经济发展、文化繁荣、民族团结、人民幸福、社会安宁、国家统一提供了有力保障。",
@@ -779,7 +959,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 965,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十年来，我们深入推进全面从严治党，坚持打铁还须自身硬，提出和落实新时代党的建设总要求，以党的（）统领党的建设各项工作。",
@@ -796,7 +980,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1089,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "(),这是整个世界都在思考的问题，也是当代中国共产党人必须回答的时代之问。",
@@ -813,7 +1001,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 905,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平新时代中国特色社会主义思想的思想主题是（）。",
@@ -830,7 +1022,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 903,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "建立健全关键核心技术攻关的新型举国体制是（）的必然要求。",
@@ -847,7 +1043,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1037,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "满足人民对美好生活的向往，关键要靠（）。",
@@ -864,7 +1064,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 992,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面建设社会主义现代化国家、全面推进中华民族伟大复兴，关键在（）。",
@@ -881,7 +1085,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 912,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "首次用小康来诠释中国式现代化的人是（）。",
@@ -898,7 +1106,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 913,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "构建新发展格局的关键在于（）。",
@@ -915,7 +1127,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1057,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "干部最基本的政治要求是（）。",
@@ -932,7 +1148,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 826,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "进入21世纪以来，世界大变局出现了一些新的变化，世界经济中心加快（）。",
@@ -949,7 +1169,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 939,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的基础性建设是（）。",
@@ -966,7 +1190,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 886,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "《中华人民共和国民法典》颁发时间是（）。",
@@ -983,7 +1211,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 838,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是全面建设社会主义现代化国家的首要任务。",
@@ -1000,7 +1232,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 951,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面建成小康社会提出时间是（）。",
@@ -1017,7 +1253,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1037,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "再次强调“市场在资源配置中起决定作用”的会议是（）。",
@@ -1034,7 +1274,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 882,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）、（）、（），是全面建设社会主义现代化国家的内在要求。",
@@ -1051,7 +1295,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 868,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "完善社会治安防控体系。坚持专群结合、群防群治，提高社会治安（）水平，形成问题联治、工作联动、平安联创的工作机制，提高预测预警预防各类风险能力，增强社会治安防控的整体性、协同性、精准性。",
@@ -1068,7 +1316,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1004,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国化时代化马克思主义的“根脉”是什么？",
@@ -1085,7 +1337,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1149,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "明确将坚持马克思主义在意识形态领导地位确立为我们始终遵循的根本制度的会议是（）。",
@@ -1102,7 +1358,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 946,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，我们党作为世界上最大的马克思主义执政党，要始终赢得人民拥护、巩固长期执政地位，必须时刻保持（）的清醒和坚定。",
@@ -1119,7 +1379,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1094,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "解决台湾问题、实现祖国完全统一，是党矢志不渝的历史任务，是全体中华儿女的共同愿望，是实现中华民族伟大复兴的（）。",
@@ -1136,7 +1400,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 992,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）把习近平新时代中国特色社会主义思想确立为党必须长期坚持的指导思想并庄严地写入党章。",
@@ -1153,7 +1421,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 968,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "决定着我国基本经济制度根本性质和发展方向的是（）。",
@@ -1170,7 +1442,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 907,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "严明党的纪律，首先要（）。",
@@ -1187,7 +1463,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 997,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十年来，我们创立了（），明确坚持和发展中国特色社会主义的基本方略，提出一系列治国理政新理念新思想新战略，实现了马克思主义中国化时代化新的飞跃。",
@@ -1204,7 +1484,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 836,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是具有强大生命力和巨大优越性的制度和治理体系，是能够持续推动拥有近十四亿人口大国进步和发展、确保拥有五千多年文明史的中华民族实现“两个一百年”奋斗目标进而实现伟大复兴的制度和治理体系。",
@@ -1221,7 +1505,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 888,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "道路自信、理论自信、制度自信、文化自信中最基础的是（）。",
@@ -1238,7 +1526,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 929,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，以（）为主线，加强和改进党的民族工作。",
@@ -1255,7 +1547,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 903,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十九大以来的五年，是极不寻常、极不平凡的五年。党中央统筹中华民族伟大复兴战略全局和世界百年未有之大变局，就党和国家事业发展作出重大战略部署，团结带领全党全军全国各族人民有效应对严峻复杂的国际形势和接踵而至的巨大风险挑战，以（）的精神把新时代中国特色社会主义不断推向前进。",
@@ -1272,7 +1568,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 853,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "人民行使国家权力的机关是（）。",
@@ -1289,7 +1589,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1048,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的团结统一首先在于（）。",
@@ -1306,7 +1610,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1095,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是党永葆生机活力、走好新的赶考之路的必由之路。",
@@ -1323,7 +1631,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 892,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十年来，我们确立和坚持（）在意识形态领域指导?地位的根本制度，社会主义核心价值观广泛传播，中华优秀传统文化得到创造性转化、创新性发展，文化事业日益繁荣，网络生态持续向好，意识形态领域形势?发生全局性、根本性转变。",
@@ -1340,7 +1652,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 863,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党和国家监督体系是党在长期执政条件下实现（）的重要制度保障。",
@@ -1357,7 +1673,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 916,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）第一次会议通过的宪法修正案，郑重地把习近平新时代中国特色社会主义思想载入宪法，实现了国家指导思想的与时俱进。",
@@ -1374,7 +1694,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 852,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中央“不忘初心、牢记使命”主题教育领导小组要求，要把学习贯彻全会精神与做好()各项工作紧密结合起来。",
@@ -1391,7 +1715,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 916,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "优化行政区划设置，提高中心城市和城市群综合承载和资源优化配置能力，实行（）管理，形成高效率组织体系。",
@@ -1408,7 +1736,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 955,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "体现着一个国家一个民族的文化理想和精神高度，决定着文化的性质和方向的是（）。",
@@ -1425,7 +1757,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 916,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我国的根本政治制度是（）。",
@@ -1442,7 +1778,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 928,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "进入新发展阶段，促进发展大局的根本支撑是（）。",
@@ -1459,7 +1799,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 939,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，中国坚持在和平共处五项原则基础上同各国发展友好合作，推动构建新型国际关系，深化拓展平等、开放、合作的全球伙伴关系，致力于扩大同各国利益的汇合点。促进大国协调和良性互动，推动构建（）的大国关系格局。",
@@ -1476,7 +1820,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 969,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "制度建设的关键问题是（）。",
@@ -1493,7 +1841,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 961,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国化时代化马克思主义的“魂脉”是什么？",
@@ -1510,7 +1862,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 839,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中央军委实行（）是坚持党对人民军队绝对领导的根本实现形式。",
@@ -1527,7 +1883,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 884,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，十年来，我们统筹发展和安全，明确我国社会主要矛盾是（），并紧紧围绕这个社会主要矛盾推进各项工作，不断丰富和发展人类文明新形态。",
@@ -1544,7 +1904,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 793,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我们党的工作的最高决策者与最终判断者是（）。",
@@ -1561,7 +1925,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 855,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义最本质的特征（）。",
@@ -1578,7 +1946,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1098,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，从现在起，中国共产党的中心任务就是团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，（）中华民族伟大复兴。",
@@ -1595,7 +1967,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 879,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会持续焕发生机活力的根本原因（）。",
@@ -1612,7 +1988,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 880,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面深化改革必须坚持（）。",
@@ -1629,7 +2009,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 983,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是危害党的生命力和战斗力的最大毒瘤，（）是最彻底的自我革命。",
@@ -1646,7 +2030,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 756,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面深化改革的价值取向（）。",
@@ -1663,7 +2051,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 994,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我国社会主义法治建设的一条基本经验是（）。",
@@ -1680,7 +2072,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 965,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（??）是社会主义民主政治的本质属性，是最广泛、最真实、最管用的民主。",
@@ -1697,7 +2093,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1096,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是民族复兴的根基，（）是国家强盛的前提。",
@@ -1714,7 +2114,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 977,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国有坚定的道路自信、理论自信、制度自信、文化自信，其本质是建立在（）。",
@@ -1731,7 +2135,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1063,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化，是全党的一项重大战略任务。必须在（）统一领导下进行，科学谋划、精心组织，远近结合、整体推进，确保本次全会所确定的各项目标任务全面落实到位。",
@@ -1748,7 +2156,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 753,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，拥有（）理论指导是我们党坚定信仰信念、把握历史主动的根本所在。",
@@ -1765,7 +2177,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1048,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的先进性纯洁性基础在于（）。",
@@ -1782,7 +2198,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 970,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "坚持公有制为主体就是坚持（）。",
@@ -1799,7 +2219,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 986,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "当代中国文化区别于其他文化的根本标志是（）。",
@@ -1816,7 +2240,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1058,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "在当代中国（），就是真正坚持与发展科学社会主义。",
@@ -1833,7 +2261,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 902,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面建设小康社会提出时间是（）。",
@@ -1850,7 +2282,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 852,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "()是我们党立党为公、执政为民的本质要求。",
@@ -1867,7 +2303,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 921,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "推动供给侧结构性改革，理解（）是十分主要的。",
@@ -1884,7 +2324,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1011,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，我们要坚持（）在意识形态领域指导地位的根本制度。",
@@ -1901,7 +2345,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 994,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "社会主义法治最根本的保证是（）。",
@@ -1918,7 +2366,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 918,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "建立健全关键核心技术攻关的新型举国体制是（）的现实需要。",
@@ -1935,7 +2387,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1005,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平新时代中国特色社会主义思想，正是在对（）深邃思考与深刻总结，对坚持与发展中国特色社会主义的不懈探索、砥砺前行中创立并不断发展的。",
@@ -1952,7 +2408,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 943,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "人类历史上第一次为群众、为劳动者服务的民主是（）。",
@@ -1969,7 +2429,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 803,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国社会主义民主政治中独特的、独有的和独到的民主形式的是（）。",
@@ -1986,7 +2450,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 932,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "建设中国特色社会主义法治体系、建设社会主义法治国家是坚持和发展中国特色社会主义的（）要求。",
@@ -2003,7 +2471,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 951,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全面从严治党的核心是（）。",
@@ -2020,7 +2492,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 998,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国共产党的政治优势是（）。",
@@ -2037,7 +2513,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 870,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "引领发展的第一动力是（）。",
@@ -2054,7 +2534,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 885,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "健全有利于更充分更高质量就业的促进机制。坚持就业是（）,实施就业优先政策，创造更多就业岗位。",
@@ -2071,7 +2555,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 913,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化的总体目标提出，到我们党成立一百年时，（）。",
@@ -2088,7 +2576,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1042,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "2021年4月30日，中共中央政治局展开会议强调，要贯彻（），构建科学规范、开放包容、运行高效的人才发展治理体系。",
@@ -2105,7 +2597,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 980,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "把握社会发展阶段的“钥匙”（）。",
@@ -2122,7 +2618,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 873,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "《中华人民共和国民法典》在哪届会议上表决通过的（）。",
@@ -2139,7 +2639,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 956,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是坚持和发展中国特色社会主义的必由之路。",
@@ -2156,7 +2660,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 891,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "新时代中国要前进要发展，就要（）。",
@@ -2173,7 +2681,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 974,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "新中国成立七十年来，我们党领导人民创造了世所罕见的（）奇迹和（）奇迹，中华民族迎来了从站起来、富起来到强起来的伟大飞跃。",
@@ -2190,7 +2702,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 945,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平总书记在十九届中共中央政治局第二十九次集体学习时强调,“十四五”时期，我国生态文明建设进入了以（）为重点战略方向的关键期。",
@@ -2207,7 +2723,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 932,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "首届中国国际进出口博览会举办时间（）。",
@@ -2224,7 +2744,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 825,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "推定高质量发展，就是要以（）为统领。",
@@ -2241,7 +2765,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 843,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "新时代“三农”工作总抓手是（）。",
@@ -2258,7 +2786,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 949,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告指出，实践告诉我们，中国共产党为什么能，中国特色社会主义为什么好，归根到底是（）行，是中国化时代化的（）行。",
@@ -2275,7 +2807,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 950,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十九届四中全会，深刻回答了（）这个重大政治问题。",
@@ -2292,7 +2828,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 878,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义根植的文化沃土是（）。",
@@ -2309,7 +2849,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 886,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "健全提高党的执政能力和领导水平制度。坚持民主集中制，完善发展党内民主和实行正确集中的相关制度，提高党（）的能力。",
@@ -2326,7 +2870,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 969,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义制度最大的优势是（）。",
@@ -2343,7 +2891,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 825,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "首届中国国际进出口博览会举办地方（）。",
@@ -2360,7 +2912,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 864,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "事关马克思主义政党和社会主义国家的精神力量和前途命运的根本问题是（）。",
@@ -2377,7 +2933,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 909,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国特色社会主义制度的本质属性是（）。",
@@ -2394,7 +2954,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1028,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "如期实现建军一百年奋斗目标，加快把人民军队建成世界一流军队，是全面建设社会主义现代化国家的（）。",
@@ -2411,7 +2975,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 936,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "我国宪法最显著的特征是（）。",
@@ -2428,7 +2996,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 909,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "全会开创我国改革开放新局面的会议是（）。",
@@ -2445,7 +3017,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 930,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）从来都是治理中国这样的大国必解决的一个重大问题。",
@@ -2462,7 +3038,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 929,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十八大以来，我们加强党对生态文明建设的全面领导，把生态文明建设摆在（）。",
@@ -2479,7 +3059,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 906,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "当前我们要不断推进中国特色社会主义伟大事业、创造新的伟大奇迹，必须始终（）。",
@@ -2496,7 +3080,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1004,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "开启了全面深化改革的会议是（）。",
@@ -2513,7 +3101,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 900,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大提出：从现在起，中国共产党的中心任务就是团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以（）全面推进中华民族伟大复兴。",
@@ -2530,7 +3122,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1063,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "“十四五”时期，要促进经济社会发展全面绿色转型、实现生态环境质量改善（）的关键时期。A\n\nA由量变到质变B由质变到量变C由局部到全面D由片面到辩证",
@@ -2547,7 +3143,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 786,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十九大明确提出党的根本性建设是（）。",
@@ -2564,7 +3164,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 982,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是中国人民创造历史伟业的必由之路。",
@@ -2581,7 +3185,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 869,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "中国式现代化，是（）领导的社会主义现代化，既有各国现代化的共同特征，更有基于自己国情的中国特色。",
@@ -2598,7 +3206,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 800,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "坚持党管干部原则，落实好干部标准，树立正确用人导向，把（）作为干部选拔任用、考核评价的重要依据。",
@@ -2615,7 +3227,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 711,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "“十四五”时期，要促进经济社会发展全面绿色转型、实现生态环境质量改善（）的关键时期。",
@@ -2632,7 +3248,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1070,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "以习近平总书记为核心的党中央立足中华民族伟大复兴战略全局，对当今世界格局做出了新的判断即（）。",
@@ -2649,7 +3269,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 943,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "加强党的政治建设首要任务是（）。",
@@ -2666,7 +3290,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 921,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "2021年4月30日，中共中央政治局展开会议强调要压制地方各级党委和政府责任，实行党政同责，（）、严重管控“非粮化”，对在耕地保护方面有令不行、有禁不止、失职渎职的，要严格追究责任。",
@@ -2683,7 +3311,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 955,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "构建新发展格局的最本质特征是（）。",
@@ -2700,7 +3332,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1056,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "新时代习近平总书记团结带领全党全国人民，把（）摆在治国理政突出位置。",
@@ -2717,7 +3353,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 945,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十八大以来，我国经济转向高质量发展阶段，基于国内外形势的发展变化，我们党提出（）以有效改善供需关系。",
@@ -2734,7 +3374,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 878,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "2021年4月30日，中共中央政治局展开会议强调，要坚持最严格的（），优化调整农村用地布局，确保可以长期利用的耕地总量不再减少。",
@@ -2751,7 +3395,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 994,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "习近平总书记以（），应时代之变迁、立时代之潮头、发时代之先声，提出一系列具有开创性意义的新理念新思想新战略。",
@@ -2768,7 +3416,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 844,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的十八届三中全会提出全面深化改革是（）题中应有之义。",
@@ -2785,7 +3437,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 1020,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大报告的完整题目是高举中国特色社会主义伟大旗帜，（）而团结奋斗。",
@@ -2802,7 +3458,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 956,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "党的二十大提出，要弘扬以伟大建党精神为源头的中国共产党人精神谱系，用好红色资源，深入开展社会主义核心价值观宣传教育，深化爱国主义、集体主义、社会主义教育，着力培养（?）的时代新人。",
@@ -2819,7 +3479,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 990,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "完善政府经济调节、市场监管、社会管理、公共服务、生态环境保护等职能，实行政府（）制度，厘清政府和市场、政府和社会关系。",
@@ -2836,7 +3500,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 984,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是新时代我国发展壮大的必由之路。",
@@ -2853,7 +3521,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 917,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "马克思主义理论区别于其他理论的显著特征是（）。",
@@ -2870,7 +3542,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 874,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "建设社会主义现代化在全面分析形势和任务的基础上，习近平总书记鲜明指出，当前和今后一个时期，我国发展（）。",
@@ -2887,7 +3563,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 856,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "坚持马克思列宁主义的基本原理，走中国人民自愿选择的（）的道路，中国的社会主义事业必将取得最终的胜利。",
@@ -2904,7 +3584,11 @@
     "abbreviationSubject": "XiIntro",
     "collectedAt": "2026-06-01",
     "appearCount": 938,
-    "type": "singleChoice"
+    "type": "singleChoice",
+    "source": "paper",
+    "sources": [
+      "paper"
+    ]
   },
   {
     "questionStem": "（）是近代以来中国人民的共同梦想，是中国共产党矢志不渝的奋斗目标。",
@@ -2920,7 +3604,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的十八大以来,以习近平同志为核心的党中央团结带领全党全国各族人民，坚持以（）全面推进中华民族伟大复兴，在理论和实践上实现一系列创新突破，丰富和发展了人类文明新形态。",
@@ -2936,7 +3624,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是习近平新时代中国特色社会主义思想的主体内容，集中体现了这一思想体系的主要观点和基本精神，构成了这一思想体系的四梁八柱，发挥着统摄作用。",
@@ -2952,7 +3644,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平新时代中国特色社会主义思想是（）的重大成果，是坚持“两个结合”的光辉典范。",
@@ -2968,7 +3664,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "以习近平同志为核心的党中央坚定不移坚持和加强党的全面领导，坚定不移推进全面从严治党，深入推进新时代党的建设新的伟大工程，找到了（）这个跳出治乱兴衰历史周期率的第二个答案。",
@@ -2984,7 +3684,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平新时代中国特色社会主义思想创立的时代背景所指的国际国内“两个大局”，国内大局指（），国际大局指（）。",
@@ -3000,7 +3704,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "马克思主义能不能在实践中发挥作用，关键在于能否把马克思主义基本原理同中国实际和时代特征结合起来，关键在于能否运用其（）解决中国的问题",
@@ -3016,7 +3724,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的二十大提出的（）,是习近平新时代中国特色社会主义思想的世界\n观、方法论和贯穿其中的立场观点方法的重要体现。\n",
@@ -3032,7 +3744,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平总结党百年来的理论创新经验，在强调坚持“第一个结合”的基础上，明确提出把（）的重大命题，这是又一次的思想解放。",
@@ -3048,7 +3764,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的十八大以来，经过科学分析，我们党及时作出我国社会主要矛盾已经转化为（）。",
@@ -3064,7 +3784,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是坚信中国特色社会主义道路是我国实现社会主义现代化创造人民美好生活的必由之路、是实现中华民族伟大复兴的必由之路。",
@@ -3080,7 +3804,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国特色社会主义既坚持了（），又根据时代条件赋予其鲜明的中国特色。",
@@ -3096,7 +3824,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "历史和实践充分证明，只有社会主义才能救中国，只有社会主义才能发展中国。只有()才能实现中华民族伟大复兴。",
@@ -3112,7 +3844,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "一百年来，中国共产党团结带领中国人民进行的一切奋斗、一切牺牲、一切创造，归结起来就是一个主题（）。",
@@ -3128,7 +3864,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "强调党在中国式现代化建设中的领导地位，是因为()",
@@ -3144,7 +3884,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是近代以来中国人民的共同梦想，是中国共产党矢志不渝的奋斗目标。",
@@ -3160,7 +3904,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是强国建设、民族复兴的唯一正确道路。",
@@ -3176,7 +3924,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "()，这是对中国式现代化的定性，是管总、管根本的。",
@@ -3192,7 +3944,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国式现代化是中国共产党领导的社会主义现代化，既有各国现代化的共同特征，更有（）。",
@@ -3208,7 +3964,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国式现代化深深植根于中华优秀传统文化，体现科学社会主义的先进本质，借鉴吸收一切人类优秀文明成果，代表人类文明进步的发展方向，展现了不同于西方现代化模式的新图景，是一种（）。",
@@ -3224,7 +3984,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）这是中国式现代化区别于西方现代化的显著标志。",
@@ -3240,7 +4004,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "只有坚持（），才能更好发挥党和国家的各方面优势，更好推动中国特色社会主义事业不断向前发展。",
@@ -3256,7 +4024,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是党的领导的最高原则，是党保持团结统一和强大战斗力、不断取得胜利的关键所在。",
@@ -3272,7 +4044,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平指出：“一定要认清，中国最大的国情就是（）。什么是中国特色?这就是中国特色。”",
@@ -3288,7 +4064,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的领导是全面的、系统的、整体的，必须坚持()，坚决维护党中央权威和集中统一领导，使党的领导落实到国家治理各领域各方面各环节。",
@@ -3304,7 +4084,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "实践证明，()是我们认识世界、把握规律、追求真理、改造世界的强大思想武器，是我们党和国家必须始终遵循的指导思想。",
@@ -3320,7 +4104,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国特色社会主义制度的最大优势是（）。",
@@ -3336,7 +4124,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国共产党是最高政治领导力量。中国共产党领导是中国特色社会主义最本质的特征，是()。",
@@ -3352,7 +4144,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国创造了经济快速发展和社会长期稳定两大奇迹，这一切都是因为始终（）实现的。",
@@ -3368,7 +4164,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "维护党中央权威和集中统一领导，最关键的是（）",
@@ -3384,7 +4184,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "4.（）是中国共产党的根本政治立场，是我们党区别于其他政党的显著标志。",
@@ -3400,7 +4204,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是中国特色社会主义的本质要求，是中国式现代化的重要特征",
@@ -3416,7 +4224,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是最大的政治，决定事业兴衰成败。",
@@ -3432,7 +4244,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是马克思主义的本质属性和鲜明品格。",
@@ -3448,7 +4264,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "我们党的百年奋斗归根到底就是（），实现国家富强和民族振兴。",
@@ -3464,7 +4284,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平指出：从建党的开天辟地，到新中国成立的改天换地，到改革开放的翻天覆地，再到党的十八大以来党和国家事业取得历史性成就、发生历史性变革，根本原因就在于我们党始终坚守了（）。",
@@ -3480,7 +4304,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是创造历史的真正动力，是历史发展和社会进步的主体力量。",
@@ -3496,7 +4324,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是新时代坚持和发展中国特色社会主义的根本立场，是贯穿党治国理政全部活动的一条红线。",
@@ -3512,7 +4344,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是党的生命线和根本工作路线，是我们党永葆青春活力和战斗力的重要传家宝。",
@@ -3528,7 +4364,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平总书记始终强调人民对美好生活的向往就是我们的奋斗目标。这是因为中国共产党（）",
@@ -3544,7 +4384,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的（）是划时代的，开启了全面深化改革、系统整体设计推进改革的新时代，开创了我国改革开放的全新局面。",
@@ -3560,7 +4404,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "关于全面深化改革总目标的说法正确的是（）。",
@@ -3576,7 +4424,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "()是一个国家制度和制度执行能力的集中体现。两者是一个有机整体，相辅相成，不能单靠其中一个治理国家。",
@@ -3592,7 +4444,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "新时代改革开放是全方位、深层次、根本性的，取得的成就是历史性的、革命性的和（）的。",
@@ -3608,7 +4464,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国将坚持实施更大范围、更宽领域、更深层次对外开放，坚持走中国式现代化道路，建设更高水平（）经济新体制。",
@@ -3624,7 +4484,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是我们党和人民大踏步赶上时代前进步伐的重要法宝，是坚持和发展中国特色社会主义的必由之路，是完成新时代目标任务的必然要求。",
@@ -3640,7 +4504,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "推进国家治理体系和治理能力现代化，必须把中国特色社会主义制度优势转为为（）。",
@@ -3656,7 +4524,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "牢牢把握全面深化改革开放的正确方向，确保改革不改向、变革不变色。其中最核心的是（）",
@@ -3672,7 +4544,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是一国经济的立身之本、财富之源，是构筑未来发展战略优势的重要支撑。",
@@ -3688,7 +4564,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "）是新时代我国经济社会发展的鲜明主题，是全面建设社会主义现代化国家的首要任务。",
@@ -3704,7 +4584,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "构建高水平社会主义市场经济体制，关键是要处理好()。",
@@ -3720,7 +4604,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是发展教育的根本尺度。",
@@ -3736,7 +4624,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "建设（）是中华民族伟大复兴的基础工程。",
@@ -3752,7 +4644,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "人才强国战略，就是要牢固树立（）资源是第一资源的理念，把人才队伍建设提升到国家战略的高度。",
@@ -3768,7 +4664,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "创新驱动发展战略，就是要坚持（）是第一动力，把创新驱动落实到现代化建设整个进程和各个方面。",
@@ -3784,7 +4684,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是民族振兴、社会进步的基石。",
@@ -3800,7 +4704,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "从“小院议事厅”到“板凳民主”，从线下“圆桌会”到线上“议事群”体现的民主形式是（）。",
@@ -3816,7 +4724,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平指出：“我们党自成立之日起就致力于建设（）的新社会，提出了关于未来国家制度的主张，并领导人民为之进行斗争。”",
@@ -3832,7 +4744,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是全人类共同价值，是人类政治文明发展的成果。",
@@ -3848,7 +4764,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "走中国特色社会主义政治发展道路，最根本的是（）。",
@@ -3864,7 +4784,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "我国宪法规定，国家的一切权力属于（）。",
@@ -3880,7 +4804,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "人民民主是社会主义的生命，（）是社会主义民主政治的本质属性。",
@@ -3896,7 +4824,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是我国的根本政治制度，是符合我国国情和实际、体现社会主义国家性质、保证人民当家作主、保障实现中华民族伟大复兴的好制度，是我们党领导人民在人类政治制度史上的伟大创造。",
@@ -3912,7 +4844,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的领导是统一战线最鲜明的特征,（）是统一战线最核心最根本的问题。",
@@ -3928,7 +4864,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "统战工作的本质要求是（），解决的就是人心和力量问题。",
@@ -3944,7 +4884,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "人民民主建立在（）基础之上，体现了社会主义国家的性质，反映了社会主义制度的本质要求，是一种新型的社会主义民主。",
@@ -3960,7 +4904,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是我国各族人民的生命线。",
@@ -3976,7 +4924,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是社会主义民主政治的本质属性,是最广泛、最真实、最管用的民主。",
@@ -3992,7 +4944,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "全面依法治国的唯一正确道路是()。",
@@ -4008,7 +4964,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是国家根本法，是党和人民意志的集中体现，是国家各种制度和法律法规的总依据。",
@@ -4024,7 +4984,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是国家治理体系和治理能力的重要依托。",
@@ -4040,7 +5004,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "全面推进依法治国的总目标是()。",
@@ -4056,7 +5024,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是坚持和发展中国特色社会主义的本质要求和重要保障。",
@@ -4072,7 +5044,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "全面依法治国的总抓手是()。",
@@ -4088,7 +5064,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "全面依法治国最广泛、最深厚的基础是（）。\n",
@@ -4104,7 +5084,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是中国特色社会主义法治之魂，是我们的法治同西方资本主义国家的法治最大的区别。",
@@ -4120,7 +5104,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "我们讲坚持依宪治国、依宪执政，就包括坚持宪法确定的（）地位不动摇。",
@@ -4136,7 +5124,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是社会主义法治最根本的保证。",
@@ -4152,7 +5144,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "建设社会主义文化强国、推动社会主义文化繁荣兴盛，关键在于（）。",
@@ -4168,7 +5164,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "建设中国特色社会主义文化，必须牢牢掌握()。",
@@ -4184,7 +5184,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "建设社会主义文化强国，必须培养高度的（）。",
@@ -4200,7 +5204,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "坚持马克思主义在意识形态领域指导地位的制度是中国特色社会主义制度体系的一项（）。",
@@ -4216,7 +5224,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "()是一个民族赖以维系的精神纽带，是一个国家共同的思想道德基础。",
@@ -4232,7 +5244,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "构建中国特色哲学社会科学，是掌握意识形态工作领导权的内在要求，首要的是()。",
@@ -4248,7 +5264,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "培育和践行社会主义核心价值观，要把()融入社会生活各个方面。",
@@ -4264,7 +5284,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是我们一切工作的出发点和落脚点。",
@@ -4280,7 +5304,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是“国之大者”。",
@@ -4296,7 +5324,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是我们坚持立党为公、执政为民的本质要求。",
@@ -4312,7 +5344,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "基层治理是国家治理的基石，统筹推进乡镇（街道）和城乡社区治理，是实现（）的基础工程。",
@@ -4328,7 +5364,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "(）是政府联系群众的最终一公里。",
@@ -4344,7 +5384,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "(）是最大的民生工程、民心工程、根基工程，是社会稳定的重要保障。",
@@ -4360,7 +5404,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "民生是人民幸福之基、社会和谐之本。带领人民群众创造幸福生活，要顺应人民群众对美好生活的向往，坚持（）的发展思想，以（）为重点，发展各项社会事业。",
@@ -4376,7 +5424,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "坚持以人民为中心的发展思想，在高质量发展中促进共同富裕，正确处理（）的关系，构建初次分配、再分配、三次分配协调配套的基础性制度安排。",
@@ -4392,7 +5444,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "要树立尊重自然、顺应自然、保护自然的生态文明理念，增强（）的意识。",
@@ -4408,7 +5464,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "“天地与我并生，而万物与我为一”的“天人合一”思想，代表着我们祖先对处理（）的关系的重要认识。",
@@ -4424,7 +5484,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是全面建设社会主义现代化国家的重要目标，也是满足人民日益增长的优美生态环境需要的必然要求。",
@@ -4440,7 +5504,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）是工业文明发展到一定阶段的产物。",
@@ -4456,7 +5524,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）提出：“要像保护眼睛一样保护生态环境，像对待生命一样对待生态环境，”",
@@ -4472,7 +5544,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "人因自然而生，人与自然是一种()。",
@@ -4488,7 +5564,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "习近平指出：“（）是最公平的公共产品，是最普惠的民生福祉。”",
@@ -4504,7 +5584,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "我国成为世界上最有安全感的国家之一，（）已成为我国一张靓丽的国家名片。",
@@ -4520,7 +5604,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的（）强调“统筹发展和安全”，并将其写入党章。",
@@ -4536,7 +5624,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "全方位夯实粮食安全根基，牢牢守住（）亿亩耕地红线。",
@@ -4552,7 +5644,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "以促进（）为依托，推动树立共同、综合、合作、可持续的全球安全观。",
@@ -4568,7 +5664,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "坚持党对人民军队的绝对领导，实行党委（支部）统一的集体领导下的（）。",
@@ -4584,7 +5684,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "要完善有关选举制度，确保特别行政区（）牢牢掌握在爱国者手中。",
@@ -4600,7 +5704,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "近几十年来，一大批（）和发展中国家走上发展的快车道，正加速走向现代化。",
@@ -4616,7 +5724,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "中国共产党致力于为中国人民谋幸福、为中华民族谋复兴，同时也致力于为人类谋进步、为世界谋（）。",
@@ -4632,7 +5744,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "要把斗争精神和（）结合起来，不回避矛盾和问题，注重策略方法。",
@@ -4648,7 +5764,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "积极开展（），是中国外交的优良传统和鲜明特色。",
@@ -4664,7 +5784,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "（）关系是当今世界最重要的双边关系之一，其健康稳定发展是国际社会普遍期待。",
@@ -4680,7 +5804,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "党的十八大以来，以习近平同志为核心的党中央把（）纳入“四个全面”战略布局，深入推进新时代的党的建设新的伟大工程。",
@@ -4696,7 +5824,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "发挥党的政治建设的（）作用，必须把准整治方向、站稳政治立场、营造良好政治生态、提高政治能力。",
@@ -4712,7 +5844,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "必须以永远在路上的执着把全面从严治党引向深入，以党的（）引领伟大社会革命。",
@@ -4728,7 +5864,11 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   },
   {
     "questionStem": "旗帜鲜明讲（）是我们党作为马克思主义政党的根本要求。",
@@ -4744,6 +5884,10 @@
     "markFlag": false,
     "abbreviationSubject": "XiIntro",
     "type": "singleChoice",
-    "collectedAt": "2026-12-21"
+    "collectedAt": "2026-12-21",
+    "source": "chapter",
+    "sources": [
+      "chapter"
+    ]
   }
 ]
