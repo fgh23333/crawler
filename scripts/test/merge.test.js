@@ -93,5 +93,26 @@ console.log('[4] 异常输入');
     check('旧数据内部重复 id 去重', dup.merged.length === 1);
 }
 
+// ---- 5. 抓取渠道打标（paper / chapter） ----
+console.log('[5] 抓取渠道打标（paper / chapter）');
+{
+    const oldData = [
+        q('a', { collectedAt: '2026-06-01', appearCount: 10, source: 'paper', sources: ['paper'] }),
+        q('b', { collectedAt: '2026-06-01', appearCount: 5, source: 'paper', sources: ['paper'] }),
+        q('c', { collectedAt: '2026-12-21', source: 'chapter', sources: ['chapter'] }),
+    ];
+    // 章节练习命中了 a（跨渠道重合）与 d（章节独有新题），未命中 b
+    const { merged, added } = mergeById(oldData, [q('a'), q('d')], { today: '2026-12-21', source: 'chapter' });
+    check('新题写入 source=chapter 且 sources=[chapter]', added === 1 && merged[3].source === 'chapter' && JSON.stringify(merged[3].sources) === '["chapter"]');
+    check('旧题跨渠道命中：保留原 source=paper，sources 追加 chapter', merged[0].source === 'paper' && JSON.stringify(merged[0].sources) === '["paper","chapter"]');
+    check('旧题本次未命中：不误加 chapter 渠道', merged[1].source === 'paper' && JSON.stringify(merged[1].sources) === '["paper"]');
+    check('章节旧题未命中保持不变', merged[2].source === 'chapter' && JSON.stringify(merged[2].sources) === '["chapter"]');
+
+    // 反向：模拟卷命中了章节旧题 c，保留原 source=chapter，sources 追加 paper，且重复命中 a 不重复写入 paper
+    const { merged: m2 } = mergeById(merged, [q('a'), q('c')], { today: '2026-12-22', source: 'paper' });
+    check('模拟卷命中章节题：保留原 source=chapter，sources 追加 paper', m2[2].source === 'chapter' && JSON.stringify(m2[2].sources) === '["chapter","paper"]');
+    check('同渠道重复命中不重复写入 sources', JSON.stringify(m2[0].sources) === '["paper","chapter"]');
+}
+
 console.log(failures === 0 ? '\n全部通过' : `\n${failures} 项失败`);
 process.exit(failures === 0 ? 0 : 1);

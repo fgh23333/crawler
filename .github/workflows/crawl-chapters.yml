@@ -1,0 +1,114 @@
+name: Weekly Chapter Practice Crawl
+
+on:
+  # 与 crawl.yml（周一/三/五）错开，每周二/四/六 UTC 02:00（北京时间 10:00）轮转抓取 1 科章节练习，
+  # 避免与模拟卷抓取同时推送 main 冲突，且单科 20-60 分钟稳妥落在 120 分钟上限内。
+  schedule:
+    - cron: '0 2 * * 2'
+    - cron: '0 2 * * 4'
+    - cron: '0 2 * * 6'
+  workflow_dispatch:
+    inputs:
+      subjects:
+        description: '可选：逗号分隔的科目代码（如 Marx,XiIntro），留空则按当天日期轮转抓 1 科'
+        required: false
+        default: ''
+
+env:
+  R2_BUCKET: question-bank
+  STUDENT_NUMS: ${{ secrets.STUDENT_NUMS }}
+
+permissions:
+  contents: write
+
+jobs:
+  crawl-chapters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 海外连通性预检（马院服务器）
+        run: |
+          HOST=222.73.57.153
+          PORT=6571
+          if timeout 8 bash -c "cat < /dev/null > /dev/tcp/$HOST/$PORT" 2>/dev/null; then
+            echo "✅ 马院服务器 $HOST:$PORT 从 runner 可达，继续章节抓取"
+          else
+            echo "::error file=scripts/crawl-chapters.js::马院服务器 $HOST:$PORT 从 runner 不可达，本次跳过章节抓取"
+            exit 1
+          fi
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          # CVE-2026-111497 加固：固定到修复版
+          node-version: '22.23.4'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Pull latest changes before chapter crawl
+        run: git pull --rebase origin main
+
+      - name: Run chapter crawl
+        env:
+          STUDENT_NUMS: ${{ secrets.STUDENT_NUMS }}
+          SUBJECT_FILTER: ${{ inputs.subjects }}
+        run: |
+          if [ -n "$SUBJECT_FILTER" ]; then
+            node scripts/crawl-chapters.js
+          else
+            node scripts/crawl-chapters.js --rotate=1
+          fi
+
+      - name: Commit updated data
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: 自动更新章节练习题库 ${{ github.event_name == 'schedule' && '定时任务' || '手动触发' }}"
+          file_pattern: 'new/** merge/**'
+
+      - name: Setup Wrangler
+        if: success()
+        run: npm install -g wrangler
+
+      - name: Upload rewrite data to R2
+        if: success()
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          for file in new/rewrite/*.json; do
+            filename=$(basename "$file")
+            echo "上传 $filename → R2"
+            wrangler r2 object put "$R2_BUCKET/rewrite/$filename" --file "$file" --remote --content-type "application/json" --cache-control "public, max-age=86400"
+          done
+
+      - name: Upload exam data to R2
+        if: success()
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -d "cura" ] && ls cura/*.json 1>/dev/null 2>&1; then
+            for file in cura/*.json; do
+              filename=$(basename "$file")
+              echo "上传 $filename → R2"
+              wrangler r2 object put "$R2_BUCKET/cura/$filename" --file "$file" --remote --content-type "application/json" --cache-control "public, max-age=86400"
+            done
+          else
+            echo "cura 目录不存在或无 JSON 文件，跳过上传"
+          fi
+
+      - name: Update version manifest
+        if: success()
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          DATE=$(date +%Y-%m-%dT%H:%M:%SZ)
+          echo "{\"version\":\"$DATE\",\"updated\":\"$DATE\"}" > version.json
+          wrangler r2 object put "$R2_BUCKET/version.json" --file version.json --remote --content-type "application/json" --cache-control "public, max-age=300"
+          echo "版本清单已更新: $DATE"

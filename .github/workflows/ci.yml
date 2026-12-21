@@ -25,7 +25,7 @@ jobs:
 
       - name: Syntax check scripts
         run: |
-          for f in scripts/pipeline.js scripts/pipeline-incremental.js scripts/backfill-meta.mjs scripts/restore-from-r2.mjs scripts/lib/*.js scripts/test/*.js; do
+          for f in scripts/pipeline.js scripts/pipeline-incremental.js scripts/crawl-chapters.js scripts/sync-subject-r2.js scripts/backfill-meta.mjs scripts/restore-from-r2.mjs scripts/lib/*.js scripts/test/*.js; do
             node --check "$f"
           done
 

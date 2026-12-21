@@ -315,7 +315,7 @@ async function main() {
             }
         }
 
-        const stampOpts = { countMap, today: new Date().toISOString().split('T')[0] };
+        const stampOpts = { countMap, today: new Date().toISOString().split('T')[0], source: 'paper' };
         const hasOld = Object.keys(oldClassified).length > 0;
         const finalClassified = hasOld ? mergeClassified(oldClassified, classified, stampOpts) : mergeClassified({}, classified, stampOpts);
 

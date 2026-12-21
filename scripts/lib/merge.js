@@ -18,16 +18,40 @@
  * @param {object} [opts]
  * @param {Map<string,number>} [opts.countMap] 本次运行每个 id 的出现次数（去重前统计，跨题型全局）
  * @param {string} [opts.today] 'YYYY-MM-DD'，新题首收日期
+ * @param {string} [opts.source] 本次抓取渠道标识（如 'paper' = 科目模拟卷，'chapter' = 章节练习）
  * 打标语义：
  * - collectedAt = 首次收录日期，一旦写入永不覆盖（旧条目缺字段时补写 today，仅为迁移兜底）
  * - appearCount = 历史累计出现次数；旧条目累加本次次数，新条目取本次次数（至少 1）
+ * - source = 首次收录渠道，一旦写入永不覆盖（便于后续按首收渠道拆分）
+ * - sources = 命中过的全部渠道去重数组（如 ['paper'] / ['chapter'] / ['paper', 'chapter']），仅在本次抓取实际命中该题时并入
  */
+function addSourceTag(item, source, appearedInCurrentRun) {
+    if (!source) return;
+    if (Array.isArray(item.sources)) {
+        item.sources = [...new Set(item.sources.filter(Boolean))];
+    } else if (item.source) {
+        item.sources = [item.source];
+    }
+    if (appearedInCurrentRun) {
+        if (!item.source) item.source = source;
+        if (!Array.isArray(item.sources)) item.sources = [item.source];
+        if (!item.sources.includes(source)) item.sources.push(source);
+    }
+}
+
 function mergeById(oldData, newData, opts = {}) {
     const oldArr = Array.isArray(oldData) ? oldData : [];
     const newArr = Array.isArray(newData) ? newData : [];
-    const { countMap, today } = opts;
+    const { countMap, today, source } = opts;
     const runCount = (id) => (countMap ? (countMap.get(String(id)) || 0) : 0);
-    const stamp = opts.stamp !== false && (today || countMap); // 未传打标参数则完全不改对象
+    const stamp = opts.stamp !== false && Boolean(today || countMap || source); // 未传打标参数则完全不改对象
+
+    const newIdSet = new Set();
+    if (stamp && source) {
+        for (const item of newArr) {
+            if (item && item.id) newIdSet.add(String(item.id));
+        }
+    }
 
     const seenIds = new Set();
     const merged = [];
@@ -47,6 +71,9 @@ function mergeById(oldData, newData, opts = {}) {
                     item.appearCount = (Number(item.appearCount) || 0) + add;
                 }
             }
+            if (source) {
+                addSourceTag(item, source, newIdSet.has(String(item.id)));
+            }
         }
         merged.push(item);
     }
@@ -57,9 +84,10 @@ function mergeById(oldData, newData, opts = {}) {
         if (!item || !item.id) { droppedNoId++; continue; }
         if (seenIds.has(item.id)) continue;
         seenIds.add(item.id);
-        if (stamp && today) {
-            item.collectedAt = today;            // 首次收录
+        if (stamp) {
+            if (today) item.collectedAt = today;            // 首次收录
             if (countMap) item.appearCount = runCount(item.id) || 1;
+            if (source) addSourceTag(item, source, true);
         }
         merged.push(item);
         added++;

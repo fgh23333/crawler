@@ -14,6 +14,7 @@ const axios = require('axios');
 const fs = require('fs');
 const path = require('path');
 const { mergeById } = require('./lib/merge');
+const { rotateSubjects } = require('./lib/rotation');
 const { createAccountPool } = require('./lib/accountPool');
 const { classifyTopicList } = require('./lib/chapterClassify');
 
@@ -43,6 +44,8 @@ const SUBJECT_ID_TO_CODE = {
   '1798740810791911424': 'CCPH',
 };
 
+const SUBJECT_ORDER = ['XiIntro', 'Marx', 'MaoIntro', 'Political', 'CMH', 'NCH', 'SDH', 'ORH', 'CCPH'];
+
 const SMALL_SUBJECTS = new Set(['NCH', 'ORH', 'CCPH', 'SDH']);
 const BIG_COUNT = [20, 15, 15, 10];
 const SMALL_COUNT = [15, 15, 15, 5];
@@ -70,6 +73,11 @@ const dateArg = argv.find((a) => a.startsWith('--date='));
 const TODAY = dateArg
   ? dateArg.split('=')[1]
   : new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+
+const rotateArg = argv.find((a) => a === '--rotate' || a.startsWith('--rotate='));
+const ROTATE_COUNT = rotateArg
+  ? Math.max(1, Number(rotateArg.includes('=') ? rotateArg.split('=')[1] : 1) || 1)
+  : 0;
 
 const posFilters = argv.filter((a) => !a.startsWith('--')).map((s) => s.trim().toLowerCase()).filter(Boolean);
 const envFilters = (process.env.SUBJECT_FILTER || '')
@@ -336,16 +344,16 @@ function mergeAndSaveSubject(code, topicsArray, today) {
   };
 
   const classified = classifyTopicList(topicsArray, code);
-  // 不传 countMap，确保旧题的 appearCount 与 collectedAt 原样保留
+  // 不传 countMap，确保旧题的 appearCount 与 collectedAt 原样保留；打标章节练习渠道 'chapter'
   const mergedResult = {};
   const addedByType = {};
   for (const type of TYPES) {
-    const { merged, added } = mergeById(oldData[type], classified[type], { today });
+    const { merged, added } = mergeById(oldData[type], classified[type], { today, source: 'chapter' });
     mergedResult[type] = merged;
     addedByType[type] = added;
   }
 
-  const { merged: mergedSubBase } = mergeById(oldData.subject, classified.subject, { today });
+  const { merged: mergedSubBase } = mergeById(oldData.subject, classified.subject, { today, source: 'chapter' });
   // 保证 subject 为 4 个分题型文件的严格并集，杜绝任何漏题漂移
   const subSeen = new Set(mergedSubBase.map((q) => String(q.id)));
   const mergedSubject = [...mergedSubBase];
@@ -381,10 +389,16 @@ async function main() {
   log('Start', `章节练习抓取启动 | date=${TODAY} | concurrency=${CONCURRENCY} | maxDraws=${MAX_CHAPTER_DRAWS} | minNoNew=${MIN_NO_NEW_STOP}`);
 
   const allSubjects = await fetchSubjectList();
-  const targetSubjects = allSubjects
+  let targetSubjects = allSubjects
     .map((s) => ({ ...s, code: SUBJECT_ID_TO_CODE[s.value] }))
     .filter((s) => s.code)
+    .sort((a, b) => SUBJECT_ORDER.indexOf(a.code) - SUBJECT_ORDER.indexOf(b.code))
     .filter((s) => FILTERS.length === 0 || FILTERS.includes(s.code.toLowerCase()));
+
+  if (FILTERS.length === 0 && ROTATE_COUNT > 0) {
+    targetSubjects = rotateSubjects(targetSubjects, TODAY).slice(0, ROTATE_COUNT);
+    log('Rotate', `按日期 ${TODAY} 轮转选取 ${targetSubjects.length} 科: ${targetSubjects.map((s) => s.code).join(', ')}`);
+  }
 
   if (targetSubjects.length === 0) {
     console.error(`未匹配到目标科目: ${FILTERS.join(', ')}`);

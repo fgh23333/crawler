@@ -417,10 +417,10 @@ function merge() {
         }
     }
 
-    // Pass 2: 合并写出（旧条目全保留、顺序不变，仅追加新 id；同时打标 collectedAt/appearCount）
+    // Pass 2: 合并写出（旧条目全保留、顺序不变，仅追加新 id；同时打标 collectedAt/appearCount/source）
     for (const p of plans) {
         const outputFilePath = path.join(DIR.merge, p.fileName);
-        const stampOpts = { countMap: p.countMap, today };
+        const stampOpts = { countMap: p.countMap, today, source: 'paper' };
 
         if (p.newData === null) {
             // 新数据中不存在该文件，如果旧数据有则直接复制
