@@ -3535,5 +3535,101 @@
     "collectedAt": "2026-06-01",
     "appearCount": 554,
     "type": "multipleChoice"
+  },
+  {
+    "questionStem": "完善青年创新人才机制，更好保障青年科技人员待遇。",
+    "option": [
+      "发现",
+      "选拔",
+      "淘汰",
+      "培养"
+    ],
+    "answer": "ABD",
+    "id": "1871089717873737728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "二十届三中全会《决定》指出，强化国家安全工作协调机制，完善国家安全____。",
+    "option": [
+      "法治体系",
+      "战略体系",
+      "政策体系",
+      "风险监测预警体系"
+    ],
+    "answer": "ABCD",
+    "id": "1871089717823406080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "完善培育和践行社会主义核心价值观制度机制，改进创新____工作机制。",
+    "option": [
+      "文明培育",
+      "文明实践",
+      "文明创建",
+      "文明推进"
+    ],
+    "answer": "ABC",
+    "id": "1871089717584330752",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持和发展新时代“枫桥经验”，健全党组织领导的____相结合的城乡基层治理体系，",
+    "option": [
+      "自治",
+      "善治",
+      "法治",
+      "德治"
+    ],
+    "answer": "ACD",
+    "id": "1871089717626273792",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "优化英模人物宣传学习机制，创新爱国主义教育和各类群众性主题活动组织机制，推动全社会____。",
+    "option": [
+      "崇尚英雄",
+      "缅怀先烈",
+      "争做先锋",
+      "质疑英模"
+    ],
+    "answer": "ABC",
+    "id": "1871089717533999104",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "必须全面贯彻实施宪法，维护宪法权威，协同推进____各环节改革，健全法律面前人人平等保障机制，",
+    "option": [
+      "立法",
+      "执法",
+      "司法",
+      "守法"
+    ],
+    "answer": "ABCD",
+    "id": "1871089717387198464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]

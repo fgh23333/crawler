@@ -4503,5 +4503,21 @@
     "collectedAt": "2026-06-01",
     "appearCount": 453,
     "type": "singleChoice"
+  },
+  {
+    "questionStem": "深化立法领域改革。完善以____为核心的中国特色社会主义法律体系，",
+    "option": [
+      "宪法",
+      "民法",
+      "刑法",
+      "商法"
+    ],
+    "answer": "A",
+    "id": "1871089717324283904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Political",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]
