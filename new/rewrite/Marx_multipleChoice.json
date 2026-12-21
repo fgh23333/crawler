@@ -1528,5 +1528,1118 @@
     "collectedAt": "2026-06-01",
     "appearCount": 1352,
     "type": "multipleChoice"
+  },
+  {
+    "questionStem": "理论联系实际是学习马克思主义的根本方法。坚持理论联系实际必须反对的错误倾向有",
+    "option": [
+      "经验主义",
+      "相对主义",
+      "教条主义",
+      "折衷主义"
+    ],
+    "answer": "AC",
+    "id": "1798736710058639360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东指出：“马克思主义一定要向前发展，要随着实践的发展而发展，不能停滞不前。停止了，老是那一套，它就没有生命了。”这说明",
+    "option": [
+      "马克思主义是开放的、发展的、与时俱进的理论体系",
+      "理论的方案需要通过实际经验的大量积累才臻于完善",
+      "坚持马克思主义就必须坚持马克思作出的一切论断",
+      "在实践基础上的创新是马克思主义的重要特征"
+    ],
+    "answer": "ABD",
+    "id": "1798736710054445057",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1848年2月，马克思恩格斯为世界上第一个无产阶级政党所写的党纲的发表标志着科学社会主义的诞生。第一个无产阶级政党和党纲的名称分别是",
+    "option": [
+      "正义者同盟",
+      "共产主义者同盟",
+      "《共产党宣言》",
+      "《共产主义原理》"
+    ],
+    "answer": "BC",
+    "id": "1798736710054445056",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义",
+    "option": [
+      "是不断发展的科学理论体系",
+      "虽然诞生于19世纪的产物，但没有停留于19世纪",
+      "虽然产生于欧洲，却跨越欧洲影响了全世界",
+      "对于不断发展着的今天已经难以适应了"
+    ],
+    "answer": "ABC",
+    "id": "1798736710050250753",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "学习马克思主义理论，必须要分清哪些是",
+    "option": [
+      "必须长期坚持的马克思主义基本原理",
+      "需要结合新的实际加以丰富发展的理论判断",
+      "必须破除的对马克思主义错误的、教条式的理解",
+      "必须澄清的附加在马克思主义名下的错误观点"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710050250754",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“沉舟侧畔千帆过，病树前头万木春。”辩证法认为发展的实质是新事物的产生和旧事物的灭亡、新生事物必然取代旧事物，从根本上说，是因为",
+    "option": [
+      "新生事物产生于旧事物之后，是新出现的事物",
+      "新生事物具有新的结构和功能，能适应已经变化了的环境和条件",
+      "新生事物是对旧事物的扬弃，并添加了旧事物所不能容纳的新内容",
+      "在社会历史领域内，新生事物符合广大人民群众的根本利益和要求"
+    ],
+    "answer": "BCD",
+    "id": "1798736710285131776",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "据媒体报道，美国哥伦比亚大学的社会学家利用互联网技术做了一次实验，证明只要通过“电子邮件的6次信息接力”，一个人就可以同世界上任何一个陌生人联系上。这表明",
+    "option": [
+      "世界是普遍联系的统一整体",
+      "事物之间的联系都是人为的",
+      "世界的普遍联系是通过“中介”实现的",
+      "信息是世界普遍联系的基础"
+    ],
+    "answer": "AC",
+    "id": "1798736710293520384",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "2008年由美国次贷危机引发的金融危机迅速在全球蔓延，在危机面前，人们应该积极主动应对，化危为机。下列名言中符合意识能动性原理的是",
+    "option": [
+      "信心比黄金更重要",
+      "我们唯一恐惧的就是恐惧本身",
+      "问题与解决问题的方法是同时产生的",
+      "事不避难，知难不难"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710285131777",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "恩格斯说：“当我们深思熟虑地考察自然界或人类历史或我们自己的精神活动的时候，首先呈现在我们眼前的，是一幅由种种联系和相互作用无穷无尽地交织起来的画面。”这段话所包含的哲理是",
+    "option": [
+      "联系是客观世界的固有本性",
+      "联系既是普遍的又是复杂多样的",
+      "世界的普遍联系是世界物质统一性的内在体现",
+      "联系的观点是唯物辩证法的基本观点和总特征之一"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710289326081",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "德国哲学家康德认为，外部世界是杂乱无章的，是人的感性直观形式给外部世界以时间和空间的联系，人的先验的知性形式给外部世界以因果性等联系。这种观点",
+    "option": [
+      "承认事物间存在着联系",
+      "否认了事物间存在着联系",
+      "否认了事物联系的客观性",
+      "强调了事物间的联系是主观联系"
+    ],
+    "answer": "ACD",
+    "id": "1798736710289326080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "下列哪些说法是对矛盾特殊性原理的具体运用",
+    "option": [
+      "对症下药，量体裁衣",
+      "因事制宜，因地制宜",
+      "已所不欲，勿施于人",
+      "塞翁失马，焉知非福"
+    ],
+    "answer": "AB",
+    "id": "1798736710293520385",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "恩格斯说，“我们现在不仅能够指出自然界中各个领域内的过程之间的联系，而且总的说来也能指出各个领域之间的联系了，这样，我们就能够依靠经验自然科学本身所提供的事实，以近乎系统的形式描绘出一幅自然界联系的清晰图画。”这段话包含的哲理是",
+    "option": [
+      "联系的普遍性造成了事物普遍地以系统的形态存在着",
+      "系统由相互联系、相互作用的若干要素组成",
+      "系统具有层次性",
+      "系统具有整体性"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710289326082",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“跟着感觉走”，在本质上是",
+    "option": [
+      "唯心主义经验论的观点",
+      "唯物主义反映论的观点",
+      "唯理论观点",
+      "反理性主义观点"
+    ],
+    "answer": "AD",
+    "id": "1798736710335463425",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实践的基本特征具体表现在",
+    "option": [
+      "实践是物质性的客观活动",
+      "实践是处理人与自然之间关系的活动",
+      "实践是自觉的能动的活动",
+      "实践是处理人与人之间社会关系的活动",
+      "实践是社会的历史的活动"
+    ],
+    "answer": "ACE",
+    "id": "1798736710327074816",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思说:“批判的武器当然不能代替武器的批判，物质力量只能用物质力量来摧毁；但是理论一经掌握群众，也会变成物质力量。”这段话体现的哲学思想是",
+    "option": [
+      "理论就是巨大的物质力量",
+      "理论对实践有指导作用",
+      "理论不能代替实践",
+      "理论可以决定一切"
+    ],
+    "answer": "BC",
+    "id": "1798736710331269120",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "价值的特性是",
+    "option": [
+      "客观性",
+      "主体性",
+      "社会历史性",
+      "多维性"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710339657729",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "下列观点中包含实践对认识的决定作用原理的是",
+    "option": [
+      "没有调查就没有发言权",
+      "百闻不如一见，百见不如一干",
+      "不登高山，不知天之高也；不临深溪，不知地之厚也",
+      "机遇偏爱有准备的头脑"
+    ],
+    "answer": "ABC",
+    "id": "1798736710335463424",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "下列各项属于实践的基本形式的有",
+    "option": [
+      "生产实践",
+      "教育实践",
+      "医疗实践",
+      "科学实验",
+      "处理社会关系的实践"
+    ],
+    "answer": "ADE",
+    "id": "1798736710322880514",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "认识世界和改造世界是人类创造历史的两种基本活动。认识活动的任务",
+    "option": [
+      "不仅在于解释世界，更重要的在于为改造世界",
+      "实现主观与客观的统一",
+      "实现认识与实践的统一",
+      "将认识世界和改造世界密切结合起来"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710343852033",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "基因编辑是应对遗传性疾病的一种潜在治疗办法，但其技术运用极具争议，这不仅是因为基因的变化会传给后代并最终有可能影响整个基因库，而且更重要的是基因编辑会产生长远而深刻的社会影响，可能衍生出一系列棘手的伦理、法律和安全难题，正因如此，许多国家对人类基因编辑技术制定了相应的伦理、法律规范。人类严格控制基因编辑行为的原因在于",
+    "option": [
+      "人的实践活动要遵循真理尺度与价值尺度的统一",
+      "基因编辑技术可能突破人类的伦理道德底线",
+      "科学技术有时表现为异己的、敌对的力量",
+      "人的实践活动是合规律性与合目的性的统一"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710343852032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "真理的绝对性与相对性的关系表现在",
+    "option": [
+      "两者是彼此孤立的并存着的两种不同的真理",
+      "两者是二者相互包含的",
+      "真理的发展是由相对向绝对不断转化的无限过程",
+      "两者是相互依存的"
+    ],
+    "answer": "BCD",
+    "id": "1798736710339657728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对同一句格言，年轻人所理解的意义，总没有饱经风霜的老年人所理解的广泛和深刻。这一哲学观点在认识论上说明了",
+    "option": [
+      "认识起源于经验",
+      "在经验的积累中加深认识",
+      "认识的深刻性与经验的多少在一定意义上成正比例",
+      "老年人的认识在一切方面超过青年人的认识"
+    ],
+    "answer": "ABC",
+    "id": "1798736710335463426",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "形而上学唯物主义认识论是直观反映论，这是由于它",
+    "option": [
+      "离开实践考察认识问题",
+      "背弃了物质第一性、意识第二性的原则",
+      "否认思维和存在具有同一性",
+      "不了解认识的辩证本性，离开辩证法来考察认识问题"
+    ],
+    "answer": "AD",
+    "id": "1798736710331269121",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“实践、认识、再实践、再认识，这种形式，循环往复以至无穷，而实践和认识的每一循环的内容，都比较地进到高一级的程度。这就是辩证唯物论的全部认识论”。这个论断揭示了",
+    "option": [
+      "认识对实践的依赖关系",
+      "认识是一个辩证的无限发展过程",
+      "主观与客观、理论与实践的具体的历史的统一",
+      "马克思主义认识论是能动的革命的反映论",
+      "认识过程的总的规律"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736710348046336",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“实事求是”包含着丰富的哲学思想，它体现着",
+    "option": [
+      "主观和客观的统一",
+      "认识和实践的统一",
+      "唯物主义和辩证法的统一",
+      "自由和必然的统一",
+      "尊重客观规律和发挥主观能动性的统一"
+    ],
+    "answer": "ABCDE",
+    "id": "1798736710348046337",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "割裂感性认识和理性认识的统一，会导致",
+    "option": [
+      "经验主义",
+      "不可知论",
+      "教条主义",
+      "诡辩论"
+    ],
+    "answer": "AC",
+    "id": "1798736710327074817",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "物质生活资料的生产方式是人类社会存在和发展的基础。这是因为",
+    "option": [
+      "生产方式是生活资料的谋得方式",
+      "生产方式是全部社会关系的总和",
+      "生产方式决定整个社会的面貌",
+      "生产方式决定社会制度的性质",
+      "生产方式决定社会制度的更替"
+    ],
+    "answer": "ACDE",
+    "id": "1798736710385795072",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义的社会形态理论指出",
+    "option": [
+      "社会形态是具体的、历史的",
+      "社会形态是有机的统一整体",
+      "社会形态是永恒的不变的",
+      "社会形态是超社会的、超历史的",
+      "社会形态是由偶然因素所决定的"
+    ],
+    "answer": "AB",
+    "id": "1798736710389989377",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "作家史铁生在《奶奶的星星》中讲道：奶奶说，地上死一个人，天上又多了一个星星，人死了就会升到业空，变成星星给走夜道的人照个亮了。于是他“慢慢相信，每一个活过的人，都能给后人的路途上添些光亮，也许是一颗巨星，也许是一把火炬，也许只是一支含泪的烛光……”这对理解个人在社会历史中的作用的启示有",
+    "option": [
+      "历史是无数个人相互作用的合力的结果",
+      "杰出个人决定历史发展的走向",
+      "人人都是历史的创造者",
+      "每个人对社会发展都有或大或小的作用",
+      "每个人对社会发展都有推动作用"
+    ],
+    "answer": "AD",
+    "id": "1798736710377406465",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人口因素不是社会发展的决定力量。这是因为",
+    "option": [
+      "人口因素不能决定社会制度的性质",
+      "人口生产受生产力发展水平的制约",
+      "人口生产不能决定社会制度的更替",
+      "人口生产不能加速或延缓社会的发展",
+      "人口生产的社会形式受生产方式制约"
+    ],
+    "answer": "ABCE",
+    "id": "1798736710385795073",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "上层建筑对经济基础的能动作用在于",
+    "option": [
+      "它为自己的经济基础服务",
+      "它要促进自己经济基础的形成、巩固和发展",
+      "它要排除自己经济基础的对立物",
+      "它决定自己所服务的经济基础的性质",
+      "它决定自己所服务的经济基础的水平"
+    ],
+    "answer": "AB",
+    "id": "1798736710389989376",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思说：“无论哪一种社会形态，在它所能容纳的全部生产力发挥出来以前，是决不会灭亡的；而新的更高的生产关系，在它存在的物质条件在旧社会的胞胎里成熟以前，是决不会出现的。”这段话说明",
+    "option": [
+      "生产力的发展是促使社会形态更替的最终原因",
+      "一种新的生产关系的产生需要客观的物质条件的成熟",
+      "无论哪一种社会形态，当它还能够促进生产力发展时，是不会灭亡的",
+      "社会形态总是具体的、历史的",
+      "在一定程度上生产关系决定生产力"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710381600769",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思的两大伟大发现是指",
+    "option": [
+      "劳动价值论",
+      "剩余价值论",
+      "科学社会主义",
+      "历史唯物主义",
+      "辩证唯物主义"
+    ],
+    "answer": "BD",
+    "id": "1798736710381600768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "时势造英雄”和英雄造时势",
+    "option": [
+      "是两种根本对立的观点",
+      "这两种观点是互相补充的",
+      "前者是历史唯物主义，后者是历史唯心主义",
+      "前者是科学历史观，后者是唯心史观",
+      "前者是唯心史观，后者是唯物史观"
+    ],
+    "answer": "ACD",
+    "id": "1798736710394183680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "劳动力成为商品的基本条件是",
+    "option": [
+      "社会分工的存在",
+      "劳动者是自由的人",
+      "劳动者一无所有",
+      "市场范围的扩大"
+    ],
+    "answer": "BC",
+    "id": "1798736710549372928",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "美国导演迈克尔•穆尔的记录片《资本主义：一个爱情故事》问世以来，一直颇受关注。“资本主义”为何与“爱情故事”联系起来呢？穆尔解释说，这是一种“贪欲之爱”，喜爱财富的人不仅爱他们自己的钱，也爱你口袋中的钱……很多人不敢说出它的名字，真见鬼，就说出来吧，这就是“资本主义”。对金钱的“贪欲”与资本主义连为一体，是因为",
+    "option": [
+      "资本家就是资本的人格化",
+      "赚钱体现了人的天然本性",
+      "资本的生命在于不断运动和不断增值",
+      "追逐剩余价值是资本主义生产方式的绝对规律"
+    ],
+    "answer": "ACD",
+    "id": "1798736710457098240",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1918年，马寅初在一次演讲时，有一位老农问他：“马教授，请问什么是经济学？”马寅初笑着说：“我给这位朋友讲个故事吧：有个赶考的书生到旅店投宿，拿出十辆银子，挑了该旅店标价十两银子的最好房间，店主立刻用它到隔壁的米店付了欠单，米店老板转身去屠夫处还来肉钱，屠夫马上去付清了赊欠的饲料款，饲料商赶紧到旅店还了房钱。就这样，十两银子又回到了店主的手里。这时书生来说，房间不合适，要回银子就走了。你看，店主一文钱也没赚到，大家却把债务都还清了，所以，钱的流通越快越好，这就是经济学。“在这个故事中，货币所发挥的职能有",
+    "option": [
+      "支付手段",
+      "流通手段",
+      "价值尺度",
+      "贮藏手段"
+    ],
+    "answer": "ABC",
+    "id": "1798736710452903938",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "当今世界正处在新科技革命和产业革命的交汇点以机器人技术为代表的科技产业发展十分迅速。机器人在生产过程中的广泛使用，使资本有机构成为断提高。然而就一般意义而言，资本有机构成的提高实际上是",
+    "option": [
+      "一个社会增长财富和消除贫困的根本途径",
+      "不以人的意志为转移的一般趋势",
+      "社会产生相对过剩人口的一个重要原因",
+      "由资本的本性决定的"
+    ],
+    "answer": "BCD",
+    "id": "1798736710457098241",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "下面关于生产商品的具体劳动和抽象劳动的描述错误的是",
+    "option": [
+      "不同劳动过程中的两个不同方面",
+      "同一劳动过程中先后出现的两次劳动",
+      "同一劳动过程的两个不同方面",
+      "同一劳动过程的两个不同表达"
+    ],
+    "answer": "ABD",
+    "id": "1798736710452903937",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思说“一切现实的危机的最终原因始终是：群众贫穷和群众的消费收到限制，而与此对立，资本主义生产却竭力发展生产力，好像只有社会的绝对的消费能力才是生产力发展的界限。”这段论述表明",
+    "option": [
+      "社会的绝对的消费能力导致了经济危机的发生",
+      "经济危机的发生根本上在于资本主义的基本矛盾",
+      "资本积累与无限扩大生产也是经济危机发生的原因",
+      "经济危机的发生与群众的贫穷及消费能力受到限制有关"
+    ],
+    "answer": "BCD",
+    "id": "1798736710461292544",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "当今世界，正在经历一场百年未有之大变局，国际格局和国际体系深刻调整，全球治理体系深刻变革，国际力量对比正在发生近代以来最具革命性的变化，世界进入新的动荡变革期。资本主义社会问题加速积累，资本主义国家内部的矛盾和冲突日益明显，其主要表现是",
+    "option": [
+      "经济发展失调",
+      "政治体制失灵",
+      "金融寡头失势",
+      "社会融合机制失效"
+    ],
+    "answer": "ABD",
+    "id": "1798736710218022913",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "进入21世纪以来，随着经济全球化的深入发展，新一轮科技革命和产业变革进入空前密集活跃期，社会化大生产在世界范围内更大规模、更广范围、更深层次展开，世界格局深度调整，资本主义呈现出的一些新变化新特征主要有",
+    "option": [
+      "科技创新加速资本主义生产方式变化",
+      "国际金融垄断资本主义影响日益显现",
+      "社会阶级层级结构呈现复杂性、多样化",
+      "发达资本主义国家凭借经济、科技、文化传播等超级优势，在世界范围内推行霸权主义和强权政治"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710218022914",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第二次世界大战以来，从事国际经济协调、维护国际经济秩序的国际经济组织主要有",
+    "option": [
+      "联合国",
+      "国际货币基金组织",
+      "世界银行",
+      "世界贸易组织"
+    ],
+    "answer": "BCD",
+    "id": "1798736710218022912",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "与第二次世界大战之前的资本主义相比，当代资本主义生产关系中的社会阶层、阶级结构发生了许多新的变化，主要表现在",
+    "option": [
+      "高级职业经理成为资本主义社会大公司经营活动的实际控制者",
+      "资本家由从前的直接生产经营者变成了以剪息票为生的食利者",
+      "职工持股和参与决策使得劳动者成为资本家集团的重要力量",
+      "知识型和服务型劳动者数量随科技革命不断深入而持续地增加"
+    ],
+    "answer": "ABD",
+    "id": "1798736710469681152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第二次世界大战后，资本主义发生变化的原因主要有以下几个方面",
+    "option": [
+      "科学技术革命和生产力的发展，是资本主义发生变化的根本推动力量",
+      "工人阶级争取自身权利和利益的斗争，是推动资本主义发生变化的重要力量",
+      "社会主义制度初步显示的优越性对资本主义产生了重要影响",
+      "主张改良主义的政党对资本主义制度的改革，也对资本主义发生变化起到了重要作用"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710226411520",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第二次世界大战后，资本主义生产资料所有制发生了新的变化，主要表现为",
+    "option": [
+      "资本被越来越多的社会成员所占有",
+      "国家资本所有制形成并发挥重要作用",
+      "法人资本所有制崛起并成为居主导地位的资本所有制形式",
+      "各种形式的生产资料公有制崛起并逐渐占据主导地位"
+    ],
+    "answer": "BC",
+    "id": "1798736710222217216",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "下列对空想社会主义的认识正确的是",
+    "option": [
+      "它是一种批判、否定资本主义的思潮",
+      "它反映了早期无产阶级迫切要求改造现存社会、建立理想的新社会的愿望",
+      "它是早期无产阶级意识和利益的先声",
+      "就理论体系而言，它属于资产阶级的理论"
+    ],
+    "answer": "ABC",
+    "id": "1798736710155108352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "无产阶级反抗资产阶级的斗争形式有",
+    "option": [
+      "经济斗争",
+      "政治斗争",
+      "思想斗争",
+      "无产阶级革命"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710478069761",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "空想社会主义的功绩是",
+    "option": [
+      "对资本主义的弊病进行了深刻的揭露和猛烈的抨击",
+      "揭示了资本主义灭亡、社会主义胜利的客观规律",
+      "对未来社会作出了天才的设想",
+      "找到了变革社会的革命力量"
+    ],
+    "answer": "AC",
+    "id": "1798736710473875457",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国革命建设和改革的实践证明，要运用马克思主义指导实践，必须实现马克思主义中国化，马克思之所以能够中国化的原因在于",
+    "option": [
+      "马克思主义理论的内在要求",
+      "马克思主义与中华民族优秀文化具有相融性",
+      "中国革命建设和改革的实践需要马克思主义指导",
+      "马克思主义为中国革命建设和改革提供了现实发展模式"
+    ],
+    "answer": "ABC",
+    "id": "1798736710482264064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "《共产党宣言》提出的无产阶级取得政治统治以后的任务是",
+    "option": [
+      "用革命的暴力镇压资产阶级的反抗",
+      "一步步地夺取资产阶级的全部资本，彻底消灭私有制",
+      "把全部生产资料集中在国家手中，使国家有计划地组织生产",
+      "大力发展生产力，尽快增加生产力的总量"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710482264065",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "空想社会主义的理论之所以是空想，其主要原因在于",
+    "option": [
+      "不成熟的资本主义生产状况",
+      "不成熟的阶级状况",
+      "空想社会主义者知识不够渊博",
+      "空想社会主义者的立场是资产阶级的"
+    ],
+    "answer": "AB",
+    "id": "1798736710159302656",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "经济文化相对落后的国家建设社会主义之所以是长期的和艰巨的，是因为",
+    "option": [
+      "商品经济不发达，生产力落后",
+      "封建主义传统长，缺乏近代民主的传统",
+      "社会主义国家从诞生之日起，就处在资本主义世界的包围之中，受到资本主义列强的遏制和扼杀",
+      "马克思主义执政党对社会主义发展道路和建设规律的探索是一个过程"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710167691265",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "无产阶级政党选择革命形式和道路应该遵循的基本原则是",
+    "option": [
+      "暴力革命是无产阶级革命的唯一形式原则",
+      "马克思主义普遍真理与本国具体实践相结合的原则",
+      "由各国共产党自己决定、反对国际组织发号施令的原则",
+      "在任何情况下都要争取和平发展原则"
+    ],
+    "answer": "BC",
+    "id": "1798736710163496961",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "空想社会主义的发展经历了哪些阶段",
+    "option": [
+      "16－17世纪早期科学社会主义",
+      "18世纪空想平均共产主义",
+      "19世纪批判的空想社会主义",
+      "20世纪的空想社会主义"
+    ],
+    "answer": "ABC",
+    "id": "1798736710473875456",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1956年，英国人托马斯莫尔发表了《乌托邦》一书，标志着空想社会主义的诞生，1848年，马克思恩格斯发表了《共产党宣言》，标志着科学社会主义的产生，社会主义实现了从空想到科学的历史性飞跃。科学社会主义超越空想社会主义之处在于",
+    "option": [
+      "对资本主义进行了无情的批判",
+      "对未来社会进行了细致的描绘",
+      "揭示了资本主义必然灭亡的经济根源",
+      "找到了实现理想社会的现实道路"
+    ],
+    "answer": "CD",
+    "id": "1798736710478069760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "无产阶级革命是不同于以往一切革命的最新类型的革命，主要表现在",
+    "option": [
+      "无产阶级革命是要消灭私有制、建立公有制的社会革命",
+      "无产阶级革命是最终要彻底消灭一切阶级剥削和阶级统治的革命",
+      "无产阶级革命是为绝大多数人谋利益的运动",
+      "无产阶级革命是不断前进的历史进程"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710163496960",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "《共产党宣言》提出无产阶级取得政治统治以后的任务是",
+    "option": [
+      "用革命的暴力镇压资产阶级的反抗",
+      "一步步地夺取资产阶级的全部资本，彻底消灭私有制",
+      "把全部生产资料集中在国家手中，使国家有计划地组织生产",
+      "大力发展生产力，尽快增加生产力的总量"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710167691264",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "列宁关于社会主义理论的主要贡献包括",
+    "option": [
+      "把社会主义建设作为一个长期探索、不断实践的过程",
+      "把大力发展生产力、提高劳动生产率放在首位",
+      "在过渡时期不能人为取消商品经济，而要利用商品货币关系发展经济",
+      "社会主义革命后可以利用资本主义的某些方法建设社会主义"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710150914049",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国特色社会主义道路，就是在中国共产党领导下，立足基本国情，（），建设社会主义市场经济、社会主义民主政治、社会主义先进文化、社会主义和谐社会、社会主义生态文明，促进人的全面发展，逐步实现全体人民共同富裕，建设富强民主文明和谐美丽的社会主义现代化强国，实现中华民族伟大复兴。",
+    "option": [
+      "以经济建设为中心",
+      "坚持四项基本原则",
+      "坚持改革开放",
+      "解放和发展社会生产力"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710524207104",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在共产主义社会，关于阶级的论述正确的是",
+    "option": [
+      "依然存在小范围的经济剥削和政治压迫",
+      "阶级将会消亡",
+      "阶级剥削和压迫不复存在",
+      "阶级斗争随之消失"
+    ],
+    "answer": "BCD",
+    "id": "1798736710507429888",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "与社会生产力的高度发展和社会关系的高度和谐相联系，人们的精神境界将得到极大提高。这是共产主义新人的重要体现。人的精神境界表现在许多方面，集中体现在对于（）的态度上。",
+    "option": [
+      "自己",
+      "他人",
+      "社会",
+      "集体"
+    ],
+    "answer": "BCD",
+    "id": "1798736710511624193",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义代替资本主义和最后实现共产主义的历史进程，离不开",
+    "option": [
+      "工人阶级及其政党能动性的发挥",
+      "社会主义国家建设事业的推进",
+      "世界社会主义运动的发展"
+    ],
+    "answer": "ABC",
+    "id": "1798736710515818497",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在共产主义社会，由于社会生产力的巨大发展，（）的差别即“三大差别”必将归于消失。",
+    "option": [
+      "工业与农业",
+      "城市与乡村",
+      "具体劳动与抽象劳动",
+      "脑力劳动与体力劳动"
+    ],
+    "answer": "ABD",
+    "id": "1798736710511624192",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在共产主义社会，国家的消亡是指",
+    "option": [
+      "政治国家的消亡",
+      "作为阶级压迫工具的国家机器的消亡",
+      "社会管理机构的消亡"
+    ],
+    "answer": "AB",
+    "id": "1798736710507429889",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "为什么我们过去能在非常困难的情况下奋斗出来，战胜千难万险使革命胜利呢？就是因为我们有理想，有",
+    "option": [
+      "无政府主义观念",
+      "马克思主义信念",
+      "共产主义信念",
+      "自由主义信仰"
+    ],
+    "answer": "BC",
+    "id": "1798736710520012801",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我们不应沉溺于对未来共产主义社会的细节描绘，但完全可以根据我们对社会结构的认识，从（）等方面去把握共产主义社会的基本特征。",
+    "option": [
+      "生产力状况",
+      "生产关系状况",
+      "社会生活和精神生活状况",
+      "上层建筑状况"
+    ],
+    "answer": "ABC",
+    "id": "1798736710515818496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "预见未来社会的方法论原则有哪些",
+    "option": [
+      "在揭示人类社会发展一般规律的基础上指明社会发展的方向",
+      "在剖析资本主义旧世界的过程中阐发未来新世界的特点",
+      "在社会主义社会发展中不断深化对未来共产主义社会的认识",
+      "立足于揭示未来社会的一般特征，而不对各种细节作具体描绘"
+    ],
+    "answer": "ABCD",
+    "id": "1798736710503235585",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现共产主义是长期的历史过程，主要是指",
+    "option": [
+      "资本主义的灭亡和向社会主义的转变是一个长期的历史过程",
+      "社会主义社会的充分发展和最终向共产主义过渡需要很长的历史时期",
+      "放弃社会主义道路也就是放弃对共产主义理想的追求，就是对共产主义事业的背叛"
+    ],
+    "answer": "AB",
+    "id": "1798736710520012800",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]

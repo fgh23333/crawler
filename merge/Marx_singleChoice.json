@@ -4571,5 +4571,2181 @@
     "collectedAt": "2026-06-01",
     "appearCount": 552,
     "type": "singleChoice"
+  },
+  {
+    "questionStem": "马克思主义产生的经济、社会历史条件是",
+    "option": [
+      "科学技术的发展",
+      "资本主义经济的发展",
+      "无产阶级反对资产阶级斗争日益激化",
+      "工人阶级登上历史舞台"
+    ],
+    "answer": "B",
+    "id": "1798736710033473537",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资产阶级古典政治经济学最具代表性的人物是",
+    "option": [
+      "马尔萨斯和西斯蒙第",
+      "亚当•斯密和大卫•李嘉图",
+      "大卫•李嘉图和西斯蒙第",
+      "亚当•斯密和凯恩斯"
+    ],
+    "answer": "B",
+    "id": "1798736710037667840",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义始终保持蓬勃生命力的关键在于",
+    "option": [
+      "毫不动摇地坚持自己的观点",
+      "与时俱进的理论品质",
+      "批判地继承了前人的学说",
+      "掌握了永恒真理"
+    ],
+    "answer": "B",
+    "id": "1798736710041862144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对待马克思主义，我们应该采取的态度是",
+    "option": [
+      "随着时代的发展，对其做出根本修改",
+      "只把它当成过去的一种思想来看待",
+      "在实践的基础上把坚持和发展统一起来",
+      "要坚持马克思和恩格斯说过的每一句话"
+    ],
+    "answer": "C",
+    "id": "1798736710050250752",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在伦敦海格特公墓的马克思墓碑上，镌刻着马克思的一句名言：“哲学家们只是用不同的方式解释世界，而问题在于改变世界。”马克思主义新世界观创立的关键就在于马克思确立了",
+    "option": [
+      "剩余价值论",
+      "阶级斗争理论",
+      "辩证法",
+      "科学的实践观"
+    ],
+    "answer": "D",
+    "id": "1798736710033473538",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "广义的马克思主义是指",
+    "option": [
+      "马克思、恩格斯时代的学说",
+      "马克思、恩格斯时代创立的学说",
+      "马克思、恩格斯创立的无产阶级思想的科学体系",
+      "由马克思、恩格斯创立并由其继承者发展着的马克思主义"
+    ],
+    "answer": "D",
+    "id": "1798736710079610880",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "整个马克思主义学说的理论基础是",
+    "option": [
+      "马克思主义哲学",
+      "马克思主义政治经济学",
+      "科学社会主义学说",
+      "阶级和阶级斗争学说"
+    ],
+    "answer": "A",
+    "id": "1798736710041862145",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "学习马克思主义理论的主要目标是",
+    "option": [
+      "树立科学的世界观、人生观、价值观",
+      "掌握具体的社会科学知识",
+      "学会认识和改造世界的具体方法",
+      "掌握具体的自然科学知识"
+    ],
+    "answer": "A",
+    "id": "1798736710046056449",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义哲学吸取的黑格尔哲学中的“合理内核”是",
+    "option": [
+      "唯物主义思想",
+      "可知论思想",
+      "辩证法思想",
+      "认识论思想"
+    ],
+    "answer": "C",
+    "id": "1798736710037667841",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义强大生命力的根源在于其",
+    "option": [
+      "彻底的革命性",
+      "理论包罗万象",
+      "科学性与阶级性的统一",
+      "以实践为基础的科学性与革命性的统一"
+    ],
+    "answer": "D",
+    "id": "1798736710046056448",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在第一次世界大战期间，作为帝国主义政治体系中最薄弱环节的国家是",
+    "option": [
+      "德国",
+      "奥地利",
+      "中国",
+      "俄国"
+    ],
+    "answer": "D",
+    "id": "1798736710041862146",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "刘禹锡“沉舟侧畔千帆过，病树前头万木春”，这句诗所蕴含的哲理是",
+    "option": [
+      "矛盾是事物发展的动力",
+      "事物是现象与本质的统一体",
+      "事物的发展是量变与质变的统一",
+      "新事物代替旧事物是事物发展的总趋势"
+    ],
+    "answer": "D",
+    "id": "1798736710255771649",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "鲁迅在评《三国演义》时说:“至于写人，亦颇有失,以致欲显刘备之长厚而似伪，状诸葛之多智而近妖”。该评论蕴含的哲理是",
+    "option": [
+      "要坚持适度原则",
+      "要区分事物的两重性",
+      "对待事物既要肯定又要否定",
+      "要把事物看作一个统一的整体"
+    ],
+    "answer": "A",
+    "id": "1798736710272548864",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国数学家华罗庚在一次报告中以“一支粉笔多长为好”为例来讲解他所倡导的优选法。对此，他解释道,“每只粉笔都要丢掉一段一定短的粉笔头，但就这一点来说，愈短愈好。但太短了，使用起来很不方便，而且容易折断。每断一次，必然浪费一个粉笔头，反而不合适。因而就出现了粉笔多长合适的问题——这就是一个优选问题。”所谓优选问题，从辩证法的角度看。就是要",
+    "option": [
+      "注重量的积累",
+      "保持事物质的稳定性",
+      "坚持适度原则",
+      "全面考虑事物属性的多样性"
+    ],
+    "answer": "C",
+    "id": "1798736710243188737",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "有这样一道数学题：“90%*90%*90%*90%*90%=？”其答案是约59%。90分看似一个非常不错的成绩，然而，在一项环环相扣的连续不断的工作中，如果每个环节都打点折扣，最终得出的成绩就是不及格，这里蕴含的辩证法道理是",
+    "option": [
+      "肯定中包含否定",
+      "量变引起质变",
+      "必然性通过偶然性开辟道路",
+      "可能和现实是相互转化的"
+    ],
+    "answer": "B",
+    "id": "1798736710243188736",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "恩格斯说：“化学可以称为研究物体由于量的构成的变化而发生的质变的科学”。这说明",
+    "option": [
+      "事物数量的增减能够引起质变",
+      "度是事物保持自己质的量的限度",
+      "量变和质变是事物运动发展的两种状态",
+      "事物的构成成分的排列组合和结构形式上的变化也能引起质变"
+    ],
+    "answer": "D",
+    "id": "1798736710268354560",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "《荀子》中《天论篇》说道：“天行有常，不为尧存，不为架亡”。这句话揭示了",
+    "option": [
+      "规律的平等性",
+      "社会规律的客观性",
+      "规律的能动作用",
+      "规律是可以认识的"
+    ],
+    "answer": "B",
+    "id": "1798736710280937473",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "老子曰：“合抱之木，生于毫末;九层之台，起于垒土;千里之行，始于足下。”这句话体现的哲理是",
+    "option": [
+      "质变是量变的必要准备",
+      "量变是质变的必要准备",
+      "质变是量变的必然前提",
+      "质变是量变的基础"
+    ],
+    "answer": "B",
+    "id": "1798736710268354561",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我们常说“失败是成功之母”，西方人说成“失败教会成功”，说的都是同一个意思，即失败总是与成功相生相伴，没有失败，就不会有成功。上述观点给我们的启示是",
+    "option": [
+      "矛盾是事物发展的动力",
+      "矛盾具有普遍性与特殊性",
+      "内因是事物发展的根本原因",
+      "矛盾在一定条件下是可以相互转化的"
+    ],
+    "answer": "D",
+    "id": "1798736710259965952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“不想当元帅的士兵不是好士兵”是一句众所周知的格言。在现实生活中，好士兵为数众多，其中想当元帅的也不在少数，但士兵真的成为元帅的却是凤毛麟角。因此，想当元帅的士兵成为元帅具有",
+    "option": [
+      "现实性",
+      "不可能性",
+      "抽象的可能性",
+      "现实的可能性"
+    ],
+    "answer": "C",
+    "id": "1798736710276743169",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "恩格斯指出：“世界不是既成事物的集合体，而是过程的集合体。”这是唯物辩证法的“一个伟大的基本思想”。对此理解不正确的是",
+    "option": [
+      "一切事物只有经过一定的过程才能实现自身的发展",
+      "把世界看作事物和过程的集合体是辩证法的基本思想",
+      "用发展的观点看问题也就是用过程论的观点看问题",
+      "发展是一个过程，在过程中体现着发展"
+    ],
+    "answer": "B",
+    "id": "1798736710255771648",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“是就是，不是就不是；除此之外，都是鬼话”，这在西方社会算是一句名言，虽然渊源久远，但许多人至今将其作为口头禅。处理简单日常事物时，执这种观点无可厚非。作为哲学观点，它",
+    "option": [
+      "坚持了辩证的否定观",
+      "执着于形而上学否定观",
+      "认为不能肯定一切或者否定一切",
+      "在肯定中看到否定，在否定中看到肯定"
+    ],
+    "answer": "B",
+    "id": "1798736710276743168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "《孙子兵法》曰：“投入亡地然后存，陷入死地而后生\"。韩信据此背水一战，大败赵军;马谡据此屯兵山下，痛失街亭。”这说明",
+    "option": [
+      "矛盾具有普遍性，矛盾双方没有共性",
+      "矛盾双方可以相互转化",
+      "矛盾双方是既对立又统一的关系",
+      "矛盾具有特殊性，具体问题具体分析是解决矛盾的关键"
+    ],
+    "answer": "D",
+    "id": "1798736710259965953",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "有一则箴言,“在溪水和岩石的斗争中，胜利的总是溪水，不是因为力量，而是因为坚持。”“坚持就是胜利”的哲理在于",
+    "option": [
+      "必然性通过偶然性开辟道路",
+      "肯定中包含着否定的因素",
+      "量变必然引起质变",
+      "有其因必有其果"
+    ],
+    "answer": "D",
+    "id": "1798736710247383040",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "物质和意识的对立只有在非常有限的范围内才有绝对的意义，超过这个范围便是相对的了，这个范围是指",
+    "option": [
+      "物质和意识何者为第一性",
+      "物质和意识是否具有统一性",
+      "物质和意识何者更为重要",
+      "物质和意识何者与社会生活的关系更密切"
+    ],
+    "answer": "A",
+    "id": "1798736710251577344",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "唯物辩证法包括主观辩证法与客观辩证法，二者的关系是",
+    "option": [
+      "抽象与具体的关系",
+      "反映与被反映的关系",
+      "唯心主义与唯物主义的关系",
+      "唯物主义与形而上学的关系"
+    ],
+    "answer": "B",
+    "id": "1798736710280937472",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "盲人摸象”与“管中窥豹，可见一斑”，告诉我们的哲理是",
+    "option": [
+      "坚持适度原则",
+      "坚持两点论与重点论相统一",
+      "事物的发展是前进性与曲折性的统一",
+      "看问题要全面，反对以点代面、以偏概全"
+    ],
+    "answer": "D",
+    "id": "1798736710264160256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在唯物辩证法的三大规律中，否定之否定规律被人类认识得最晚，这是因为它所揭示的对象与其他两个规律有所不同。否定之否定规律揭示了事物发展的",
+    "option": [
+      "源泉和动力",
+      "形式和状态",
+      "结构和功能",
+      "方向和道路"
+    ],
+    "answer": "D",
+    "id": "1798736710272548865",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "由于气候变暖，北极冰盖融化，致使北极熊无处可去的场景，颇具震撼力。它给我们地球上的人类发出的警示是",
+    "option": [
+      "人与自然的关系成为人与人之间一切社会关系的核心",
+      "生态失衡已成为自然界自身周期演化不可逆转的趋势",
+      "自然地理环境已成为人类社会发展的根本决定力量",
+      "生态环境已日益成为人类反思自身活动的重要前提"
+    ],
+    "answer": "D",
+    "id": "1798736710247383041",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "真理和谬误在一定条件下可以相互转化，这是因为",
+    "option": [
+      "真理和谬误没有确定的界限",
+      "真理本身就含有谬误的因素",
+      "真理都是具体的、有条件的，有一定适用范围",
+      "D．真理和谬误的区别是主观随意的"
+    ],
+    "answer": "C",
+    "id": "1798736710322880513",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人的认识是否具有真理性，决定于它",
+    "option": [
+      "是否有用",
+      "能否被大多数人所接受",
+      "是否正确地反映了客观事物及其规律性",
+      "是否具有不证自明性"
+    ],
+    "answer": "C",
+    "id": "1798736710322880512",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我们通过眼、耳、鼻、舌、身各种感官感觉到一个梨子的各种属性，在意识中把它们联系起来形成了关于这个梨子的感性形象，这种反映形式是",
+    "option": [
+      "感觉",
+      "知觉",
+      "表象",
+      "分析"
+    ],
+    "answer": "B",
+    "id": "1798736710306103298",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“社会一旦有技术上的需要，则这种需要就会比十所大学更能把科学推向前进。”这段话表明",
+    "option": [
+      "实践创造了认识的必要条件",
+      "实践沟通了主客体之间的联系",
+      "实践是认识发展的动力",
+      "实践提供了认识的物质手段"
+    ],
+    "answer": "C",
+    "id": "1798736710314491904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“真理与谬误的对立只是在非常有限的范围内才具有绝对的意义”是",
+    "option": [
+      "形而上学的观点",
+      "唯物辩证法的观点",
+      "诡辩论的观点",
+      "相对主义的观点"
+    ],
+    "answer": "B",
+    "id": "1798736710310297600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对一个复杂事物的正确认识往往需要经过",
+    "option": [
+      "由感性认识到理性认识，再由理性认识回到感性认识",
+      "由感性认识到理性认识，再由理性认识回到实践的两次飞跃",
+      "由实践到认识，由认识到实践的一次完成",
+      "由实践到认识，由认识到实践的多次反复"
+    ],
+    "answer": "D",
+    "id": "1798736710318686208",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "辩证唯物主义认为主体和客体之间是",
+    "option": [
+      "社会与自然界的关系",
+      "理论指导实践的关系",
+      "社会意识与社会存在的关系",
+      "实践关系、认识关系和价值关系"
+    ],
+    "answer": "D",
+    "id": "1798736710301908992",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“你要有知识，你就得参加变革现实的实践。你要知道梨子的滋味，你就得变革梨子，亲口吃一吃。你要知道原子的组织同性质，你就得实行物理学和化学的实验，变革原子的情况。”这段话强调的是",
+    "option": [
+      "实践是认识的目的",
+      "实践是检验认识的标准",
+      "实践是认识的来源",
+      "实践是认识发展的动力"
+    ],
+    "answer": "C",
+    "id": "1798736710297714688",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思在《关于费尔巴哈的提纲》中指出：“从前的一切唯物主义的主要缺点是：对对象、现实、感性，只是从客体的或者直观的形式去理解，不是从主体方面去理解。”辩证唯物主义克服了旧唯物主义的缺点。认为认识是",
+    "option": [
+      "主体对各种认识要素的建构",
+      "主体通过实践对客体的能动反映",
+      "主体对客体本质的内省",
+      "主体对客体信息的选择"
+    ],
+    "answer": "B",
+    "id": "1798736710297714689",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "承认真理内容的客观性，也就是承认",
+    "option": [
+      "真理的相对性",
+      "真理的绝对性",
+      "真理标准的不确定性",
+      "真理和事物是同一的"
+    ],
+    "answer": "B",
+    "id": "1798736710318686209",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“人的知识和才能是天生就有的，‘上智’与‘下愚’的差异是不可改变的。”这种观点在哲学上属于",
+    "option": [
+      "唯心主义可知论",
+      "唯心主义先验论",
+      "形而上学唯物主义",
+      "朴素唯物主义"
+    ],
+    "answer": "B",
+    "id": "1798736710310297601",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "法国科学家路易•巴斯德说：“在观察事物之际，机遇偏爱有准备的头脑。”这句话强调了",
+    "option": [
+      "人们对每一件事物都要细心观察",
+      "人们在认识事物时要有理性指导",
+      "人们获得感性经验的重要性",
+      "人们应充分发挥主观能动性"
+    ],
+    "answer": "B",
+    "id": "1798736710301908993",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“听其言必责其用，观其行必求其功。”选自《韩非子·六反》，意思是听他的言论后，一定要责成他付诸于行动，观察他的行为后，一定要求得他的功绩。这种观点是",
+    "option": [
+      "强调认识对实践的作用",
+      "强调实践对认识的检验作用",
+      "认为认识可以脱离实践",
+      "认为实践可以脱离认识"
+    ],
+    "answer": "B",
+    "id": "1798736710314491905",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "理性认识的特点在于它是",
+    "option": [
+      "对感性认识的综合",
+      "与客观事物无关的人的自由创造物",
+      "通过感觉器官对客观事物的直接把握",
+      "借助于抽象思维达到对事物本质的把握"
+    ],
+    "answer": "D",
+    "id": "1798736710306103297",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实践标准之所以具有不确定性，是因为",
+    "option": [
+      "每个人的实践都不相同",
+      "实践是社会的历史的实践",
+      "实践的形式是多种多样的",
+      "实践是人的有意识、有目的的活动"
+    ],
+    "answer": "B",
+    "id": "1798736710306103296",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "十一届三中全会以来，我党制定的一系列正确的路线、方针、政策促进了我国经济的迅猛发展，这说明",
+    "option": [
+      "经济基础发展的道路是由上层建筑决定的",
+      "上层建筑的发展决定经济基础的发展方向",
+      "上层建筑对经济基础具有积极的能动作用",
+      "社会主义社会的发展不受经济基础决定上层建筑规律的制约"
+    ],
+    "answer": "C",
+    "id": "1798736710360629248",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "劳动过程是劳动一般性质和劳动的社会形式的统一。劳动的一般性质是指",
+    "option": [
+      "个人与社会之间的相互作用过程",
+      "劳动者相互之间的信息交流过程",
+      "人与自然之间的物质变换过程",
+      "社会与自然之间的物质变换过程"
+    ],
+    "answer": "C",
+    "id": "1798736710373212160",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "联结人与自然的中介是",
+    "option": [
+      "地理环境",
+      "生产劳动",
+      "社会关系",
+      "社会意识"
+    ],
+    "answer": "B",
+    "id": "1798736710373212161",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在经济基础和上层建筑这对矛盾当中",
+    "option": [
+      "经济基础是矛盾的主要方面",
+      "经济基础应上层建筑的需要产生",
+      "上层建筑是矛盾的主要方面",
+      "上层建筑是经济基础的物质根源"
+    ],
+    "answer": "A",
+    "id": "1798736710356434945",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "阶级斗争对阶级社会发展的推动作用突出表现在",
+    "option": [
+      "生产力的发展",
+      "生产关系的变革",
+      "社会形态的更替",
+      "科技的进步"
+    ],
+    "answer": "C",
+    "id": "1798736710369017856",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人类区别于动物的根本标志是",
+    "option": [
+      "制造使用工具",
+      "具有宗教信仰",
+      "具有语言文字",
+      "具有思想意识"
+    ],
+    "answer": "A",
+    "id": "1798736710373212162",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会形态是",
+    "option": [
+      "生产力和生产关系的统一",
+      "同生产力发展一定阶段相适应的经济基础和上层建筑的统一体",
+      "社会存在和社会意识的统一",
+      "物质世界和精神世界的统一"
+    ],
+    "answer": "B",
+    "id": "1798736710364823552",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会革命根源于",
+    "option": [
+      "人口太多",
+      "少数英雄人物组织暴动",
+      "先进思想和革命理论的传播",
+      "社会基本矛盾的尖锐化"
+    ],
+    "answer": "D",
+    "id": "1798736710369017857",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "物质资料的生产方式包括",
+    "option": [
+      "劳动者和劳动工具两个方面",
+      "劳动资料和劳动对象两个方面",
+      "生产关系和生产资料两个方面",
+      "生产力和生产关系两个方面"
+    ],
+    "answer": "D",
+    "id": "1798736710545178624",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“不能把历史顺境中的成功简单归功于个人，也不能把历史逆境中的挫折简单归咎于个人。”这句话强调的是",
+    "option": [
+      "历史人物的作用是纯粹的历史偶然",
+      "历史人物的作用是纯粹的历史必然",
+      "评价历史人物应坚持历史主义原则",
+      "评价历史人物应坚持精神分析的方法"
+    ],
+    "answer": "C",
+    "id": "1798736710356434944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人类社会发展的一般规律是",
+    "option": [
+      "生产方式内部的矛盾规律",
+      "生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律",
+      "社会存在和社会意识的矛盾规律",
+      "物质生产和精神生产的矛盾规律"
+    ],
+    "answer": "B",
+    "id": "1798736710364823553",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在人类社会发展中起决定作用的因素是",
+    "option": [
+      "生产方式",
+      "地理条件",
+      "社会意识",
+      "人口因素"
+    ],
+    "answer": "A",
+    "id": "1798736710356434947",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "列宁说：“没有革命的理论，就不会有革命的运动”，这句话应理解为",
+    "option": [
+      "革命运动是由革命理论派生的",
+      "革命理论是革命运动的基础",
+      "革命理论对革命实践具有最终决定作用",
+      "革命理论对革命实践具有重要指导作用"
+    ],
+    "answer": "D",
+    "id": "1798736710356434946",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会各种矛盾中最基本的是",
+    "option": [
+      "生产力与生产关系的矛盾",
+      "物质生产和精神生产的关系",
+      "经济基础和上层建筑的关系",
+      "阶级与阶级之间的关系"
+    ],
+    "answer": "A",
+    "id": "1798736710377406464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "上层建筑是指",
+    "option": [
+      "社会的经济制度",
+      "科学技术",
+      "社会生产关系",
+      "建立在一定社会经济基础之上的意识形态及相应的制度和设施"
+    ],
+    "answer": "D",
+    "id": "1798736710360629249",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在商品生产过程中，具体劳动的作用是",
+    "option": [
+      "创造生产资料价值",
+      "创造剩余价值",
+      "创造新价值",
+      "创造使用价值"
+    ],
+    "answer": "D",
+    "id": "1798736710440321024",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思把商品转换成货币称为“商品的惊险的跳跃”，这个跳跃如果不成功，摔坏的不是商品，但一定是商品的占有者。这是因为只有商品变为货币",
+    "option": [
+      "货币才能转化为资本",
+      "价值才能转化为使用价值",
+      "抽象劳动才能转化为具体劳动",
+      "私人劳动才能转化为社会劳动"
+    ],
+    "answer": "D",
+    "id": "1798736710448709632",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "价值规律的作用借助市场机制实现，市场机制的核心是",
+    "option": [
+      "供求机制",
+      "价格机制",
+      "竞争机制",
+      "激励机制"
+    ],
+    "answer": "B",
+    "id": "1798736710410960897",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "《资本论》中有这样的表述：“对上衣来说，无论是裁缝自己穿还是他的顾客穿，都是一样的。”这主要是因为无论谁穿",
+    "option": [
+      "上衣都是抽象劳动的结果",
+      "上衣都起着价值的作用",
+      "上衣都起着使用价值的作用",
+      "上衣都是社会劳动的结果"
+    ],
+    "answer": "C",
+    "id": "1798736710440321025",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "作为剩余价值的转化形式，利润率是",
+    "option": [
+      "剩余价值与不变资本的比率",
+      "剩余价值与可变资本的比率",
+      "剩余价值和预付总资本的比率",
+      "剩余价值与利润的比率"
+    ],
+    "answer": "C",
+    "id": "1798736710431932416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "以下不属于资本积累后果的是",
+    "option": [
+      "资本有机构成提高",
+      "工作日的延长",
+      "相对过剩人口的形成",
+      "贫富两极分化扩大"
+    ],
+    "answer": "B",
+    "id": "1798736710415155201",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "货币能够执行价值尺度的功能，因为货币",
+    "option": [
+      "有特殊的使用价值",
+      "是商品交换的媒介",
+      "自身也有价值",
+      "可作为支付手段"
+    ],
+    "answer": "C",
+    "id": "1798736710444515329",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "市场经济是",
+    "option": [
+      "和商品经济相对应的一种经济形式",
+      "市场对资源配置起基础性作用的一种经济形式",
+      "由国家干预和调节的一种经济形式",
+      "属于社会基本制度范畴的一种经济形式"
+    ],
+    "answer": "B",
+    "id": "1798736710406766592",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "贯穿整个商品经济的基本规律是",
+    "option": [
+      "价值规律",
+      "剩余价值规律",
+      "竞争规律",
+      "货币流通规律"
+    ],
+    "answer": "A",
+    "id": "1798736710444515328",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思说“货币作为价值尺度，是商品内在价值尺度即劳动时间的必然表现形式。”这句话的意思是",
+    "option": [
+      "劳动时间是商品的内在的价值尺度，而货币不过是商品的外在的价值尺度",
+      "货币直接代表劳动时间，所以，可以衡量各种商品的价值",
+      "货币出现以后，有了共同尺度，各种商品才可以作为价值相互比较",
+      "货币执行价值尺度的职能，只需要观念上的货币"
+    ],
+    "answer": "A",
+    "id": "1798736710423543809",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "货币转化为资本的决定性条件是",
+    "option": [
+      "资本积累了大量的货币",
+      "劳动力成为商品",
+      "生产资料成为资本",
+      "劳动成为商品"
+    ],
+    "answer": "B",
+    "id": "1798736710545178625",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义的经济危机，从实质来说",
+    "option": [
+      "生产绝对过剩的危机",
+      "生产相对过剩的危机",
+      "生产不足",
+      "买卖脱节"
+    ],
+    "answer": "B",
+    "id": "1798736710398377984",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思通过对资本主义生产中价值增殖过程的分析，把雇佣工人的劳动时间分为",
+    "option": [
+      "生产使用价值的时间和生产价值的时间",
+      "转移旧价值的时间和创造新价值的时间",
+      "生产生产资料价值的时间和生产剩余价值的时间",
+      "再生产劳动力价值的时间和生产剩余价值的时间"
+    ],
+    "answer": "D",
+    "id": "1798736710448709633",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义再生产过程的实质是",
+    "option": [
+      "劳动过程和价值形成过程的统一",
+      "劳动过程和价值增殖过程的统一",
+      "物质资料再生产与资本主义生产关系再生产的统一",
+      "物质资料再生产与劳动力再生产的统一"
+    ],
+    "answer": "B",
+    "id": "1798736710431932418",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "货币的五种职能中最基本的是",
+    "option": [
+      "世界货币和贮藏手段",
+      "贮藏手段和支付手段",
+      "价值尺度与流通手段",
+      "价值尺度与价格标准"
+    ],
+    "answer": "C",
+    "id": "1798736710423543808",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义经济危机的实质是",
+    "option": [
+      "人口过剩的危机",
+      "生产不足的危机",
+      "生产相对过剩的危机",
+      "生产绝对过剩的危机"
+    ],
+    "answer": "C",
+    "id": "1798736710452903936",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义国家的政权组织形式是",
+    "option": [
+      "分权制衡",
+      "权力分散",
+      "民主集中",
+      "政治协商"
+    ],
+    "answer": "A",
+    "id": "1798736710398377985",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义政党制度的实质是",
+    "option": [
+      "允许工人阶级及其政党参与国家政治生活",
+      "允许马克思主义政党独立执政",
+      "不受资本主义国家政权的资本主义性质制约",
+      "资产阶级选择自己的国家管理者，实现其内部利益平衡的政治机制"
+    ],
+    "answer": "D",
+    "id": "1798736710427738112",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "形成通货膨胀的原因是",
+    "option": [
+      "纸币发行量少于社会商品价值总额",
+      "纸币发行量超过社会商品价值总额",
+      "纸币发行量少于流通中所需要的金属货币量",
+      "纸币发行量超过流通中所需要的金属货币量"
+    ],
+    "answer": "D",
+    "id": "1798736710419349505",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在决定资本主义社会劳动价值的因素中，对各因素有影响和渗透作用的是",
+    "option": [
+      "维持生存的生活资料的价值",
+      "延续和养育后代所需的费用",
+      "历史和道德因素",
+      "教育和培训的费用"
+    ],
+    "answer": "C",
+    "id": "1798736710394183682",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "凝结在商品中的无差别的一般人类劳动是",
+    "option": [
+      "体力劳动",
+      "具体劳动",
+      "抽象劳动",
+      "脑力劳动"
+    ],
+    "answer": "C",
+    "id": "1798736710436126721",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义政治经济学的理论基础是",
+    "option": [
+      "剩余价值理论",
+      "劳动价值论",
+      "英国古典政治经济学",
+      "辩证唯物主义和历史唯物主义"
+    ],
+    "answer": "B",
+    "id": "1798736710406766593",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义经济细胞和包括资本主义一切矛盾的萌芽是",
+    "option": [
+      "劳动商品的出现",
+      "雇佣劳动的存在",
+      "资产阶级和无产阶级的存在",
+      "以交换为目的的商品的存在"
+    ],
+    "answer": "D",
+    "id": "1798736710415155200",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本原始积累的实质是",
+    "option": [
+      "资本家靠自身勤劳致富，兴办资本主义企业",
+      "劳动者自愿脱离土地到城市做工，为资本家进行积累",
+      "资本家用经济手段诱使农民脱离土地成为雇佣劳动者",
+      "通过暴力手段迫使劳动者与生产资料分离，把大量财富集中在资本家手中"
+    ],
+    "answer": "D",
+    "id": "1798736710402572289",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "雇佣劳动者在生产商品的劳动中新创造的全部价值是",
+    "option": [
+      "剩余价值",
+      "劳动力价值",
+      "商品的全部价值由劳动时间决定",
+      "劳动力价值和剩余价值"
+    ],
+    "answer": "D",
+    "id": "1798736710427738113",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "通货膨胀的迹象是",
+    "option": [
+      "货币供应量增长速度增加，物价普遍上涨",
+      "货币供应量增长速度下降，物价持续下降",
+      "货币供应量增长速度增加，物价持续下降",
+      "货币供应量增长速度下降，物价普遍上涨"
+    ],
+    "answer": "A",
+    "id": "1798736710394183681",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "商品的本质因素是",
+    "option": [
+      "使用价值",
+      "交换价值",
+      "价值",
+      "使用价值和价值"
+    ],
+    "answer": "C",
+    "id": "1798736710410960896",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "商品经济中最经常、最大量、最普遍的经济行为是",
+    "option": [
+      "市场竞争关系",
+      "商品交换关系",
+      "劳动力买卖关系",
+      "追求利润最大化"
+    ],
+    "answer": "B",
+    "id": "1798736710402572288",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "单位商品价值量与劳动生产率变动之间的关系是",
+    "option": [
+      "劳动生产率提高时单位商品价值量不变",
+      "劳动生产率降低时单位商品价值量降低",
+      "单位商品价值量与劳动生产率的变动成反比",
+      "单位商品价值量与劳动生产率的变动成正比"
+    ],
+    "answer": "C",
+    "id": "1798736710419349504",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本积累的源泉是",
+    "option": [
+      "不变资本",
+      "可变资本",
+      "全部预付资本",
+      "剩余价值"
+    ],
+    "answer": "D",
+    "id": "1798736710431932417",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "商品的使用价值和价值的矛盾，其完备的外在表现形式是",
+    "option": [
+      "商品与商品的对立",
+      "商品与货币的对立",
+      "私人劳动和社会劳动的对立",
+      "具体劳动和抽象劳动的对立"
+    ],
+    "answer": "B",
+    "id": "1798736710415155202",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思指出：资本主义在发展“社会劳动的生产力”的同时进而不自觉的创造着一种更高级的生产形式的物质条件，这表明",
+    "option": [
+      "资本主义生产方式能够无限制解放和发展社会生产力",
+      "资本越发展越有利于巩固资本主义",
+      "资本越扩张越不利于创造更多的物质财富",
+      "资本主义生产是一种历史的、过渡性生产形式"
+    ],
+    "answer": "D",
+    "id": "1798736710465486849",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "面对不同国家在生产方式、发展水平、文化背景等方面的差异，要以共同（）的理念引领经济全球化。",
+    "option": [
+      "构建人类命运共同体",
+      "应对挑战",
+      "保护生态环境",
+      "各国平等互利"
+    ],
+    "answer": "A",
+    "id": "1798736710209634304",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "垄断资本主义国家事实上的主宰者是",
+    "option": [
+      "银行资本家",
+      "工业资本家",
+      "金融寡头",
+      "商业资本家"
+    ],
+    "answer": "C",
+    "id": "1798736710197051392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "自由竞争资本主义阶段，资本主义国家对外经济联系的主要方式是",
+    "option": [
+      "资本输出",
+      "商品输出",
+      "对外经济援助",
+      "技术输出"
+    ],
+    "answer": "B",
+    "id": "1798736710205440000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "为了获得高额垄断利润，垄断组织在采购原材料时多采取",
+    "option": [
+      "垄断高价",
+      "垄断低价",
+      "自由价格",
+      "市场价格"
+    ],
+    "answer": "B",
+    "id": "1798736710197051393",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义国家资本输出的根本目的是",
+    "option": [
+      "获得高额利润",
+      "帮助落后国家",
+      "替代商品输出",
+      "达到政治目的"
+    ],
+    "answer": "A",
+    "id": "1798736710188662785",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）的迅速发展，使生产、资本和商品的国际化进一步深化，极大地推动了经济全球化进程。",
+    "option": [
+      "跨国公司",
+      "垄断资本",
+      "金融全球化",
+      "资本输出"
+    ],
+    "answer": "A",
+    "id": "1798736710209634305",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "2008年国际金融危机后，西方发达资本主义国家纷纷拨付巨额财政资金救助大型金融机构，推出大规模经济刺激计划，实施（），造成政府债务不断攀升。",
+    "option": [
+      "量化宽松货币政策",
+      "紧缩货币政策",
+      "量化宽松财政政策",
+      "严格的财政政策"
+    ],
+    "answer": "A",
+    "id": "1798736710213828608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "国家垄断资本主义有各种不同的具体形式，其实质都是()利用国家机器来为其发展服务的手段，是资产阶级国家在直接参与社会资本的再生产过程中，代表资产阶级总利益并凌驾于个别垄断资本之上，对社会经济进行调节的一种形式。",
+    "option": [
+      "私人垄断资本",
+      "资本家",
+      "金融资本",
+      "统治者"
+    ],
+    "answer": "A",
+    "id": "1798736710201245696",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思、恩格斯在《共产党宣言》中指出：“资产阶级，由于开拓了世界市场，使一切国家的生产和消费都成为世界性的了。”这意味着()的趋势已经萌芽。",
+    "option": [
+      "垄断资本",
+      "经济全球化",
+      "多国垄断组织",
+      "国际经济组织建立"
+    ],
+    "answer": "B",
+    "id": "1798736710205440001",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "垄断形成后，价值规律改变了",
+    "option": [
+      "内容",
+      "作用",
+      "后果",
+      "表现形式"
+    ],
+    "answer": "D",
+    "id": "1798736710192857088",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "习近平指出：“事实一再告诉我们，马克思、恩格斯关于资本主义社会基本矛盾的分析没有过时，关于资本主义必然消亡、社会主义必然胜利的历史唯物主义观点也没有过时。——资本主义最终消亡、社会主义最终胜利，必然是一个很长的历史过程。我们要深刻认识资本主义社会的（），——认真做好两种社会制度长期合作和斗争的各方面准备。”",
+    "option": [
+      "自我革命能力",
+      "不断扩张野心",
+      "自我调节能力",
+      "经济实力"
+    ],
+    "answer": "C",
+    "id": "1798736710213828609",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义代替资本主义的表述不正确的是",
+    "option": [
+      "长期的历史过程",
+      "隐蔽的历史过程",
+      "曲折的历史过程",
+      "复杂的历史过程"
+    ],
+    "answer": "B",
+    "id": "1798736710465486848",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "各种垄断组织虽然形式不同，但本质都是为了",
+    "option": [
+      "避免两败俱伤",
+      "联合起来共同发展",
+      "相互之间竞争",
+      "获取高额垄断利润"
+    ],
+    "answer": "D",
+    "id": "1798736710192857089",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "当代资本主义的新变化表明资本主义的本质是",
+    "option": [
+      "从根本上说是人类社会发展一般规律和资本主义经济规律作用的结果",
+      "超出了资本主义制度现有基本框架",
+      "意味着资本主义生产力的根本性质发生了变化",
+      "意味着资本主义生产关系的根本性质发生了变化"
+    ],
+    "answer": "A",
+    "id": "1798736710461292545",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "世界上第一个社会主义国家是",
+    "option": [
+      "波兰人民共和国",
+      "巴黎公社",
+      "苏维埃俄国",
+      "中华人民共和国"
+    ],
+    "answer": "C",
+    "id": "1798736710142525441",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对经济文化相对落后的国家可以先于发达资本主义国家进入社会主义，理解错误的是",
+    "option": [
+      "它是由革命的客观形势和条件所决定的",
+      "它并不违背生产关系一定要合适生产力状况的规律",
+      "它是与历史上社会形态更替也不是从最发达而是从薄弱的或不发达的地方开始类似",
+      "它是“反常现象”，是“畸形的早产儿”"
+    ],
+    "answer": "D",
+    "id": "1798736710117359616",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义的基本特征中，最重要的是",
+    "option": [
+      "工人阶级和劳动人民的政权",
+      "公有制为主体和共同富裕",
+      "各尽所能，按劳分配",
+      "以人为本，构建和谐社会"
+    ],
+    "answer": "B",
+    "id": "1798736710113165312",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义从理论到实践的飞跃，具体途径是",
+    "option": [
+      "通过改革和革命实现的",
+      "通过对人民群众的教育和灌输实现的",
+      "通过社会改良实现的",
+      "通过无产阶级革命实现的"
+    ],
+    "answer": "D",
+    "id": "1798736710134136832",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思在《哥达纲领批判》中，把未来社会划分为第一阶段和高级阶段。列宁在《国家与革命》中则明确地把共产主义社会第一阶段称为",
+    "option": [
+      "社会主义初级阶段社会",
+      "不发达的社会主义社会",
+      "发达的社会主义社会",
+      "社会主义社会"
+    ],
+    "answer": "D",
+    "id": "1798736710108971008",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“改革也是一场革命”。这说明社会主义改革是",
+    "option": [
+      "解放和发展生产力的社会变革活动",
+      "社会形态的更替",
+      "社会制度的根本改变",
+      "一个阶级反对另一个阶级的斗争"
+    ],
+    "answer": "A",
+    "id": "1798736710125748224",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "空想社会主义的开山之作是",
+    "option": [
+      "《乌托邦》",
+      "《太阳城》",
+      "《自然法典》",
+      "《共产党宣言》"
+    ],
+    "answer": "A",
+    "id": "1798736710469681153",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义政党是工人阶级的先锋队，它明确地指出了马克思主义政党的",
+    "option": [
+      "阶级性和先进性",
+      "革命性和斗争性",
+      "先进性和科学性",
+      "先进性和革命性"
+    ],
+    "answer": "A",
+    "id": "1798736710142525440",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义民主的本质和核心是",
+    "option": [
+      "解放和发展生产力",
+      "消灭剥削和压迫",
+      "人民当家作主",
+      "促进人的自由全面发展"
+    ],
+    "answer": "C",
+    "id": "1798736710150914048",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "列宁得出社会主义革命首先在一个或者几个国家内获得胜利的理论依据是",
+    "option": [
+      "无产阶级政党的成熟程度",
+      "资本主义经济政治发展的不平衡",
+      "民族解放运动的空前高涨",
+      "无产阶级与资产阶级斗争的尖锐化"
+    ],
+    "answer": "B",
+    "id": "1798736710096388096",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义实现由空想到科学发展的标志是",
+    "option": [
+      "《共产党宣言》的发表",
+      "“共产主义者同盟”的建立",
+      "空想社会主义理想的破灭",
+      "无产阶级革命的胜利"
+    ],
+    "answer": "A",
+    "id": "1798736710129942529",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "造成社会主义发展道路多样性的现实原因",
+    "option": [
+      "无产阶级政党自身成熟程度的不同",
+      "历史文化传统的差异性",
+      "时代和实践的不断发展",
+      "革命传统不同"
+    ],
+    "answer": "C",
+    "id": "1798736710121553920",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "最早的空想社会主义思想出现在",
+    "option": [
+      "资本主义原始积累和初期发展阶段",
+      "资本主义自由竞争阶段",
+      "垄断资本主义阶段",
+      "国家垄断资本主义阶段"
+    ],
+    "answer": "A",
+    "id": "1798736710092193792",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "列宁说：“如果社会主义在经济上尚未成熟，任何起义也创造不出社会主义来”。这就是说",
+    "option": [
+      "社会主义革命只能在经济发达的国家发生和取得胜利",
+      "社会主义革命需要一定的物质前提",
+      "只能靠经济力量去实现社会主义",
+      "社会主义革命能够在资本主义内部自发产生"
+    ],
+    "answer": "B",
+    "id": "1798736710100582400",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义事业从一国向多国发展壮大开始于",
+    "option": [
+      "第一次世界大战之后",
+      "第二次世界大战之后",
+      "新中国成立之后",
+      "苏联建成社会主义国家之后"
+    ],
+    "answer": "B",
+    "id": "1798736710146719744",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在苏维埃俄国提出并领导实施新经济政策的是",
+    "option": [
+      "斯大林",
+      "列宁",
+      "布哈林",
+      "托洛斯基"
+    ],
+    "answer": "B",
+    "id": "1798736710104776704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "空想社会主义“提供了启发工人觉悟的极为宝贵的材料”，但不具备",
+    "option": [
+      "科学的品格",
+      "实践的力量",
+      "现实的意义",
+      "科学的和实践的品格"
+    ],
+    "answer": "D",
+    "id": "1798736710129942528",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全部马克思主义学说的核心和理论结论是",
+    "option": [
+      "科学社会主义",
+      "马克思主义哲学",
+      "马克思主义经济政治学",
+      "无产阶级革命学说"
+    ],
+    "answer": "A",
+    "id": "1798736710083805184",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "提出社会主义革命同时胜利论的是",
+    "option": [
+      "马克思和恩格斯",
+      "列宁",
+      "斯大林",
+      "毛泽东"
+    ],
+    "answer": "A",
+    "id": "1798736710138331136",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义发展史上的第一次历史性飞跃是指",
+    "option": [
+      "19世纪中叶，社会主义从空想发展到科学",
+      "20世纪初，社会主义从理论发展到建立社会主义制度的实践",
+      "社会主义从一国实践发展到多国实践",
+      "20世纪70年代末开始的社会主义改革"
+    ],
+    "answer": "A",
+    "id": "1798736710087999488",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平指出：“社会主义究竟是什么样子，苏联搞了很多年，也并没有完全搞清楚。可能列宁的思路比较好，搞了个新经济政策，但是后来苏联的模式僵硬化了。”列宁新经济政策关于社会主义的思想之所以“比较好”，是因为",
+    "option": [
+      "提出了比较系统的社会主义建设纲领",
+      "根据俄国的实际情况来探索社会主义建设的道路",
+      "为俄国找到了一种比较成熟的社会主义发展模式",
+      "按照马克思恩格斯关于未来社会的设想来建设社会主义"
+    ],
+    "answer": "B",
+    "id": "1798736710121553921",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义追求的根本价值目标是",
+    "option": [
+      "实现人的自由而全面的发展",
+      "实现人类永恒不变的普适价值",
+      "四海之内皆兄弟的大同世界",
+      "自由、平等、博爱的理性王国"
+    ],
+    "answer": "A",
+    "id": "1798736710486458369",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义社会实现的根本条件和基础是",
+    "option": [
+      "生产资料完全公有化",
+      "高度文明与和谐的社会",
+      "社会生产力高度发展，产品极大丰富",
+      "人们的精神境界普遍提高"
+    ],
+    "answer": "C",
+    "id": "1798736710486458368",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）是中华民族最终走向共产主义的必由之路。",
+    "option": [
+      "中国式现代化",
+      "中国特色社会主义道路",
+      "社会主义市场经济",
+      "跨越卡夫丁峡谷"
+    ],
+    "answer": "B",
+    "id": "1798736710499041281",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义政党的最高纲领和奋斗目标是",
+    "option": [
+      "解放生产力，发展生产力",
+      "建设高度发达的社会主义精神文明",
+      "实现共产主义",
+      "建设富强、文明、民主的社会主义国家"
+    ],
+    "answer": "C",
+    "id": "1798736710494846977",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新时代的中国青年要以实现中华民族伟大复兴为己任，增强做中国人的（），不负时代，不负韶华，不负党和人民的殷切期望。",
+    "option": [
+      "志气、豪气、底气",
+      "和气、豪气、大气",
+      "和气、骨气、大气",
+      "志气、骨气、底气"
+    ],
+    "answer": "D",
+    "id": "1798736710503235584",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现共产主义，必须找到现实的阶级力量，这就是",
+    "option": [
+      "现代工人阶级",
+      "无产阶级",
+      "现代工人阶级或无产阶级",
+      "工农联盟"
+    ],
+    "answer": "C",
+    "id": "1798736710499041280",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "列宁指出：“马克思丝毫不想制造乌托邦，不想凭空猜测无法知道的事情，马克思提出共产主义的问题，正像一个自然科学家已经知道某一新的生物变种是怎样产生以及朝哪个方向演变才提出该生物变种的发展问题一样。”这表明马克思",
+    "option": [
+      "立足于揭示未来社会的一般特征",
+      "对未来社会不作详尽的细节描绘",
+      "在剖析资本主义社会旧世界中阐明未来新世界的特点",
+      "在揭示人类社会发展一般规律的基础上指明社会发展的方向"
+    ],
+    "answer": "D",
+    "id": "1798736710490652673",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在共产主义社会，劳动成为",
+    "option": [
+      "单纯的谋生手段",
+      "“生活的第一需要”",
+      "固定僵化的分工中的劳动",
+      "具有强迫性的活动"
+    ],
+    "answer": "B",
+    "id": "1798736710490652672",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "阶级消亡和国家消亡是在",
+    "option": [
+      "社会主义革命中实现的",
+      "社会主义初级阶段实现的",
+      "无产阶级专政建立后实现的",
+      "共产主义社会实现的"
+    ],
+    "answer": "D",
+    "id": "1798736710494846976",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "关于共产主义远大理想与中国特色社会主义共同理想的关系，以下不正确的是",
+    "option": [
+      "最终理想与阶段性理想的关系",
+      "最高纲领与最低纲领的关系",
+      "少数人的理想和多数人的理想的关系",
+      "全人类理想与全体中国人民理想的关系"
+    ],
+    "answer": "C",
+    "id": "1798736710499041282",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]

@@ -1363,5 +1363,509 @@
     "collectedAt": "2026-06-01",
     "appearCount": 1313,
     "type": "rightWrong"
+  },
+  {
+    "questionStem": "马克思主义基本原理，是马克思主义理论体系中最基本、最核心的内容，是对马克思主义的立场、观点和方法的集中概括。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710058639361",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思的伟大发现除了剩余价值学说外，另一个是阶级斗争理论。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710067027970",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "辩证唯物主义和历史唯物主义是马克思主义的最重要的理论品质。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710058639362",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一些自然科学家没有学习马克思主义，也取得了伟大的科学成就，这是因为他们摆脱了哲学的指导。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710067027968",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义最崇高的社会理想是与时俱进。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710067027969",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "学习和掌握马克思主义基本原理，掌握马克思主义的基本立场、观点和方法，是大学生个人成长和长远发展的客观需要。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710071222273",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义绝不是离开世界文明大道而凭空创造的故步自封、僵化不变的学说，而是在综合人类思想积极成果和总结当代的实践经验的基础上形成的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710071222272",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "与时俱进就是马克思主义根据实践的变化，尊重和遵循客观规律，不断超越前人和自己的认识过程。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710062833664",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思、恩格斯发展了英国古典经济学理论中的劳动价值论。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710062833665",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在资本主义社会，生产资料私有制使商品生产者彼此独立经营，生产处于无政府状态，生产者对他的私人劳动能否得到社会承认，是没有把握的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710436126720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "2020年以来的新冠肺炎疫情这一全球性重大公共卫生事件直接导致了经济全球化趋势的逆转。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710226411521",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "当今困扰世界的很多问题，如全球性金融危机、新冠肺炎疫情的全球爆发，等等，都是是经济全球化时代不可避免的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710238994433",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "随着国家垄断资本主义的发展，资本主义国家中出现了国家所有制的新现象，表明资本主义私有制即将被社会主义公有制所取代。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710234800129",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "只有用社会主义生产方式取而代之，才能根本解决资本主义生产方式的基本矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710234800128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第二次世界大战后，由于多种社会因素的影响，资本主义发生了一系列变化。其中有些变化具有创新性和进步性，促进了社会的相对繁荣。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710230605824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义以价值作为追求目标，对价值和剩余价值的追求不受财富的使用价值形态的限制，而可以无限制地扩大。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710230605825",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国是经济全球化的受益者，更是贡献者。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710226411522",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第二次世界大战以后，旧殖民主义体系瓦解，垄断资本主义对世界的统治也随之结束。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710238994432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "作为社会历史范畴，自由王国的内涵是指人们不受任何制约的自由状态。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710171885569",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义实现的历史必然性是指共产主义必然战胜社会主义。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710171885568",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义政党的领导是实现工人阶级历史使命的根本保证。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710184468480",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "资本主义社会是自由王国状态。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710188662784",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义在曲折中探索前进，社会主义在若干国家的严重挫折中改变了资产阶级必然灭亡的命运。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710184468481",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义首先在经济文化相对落后的国家取得胜利的原因是经济文化相对落后的国家实行无产阶级专政。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710180274176",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义实现模式多样化的原因在于指导思想不同。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710176079873",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "无产阶级夺取政权的根本目的是解放和促进生产力的发展。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710176079872",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在共产主义社会，人的发展是全面的发展，“全面”指的就是体力和智力得到发展。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710536790016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义理想的实现是一个漫长的历史过程。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710528401408",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义社会中没有分工。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710536790017",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在共产主义社会，劳动不过是一种娱乐，一种消遣。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710540984320",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义社会实现了“各尽所能，按劳分配”的原则，第一次以人的劳动而不是特权或资本作为分配的标准，这是一个巨大的历史进步，但它仍有其历史的局限性。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710532595712",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“按劳分配”原则在某种意义上还是商品等价交换的原则。它所体现的平等权利“还是被限制在一个资产阶级的框框里”。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710532595713",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义阶段不应树立共产主义理想。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710528401410",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义理想是无法实现的社会理想。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710524207105",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义一定能够实现，这是由人类社会的发展规律所决定的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "1798736710540984321",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产主义社会就是人们共同拥有一切社会财产的社会。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "1798736710528401409",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "Marx",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
   }
 ]
