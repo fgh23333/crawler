@@ -3658,5 +3658,831 @@
     "collectedAt": "2026-06-01",
     "appearCount": 402,
     "type": "rightWrong"
+  },
+  {
+    "questionStem": "党的七大指出毛泽东思想是“中国化的马克思主义”。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665326268416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1927年11月，湘赣边界第一个红色政权——茶陵县工农兵政府成立。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665976385536",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1920年8月，​《共产党宣言》中文全译本出版，成为马克思主义在中国传播史上的一件大事。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665817001984",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义必须中国化才能落地生根、本土化才能深入人心。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665233993728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "大革命的失败，从客观方面说，这时党还处在幼年时期，缺乏应对复杂环境的政治经验，还不善于将马克思主义基本原理同中国革命具体实际结合起来。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965665896693760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新文化运动是以社会主义为救国方案。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965665653424128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党的最早组织是在上海建立的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665099776000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义要在中国发挥指导作用，就必须中国化时代化。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665494040576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进马克思主义中国化时代化，是马克思主义理论本身发展的内在要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665410154496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1915年9月，陈独秀在上海创办《青年杂志》​，后改名《新青年》​，新文化运动由此发端。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665573732352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1920年3月，李大钊在北京大学组织成立马克思学说研究会，这是中国最早的学习和研究马克思主义的团体。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665737310208",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "半殖民地半封建的社会性质决定了中国共产党领导的革命包括民主主义革命和社会主义革命两个阶段，这是两个性质相同的革命过程。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965670753697792",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "农业合作化运动中，采取了依靠贫下中农、团结中农、限制富农的政策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965672020377600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国新民主主义革命取得胜利的原因主要是有了无产阶级政党的领导。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675015110656",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国人民政治协商会议第一次全体会议决定，以《义勇军进行曲》为代国歌。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965674847338496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1950年5月1日颁行的《中华人民共和国婚姻法》是新中国制定的第一部法律。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965669734481920",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立从根本上结束了100多年来中华民族受帝国主义侵略压迫的历史。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965672938930176",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在新解放区进行的土地改革，是在人民革命战争已经取得全国胜利，统一的人民政权已经建立的条件下进行的。土地改革的目的是实行国家土地所有制。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965673752625152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1956年，社会主义基本制度的全面确立标志着中国进入开始全面建设社会主义的历史阶段。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965670334267392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共八大指出，在我国社会主义制度已经建立的情况下，国内的主要矛盾已经不是社会主义同资本主义的矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965674335633408",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一届全国人民代表大会选举的人大常委会委员长是董必武。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965671261208576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "针对执政党的特点，毛泽东始终把坚持实事求是和密切联系群众作为党风建设的重点。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965674004283392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一个五年计划的完成完全改变了我国工农业总产值中以农业为主的局面。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965671009550336",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "过渡时期社会主义建设总路线的主体是实现国家的工业化。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965671512866816",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国社会主义制度初步建立起来是在农业合作化基本完成以后。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965672699854848",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中华人民共和国成立，标志着中国社会主义初级阶段的开始。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965675187077120",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在党的八大上邓小平被选为党的总书记。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965673500966912",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义三大改造是指新中国成立初期，中国共产党在全国范围内组织的对于农业、手工业和资本主义工商业进行的社会主义改造。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965672276230144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东在《关于正确处理人民内部矛盾的问题》中指出，社会主义社会存在敌我矛盾和人民内部矛盾两类性质根本不同的矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965671768719360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1949年的《共同纲领》起了中华人民共和国临时宪法的作用。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965669654790144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1956年9月，党的八大召开，标志着党对中国社会主义建设道路的探索的开始。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965670413959168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东提出要把正确处理人民内部矛盾作为国家政治生活的主题。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965671680638976",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现社会主义现代化是一个阶梯式递进、不断发展进步的历史过程，需要不懈努力、接续奋斗。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678311833600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "增强党性是全面从严治党的根本性任务。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677384892416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "正风肃纪是全面从严治党的有力举措。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677884014592",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“十五五”时期是基本实现社会主义现代化夯实基础、全面发力的关键时期。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678395719680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强制度建设是全面从严治党的长远之策、根本之策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965678055981056",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "持之以恒推进全面从严治党遵循的原则是：坚持服务使命任务，坚持以党的政治建设为统领，坚持全面从严，坚持问题导向，坚持守正创新，坚持以上率下，坚持依规治党。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678223753216",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "贯彻执行民主集中制是全面从严治党的内在要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677544275968",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "持之以恒推进全面从严治党，必须进一步完善党和国家监督体系。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677972094976",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，是对待马克思主义唯一正确和科学的态度。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965680857776128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“十五五”时期在基本实现社会主义现代化进程中具有承前启后的重要地位。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678479605760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党关键在民主集中制。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965677636550656",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "民主集中制是党的根本组织原则和领导制度。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677464584192",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强党内法规制度建设是全面从严治党的长远之策、根本之策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678144061440",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党关键在从严治吏。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677716242432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的各级组织是全面从严治党的主体。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677804322816",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“一国两制”构想的提出，先是从解决台湾问题开始的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675862360064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“把马克思主义的普遍真理同我国的具体实际结合起来，走自己的路，建设有中国特色的社会主义”是邓小平在中共十一届三中全会上提出来的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675438735360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平在中共十二大致开幕词时，第一次提出了“建设有中国特色的社会主义”的崭新命题。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965680375431168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会以前，我们党对时代主题的认识可归结为:战争与革命。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965679725314048",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会的中心议题是讨论把全党工作的重点转移到社会主义现代化建设上来。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965679486238720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“三个代表”重要思想的提出，是我们党在自身建设问题上的一个重大理论突破。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675606507520",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持科学发展观，就不能强调以经济建设为中心，强调以经济建设为中心，就很难坚持科学发展，很难做到科学、全面、可持续发展。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965680778084352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六届三中全会以邓小平理论和“三个代表”重要思想为指导，提出了以人为本、全面协调可持续发展的科学发展观。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678903230464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大指出，国家发展战略的核心、提高综合国力的关键是提高自主创新能力，建设创新型国家。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965679238774784",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "构建社会主义和谐社会的重点是解决社会矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965680698392576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大报告指出，科学发展、社会和谐是发展中国特色社会主义的基本要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678982922240",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六大关于我国进入和建设小康社会的判断，是根据我国现代化建设的客观进程和社会经济发展阶段性变化的实际作出的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678567686144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
   }
 ]

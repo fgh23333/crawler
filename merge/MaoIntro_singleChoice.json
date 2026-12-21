@@ -6611,5 +6611,1013 @@
     "collectedAt": "2026-06-01",
     "appearCount": 346,
     "type": "singleChoice"
+  },
+  {
+    "questionStem": "（）是一个国家、一个民族发展中更基本、更深沉、更持久的力量。",
+    "option": [
+      "道路自信",
+      "理论自信",
+      "制度自信",
+      "文化自信"
+    ],
+    "answer": "D",
+    "id": "2127965668908204032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持和加强党的全面领导，坚持党要管党、全面从严治党，以加强党的长期执政能力建设、先进性和纯洁性建设为主线，以党的（）为统领。",
+    "option": [
+      "组织建设",
+      "政治建设",
+      "思想建设",
+      "作风建设"
+    ],
+    "answer": "B",
+    "id": "2127965668992090112",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了新时代中国特色社会主义的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠\r\n",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "D",
+    "id": "2127965669319245824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了改革开放和社会主义现代化建设的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "C",
+    "id": "2127965669071781888",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了新民主主义革命的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "A",
+    "id": "2127965669231165440",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了社会主义革命和建设的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "B",
+    "id": "2127965669151473664",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东在《中国革命和中国共产党》中论述了民主革命和社会主义革命的关系。他指出:“民主革命是社会主义革命的必要准备，社会主义革命是民主革命的必然趋势。”这两个革命阶段能够有机连接的原因是（）。",
+    "option": [
+      "资本主义道路在中国行不通",
+      "俄国十月革命为中国提供了经验",
+      "民主革命中包含了社会主义因素",
+      "中国国情决定中国革命必须分两步走"
+    ],
+    "answer": "C",
+    "id": "2127965671940685824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新民主主义革命胜利的根本原因是（）。",
+    "option": [
+      "中国共产党的正确领导",
+      "国民政府反动统治的腐朽",
+      "战略战术正确",
+      "拥有一支人民军队并开展武装斗争"
+    ],
+    "answer": "A",
+    "id": "2127965672779546624",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1955年9月，中华人民共和国主席授予中国人民解放军军官以中华人民共和国元帅军衔及授予有功人员勋章典礼在北京隆重举行，朱德等10人被授予元帅军衔。十大元帅不包括（）。",
+    "option": [
+      "林彪",
+      "罗荣桓",
+      "叶剑英",
+      "粟裕"
+    ],
+    "answer": "D",
+    "id": "2127965670082609152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1953年，党先后作出关于农业生产互助合作的决议和关于发展农业生产合作社的决议。两个决议要求按照积极发展、稳步前进的方针和（）的原则，采取典型示范和逐步推广的方法，把农业互助合作当作一件大事去做。",
+    "option": [
+      "集体所有",
+      "自愿互利",
+      "统一经营",
+      "民主讨论"
+    ],
+    "answer": "B",
+    "id": "2127965669826756608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立时，中国与外国政府建立外交关系的原则是（）。①原有外交关系有效②遵循平等互利原则③互相尊重领土主权④互相给予最惠国待遇",
+    "option": [
+      "②③",
+      "①④",
+      "①②③",
+      "②③④"
+    ],
+    "answer": "A",
+    "id": "2127965673182199808",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一个宣布与新中国建立外交关系的社会主义国家是（）。",
+    "option": [
+      "苏联",
+      "蒙古",
+      "朝鲜",
+      "罗马尼亚"
+    ],
+    "answer": "A",
+    "id": "2127965671173128192",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立第一个起到临时宪法作用的是（）。",
+    "option": [
+      "《中华民国临时约法》",
+      "《中华人民共和国宪法》",
+      "《土地改革法》",
+      "《共同纲领》"
+    ],
+    "answer": "D",
+    "id": "2127965673018621952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "过渡时期总路线所指的“过渡时期”是（）。",
+    "option": [
+      "从新中国成立到国民经济恢复",
+      "从国民经济恢复到社会主义改造基本完成",
+      "从新中国成立到社会主义改造基本完成",
+      "从新中国成立到社会主义现代化实现"
+    ],
+    "answer": "C",
+    "id": "2127965671600947200",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中华人民共和国第一届全国人民代表大会召开时间是（）。",
+    "option": [
+      "1949年10月",
+      "1950年9月",
+      "1953年10月",
+      "1954年9月"
+    ],
+    "answer": "D",
+    "id": "2127965675354849280",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "关于新中国的对外关系，毛泽东在1949年的上半年先后提出了三条基本原则，并形象地概括为:＂另起炉灶”“打扫干净屋子再请客”和（）。",
+    "option": [
+      "“独辟蹊径”",
+      "“一边倒”",
+      "“礼尚往来”",
+      "＂赶鸭子上架”"
+    ],
+    "answer": "B",
+    "id": "2127965671340900352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义革命和建设时期周期为（）。",
+    "option": [
+      "1940年—1978年",
+      "1945年—1978年",
+      "1956年—1978年",
+      "1949年—1978年"
+    ],
+    "answer": "D",
+    "id": "2127965672188149760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "按照《中国人民政治协商会议共同纲领》规定，中华人民共和国实行的是工人阶级领导的，以工农联盟基础的、团结各民主阶级和国内各民族的（）的国家。",
+    "option": [
+      "人民民主专政",
+      "无产阶级专政",
+      "工农民主专政",
+      "工人阶级专政"
+    ],
+    "answer": "A",
+    "id": "2127965670674006016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国第一部社会主义类型的宪法通过并颁布实施是在（）年。",
+    "option": [
+      "1949",
+      "1952",
+      "1954",
+      "1982"
+    ],
+    "answer": "C",
+    "id": "2127965672355921920",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立后制定的第一部基本法律是（）。",
+    "option": [
+      "《中华人民共和国民族区域自治实施纲要》",
+      "《中华人民共和国婚姻法》",
+      "《中华人民共和国土地改革法》",
+      "《中华人民共和国工会法》"
+    ],
+    "answer": "B",
+    "id": "2127965673098313728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国政府第一次公开提出和平解决台湾问题的方针，是在（）中。",
+    "option": [
+      "全国人大常委会《告台湾同胞书》",
+      "《论十大关系》",
+      "第26届联合国大会",
+      "中美上海公报"
+    ],
+    "answer": "A",
+    "id": "2127965675094802432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国社会主义改造提前完成，开始进入社会主义初级阶段的时间是（）。",
+    "option": [
+      "1956年春",
+      "1956年夏",
+      "1956年秋",
+      "1956年底"
+    ],
+    "answer": "D",
+    "id": "2127965672611774464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党提出了过渡时期总路线是在（）年。",
+    "option": [
+      "1956",
+      "1952",
+      "1953",
+      "1955"
+    ],
+    "answer": "C",
+    "id": "2127965670921469952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在对资本主义工商业的社会主义改造中，所谓初、中级国家资本主义的主要含义是，社会主义国家对资本主义工商业采取（）。",
+    "option": [
+      "公私合营的方式进行所有制改造",
+      "加工订货的方式纳入国家计划轨道",
+      "民主改革的方式使工人当家做主",
+      "通过财政税收信贷等手段干预生产过程"
+    ],
+    "answer": "B",
+    "id": "2127965673664544768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在中共八大发言中，陈云提出了（）的重要意见，受到重视，为大会决议所采纳，这是探索我国经济体制改革的尝试。",
+    "option": [
+      "既反保守，又反冒进",
+      "给地方和企业适当下放权力",
+      "加强宏观调控，保持综合平衡",
+      "“三个主体，三个补充\""
+    ],
+    "answer": "D",
+    "id": "2127965673836511232",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国人民政治协商会议第一届全体会议决定，以《义勇军进行曲》为（）。",
+    "option": [
+      "国歌",
+      "临时国歌",
+      "代国歌",
+      "会歌"
+    ],
+    "answer": "C",
+    "id": "2127965674935418880",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在1949年庆祝中国共产党成立28周年的时候，毛泽东指出:在过去28年的长时期中，我们仅仅做了一件事，这就是（）。",
+    "option": [
+      "取得了革命战争的基本胜利",
+      "取得了新民主主义革命的彻底胜利",
+      "取得了民族的彻底解放与独立",
+      "取得了社会主义革命的基本胜利"
+    ],
+    "answer": "A",
+    "id": "2127965673421275136",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立初期的“银圆之战”和“米棉之战”的直接目的是（）。",
+    "option": [
+      "恢复发展国民经济",
+      "巩固人民民主政权",
+      "解决财政困难",
+      "平抑物价，稳定市场"
+    ],
+    "answer": "D",
+    "id": "2127965672859238400",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在中共十一届三中全会前夕召开的中央工作会议上，邓小平作了（）的讲话，这实际上成为党的十一届三中全会的主题报告。",
+    "option": [
+      "《解放思想，实事求是，团结一致向前看》",
+      "《高举毛泽东思想旗帜，坚持实事求是的原则》",
+      "《坚持党的路线，改进工作方法》",
+      "《反对教条主义，坚持和发展马克思主义》"
+    ],
+    "answer": "A",
+    "id": "2127965673916203008",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立之初，被毛泽东高度评价这个胜利”不亚于淮海战役”的胜利的是（）。",
+    "option": [
+      "解放海南岛",
+      "新解放区进行土地改革",
+      "稳定物价和统一财经",
+      "镇压反革命"
+    ],
+    "answer": "C",
+    "id": "2127965673261891584",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“四马分肥”是社会主义改造中对资本主义企业的赎买方式，指企业利润按国家征收的所得税金、企业公积金、职工福利奖金和（）四部分。",
+    "option": [
+      "职工股份红利",
+      "资方红利",
+      "城市建设附加费",
+      "企业发展税后留存"
+    ],
+    "answer": "B",
+    "id": "2127965669570904064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国第一颗人造地球卫星“东方红一号”成功发射是在（）4月。",
+    "option": [
+      "1969年",
+      "1970年",
+      "1972年",
+      "1976年"
+    ],
+    "answer": "B",
+    "id": "2127965672527888384",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "国民经济恢复任务完成后，中国社会的主要矛盾是（）。",
+    "option": [
+      "工人阶级同资产阶级的矛盾",
+      "农民阶级同资产阶级的矛盾",
+      "人民同地主资产阶级的矛盾",
+      "先进社会制度同落后的生产力的矛盾"
+    ],
+    "answer": "A",
+    "id": "2127965671433175040",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人民代表大会制度作为我国的根本政治制度，是经由1954年9月召开的第一届全国人民代表大会第一次会议通过的（）正式确立的。",
+    "option": [
+      "《中国人民政治协商会议共同纲领》",
+      "《中华人民共和国宪法》",
+      "《中华人民共和国中央人民政府组织法》",
+      "《全国人民代表大会一届一次会议公报》"
+    ],
+    "answer": "B",
+    "id": "2127965672108457984",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1954年9月，第一届全国人民代表大会第一次会议召开，标志着（）在我国的建立。",
+    "option": [
+      "人民代表大会制度",
+      "社会主义制度",
+      "人民民主专政",
+      "人民政府"
+    ],
+    "answer": "A",
+    "id": "2127965669998723072",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1953年至1957年是中国共产党和政府实施第一个五年计划的时期，也被称为新中国工业化的起步时期。在当时的历史条件下，“一五”计划把（）作为经济建设的中心环节。",
+    "option": [
+      "优先发展轻工业",
+      "优先发展重工业",
+      "轻工业、重工业并举",
+      "工业、农业并举"
+    ],
+    "answer": "B",
+    "id": "2127965669906448384",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一个五年计划开始实施的年份是（）。",
+    "option": [
+      "1949年",
+      "1951年",
+      "1953年",
+      "1955年"
+    ],
+    "answer": "C",
+    "id": "2127965671089242112",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在第一个五年计划实施中，成就最突出的行业是（）。",
+    "option": [
+      "交通运输业",
+      "商业",
+      "农业",
+      "工矿业"
+    ],
+    "answer": "D",
+    "id": "2127965673584852992",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "至1956年底，我国基本上完成了对生产资料私有制的社会主义改造，初步建立起（）占绝对优势的社会主义经济制度。",
+    "option": [
+      "公有制",
+      "共有制",
+      "私有制",
+      "集体所有制"
+    ],
+    "answer": "A",
+    "id": "2127965674083975168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共八大确定的我国社会主义经济建设的方针是（）。",
+    "option": [
+      "在综合平衡中稳步前进",
+      "鼓足干劲、力争上游、多快好省",
+      "调整、巩固、充实、提高",
+      "以农业为基础、以工业为主导"
+    ],
+    "answer": "A",
+    "id": "2127965674255941632",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国第一个五年计划的期限是（）。",
+    "option": [
+      "1949—1954年",
+      "1953—1957年",
+      "1952—1956年",
+      "1954—1958年"
+    ],
+    "answer": "B",
+    "id": "2127965672439808000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1955年率团出席亚非会议（万隆会议）的是（）。",
+    "option": [
+      "刘少奇",
+      "周恩来",
+      "陈毅",
+      "宋庆龄"
+    ],
+    "answer": "B",
+    "id": "2127965670162300928",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东在《论十大关系》中指出，在党与非党关系上，要实行（）。",
+    "option": [
+      "亲密合作，友好共事",
+      "长期共存，互相监督",
+      "肝胆相照，荣辱与共",
+      "团结奋斗，共谋大业"
+    ],
+    "answer": "B",
+    "id": "2127965671848411136",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党开始在实践中探索本国建设社会主义道路的标志是（）。",
+    "option": [
+      "第一个五年计划的制定",
+      "中共八大的召开",
+      "过渡时期总路线和总任务的公布",
+      "《论十大关系》的报告"
+    ],
+    "answer": "D",
+    "id": "2127965674675372032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1964年10月16日，我国成功地爆炸了第一颗（），有力地打破了超级大国的核垄断和核讹诈，提高了我国的国际地位。",
+    "option": [
+      "中子弹",
+      "导弹",
+      "原子弹",
+      "氢弹"
+    ],
+    "answer": "C",
+    "id": "2127965670502039552",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党解决我国民族问题的基本政策是（）。",
+    "option": [
+      "民族自治",
+      "民族区域自治",
+      "民族平等",
+      "民族团结"
+    ],
+    "answer": "B",
+    "id": "2127965674595680256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1971年10月25日,第（）联合国大会通过决议，恢复中华人民共和国在联合国的合法席位。",
+    "option": [
+      "22届",
+      "24届",
+      "25届",
+      "26届"
+    ],
+    "answer": "D",
+    "id": "2127965670581731328",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会重新确立的思想路线是（）。",
+    "option": [
+      "解放思想，实事求是",
+      "一切从实际出发",
+      "理论联系实际",
+      "从中国的国情出发"
+    ],
+    "answer": "A",
+    "id": "2127965679809200128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“任何一个民族、一个国家都要学习别的民族、别的国家的长处，学习人家的先进科学技术。”邓小平的这一席话主要强调了（）。",
+    "option": [
+      "实现民族伟大复兴的重要性",
+      "实行对外开放的重要性",
+      "赶超先进国家的重要性",
+      "进行国有企业改革的重要性"
+    ],
+    "answer": "B",
+    "id": "2127965675526815744",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十三大报告在总结中共十一届三中全会以来取得的历史成就的基础上，首次比较系统地阐明了（）。",
+    "option": [
+      "有计划的商品经济理论",
+      "社会主义初级阶段理论",
+      "社会主义市场经济理论",
+      "有市场的计划经济理论"
+    ],
+    "answer": "B",
+    "id": "2127965679326855168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会以后，率先进行经济体制改革的是（）。",
+    "option": [
+      "农村",
+      "城市",
+      "沿海地区",
+      "内地"
+    ],
+    "answer": "A",
+    "id": "2127965679565930496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平著名的南方谈话发表于（）年。",
+    "option": [
+      "1991",
+      "1992",
+      "1993",
+      "1994"
+    ],
+    "answer": "B",
+    "id": "2127965680455122944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1978年12月，中共中央召开了党的十一届三中全会，全会的中心议题是讨论（）。",
+    "option": [
+      "全党工作的重点转移到社会主义现代化建设上来",
+      "通过建立社会主义市场经济体制纲领",
+      "拨乱反正",
+      "确立解放思想、实事求是的思想路线"
+    ],
+    "answer": "A",
+    "id": "2127965675942051840",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1980年5月16日，中共中央、国务院作出《关于广东、福建两省会议纪要》，决定在（）各划出一定范围的区域试办经济特区。",
+    "option": [
+      "深圳、珠海、汕头、福州",
+      "深圳、珠海、海南、厦门",
+      "深圳、珠海、汕头、厦门",
+      "深圳、东莞、厦门、海南"
+    ],
+    "answer": "C",
+    "id": "2127965676285984768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1978年5月1日，《光明日报》发表了题为（）的特约评论员文章，从根本上、理论上否定了“两个凡是＂的错误方针，揭开了真理标准问题讨论的序幕。",
+    "option": [
+      "“实践是检验真理的唯一标准”",
+      "“一切主观世界的东西都要接受实践的检验”",
+      "“马克思主义的一个最基本的原则”",
+      "“解放思想，实事求是”"
+    ],
+    "answer": "A",
+    "id": "2127965676030132224",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "改革开放与社会主义现代化建设的关系是（）。",
+    "option": [
+      "改革开放是社会主义现代化建设的目的",
+      "改革开放是社会主义现代化建设的动力",
+      "社会主义现代化建设是改革开放的前提",
+      "改革开放保证了现代化建设的方向"
+    ],
+    "answer": "B",
+    "id": "2127965680534814720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1979年4月5日至28日,中共中央召开工作会议，主要讨论经济调整问题。会议通过了中央提出的调整国民经济的八字方针，即（）。",
+    "option": [
+      "调整、巩固、充实、提高",
+      "调整、改革、充实、提高",
+      "调整、改革、整顿、提高",
+      "调整、改革、整顿、发展"
+    ],
+    "answer": "C",
+    "id": "2127965676193710080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1986年，科学家王大珩、王涂昌、陈芳允等上书中共中央，提出发展高科技的建议。这一建议后来被称为著名的（）。",
+    "option": [
+      "星火计划",
+      "菜篮子工程",
+      "\"863\"计划",
+      "\"985\"计划"
+    ],
+    "answer": "C",
+    "id": "2127965676361482240",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "歌曲“我们唱着东方红，当家作主站起来，我们讲着春天的故事，改革开放富起来”中，带领中国人民”站起来”和“富起来”的伟大领袖分别是（）。",
+    "option": [
+      "毛泽东、周恩来",
+      "毛泽东、邓小平",
+      "周恩来、邓小平",
+      "江泽民、胡锦涛"
+    ],
+    "answer": "B",
+    "id": "2127965680614506496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十五大载入史册的标志是（）。",
+    "option": [
+      "在理论认识上突破姓“资＂姓“社”和姓“公”姓“私”的束缚",
+      "提出社会主义初级阶段的基本纲领",
+      "高举邓小平理论的伟大旗帜",
+      "制定跨世纪的宏伟蓝图"
+    ],
+    "answer": "C",
+    "id": "2127965679406546944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六届三中全会以邓小平理论和“三个代表”重要思想为指导，提出了（）的科学发展观。",
+    "option": [
+      "统筹经济社会发展",
+      "以人为本、全面协调可持续发展",
+      "以经济建设为中心",
+      "人与社会和谐发展"
+    ],
+    "answer": "B",
+    "id": "2127965678810955776",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大报告指出，我们党召开具有重大历史意义的十一届三中全会，开启了改革开放历史新时期。新时期最显著的成就是（）。",
+    "option": [
+      "改革开放",
+      "快速发展",
+      "与时俱进",
+      "社会和谐"
+    ],
+    "answer": "B",
+    "id": "2127965679062614016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大关于党章（修正案）决议，第一次将（）写入党章。",
+    "option": [
+      "科学发展观",
+      "“三个代表”重要思想",
+      "全面建设小康社会",
+      "中国特色社会主义理论体系"
+    ],
+    "answer": "A",
+    "id": "2127965679154888704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]

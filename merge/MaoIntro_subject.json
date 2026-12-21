@@ -14863,5 +14863,4033 @@
     "collectedAt": "2026-06-01",
     "appearCount": 402,
     "type": "rightWrong"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，____是中国式现代化的重要保障。",
+    "option": "",
+    "answer": "法治",
+    "id": "2127965668828512256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，加快经济社会发展全面绿色转型，建设____。",
+    "option": "",
+    "answer": "美丽中国",
+    "id": "2127965667465363456",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，国家安全是中国式现代化行稳致远的____。",
+    "option": "",
+    "answer": "重要基础",
+    "id": "2127965668585242624",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____标志着中国共产党独立领导革命战争、创建人民军队和武装夺取政权的开端，开启了中国革命新纪元。",
+    "option": "",
+    "answer": "南昌起义",
+    "id": "2127965666458730496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，法治是中国式现代化的____。",
+    "option": "",
+    "answer": "重要保障",
+    "id": "2127965668383916032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国式现代化的必然要求。",
+    "option": "",
+    "answer": "城乡融合发展",
+    "id": "1871089659396751360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，科学的____、有效的____是发挥社会主义市场经济体制优势的内在要求。",
+    "option": "",
+    "answer": "宏观调控，政府治理",
+    "id": "2127965668056760320",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）是一个国家、一个民族发展中更基本、更深沉、更持久的力量。",
+    "option": [
+      "道路自信",
+      "理论自信",
+      "制度自信",
+      "文化自信"
+    ],
+    "answer": "D",
+    "id": "2127965668908204032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的七大指出毛泽东思想是“中国化的马克思主义”。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665326268416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实践证明，中国共产党为什么能，中国特色社会主义为什么好，归根到底是____，是____。",
+    "option": "",
+    "answer": "马克思主义行，中国化时代化的马克思主义行",
+    "id": "1798736709190418432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1927年11月，湘赣边界第一个红色政权——茶陵县工农兵政府成立。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665976385536",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持和加强党的全面领导，坚持党要管党、全面从严治党，以加强党的长期执政能力建设、先进性和纯洁性建设为主线，以党的（）为统领。",
+    "option": [
+      "组织建设",
+      "政治建设",
+      "思想建设",
+      "作风建设"
+    ],
+    "answer": "B",
+    "id": "2127965668992090112",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，建设强大____，加快构建____。",
+    "option": "",
+    "answer": "国内市场，新发展格局",
+    "id": "2127965666869772288",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，优化区域____，促进区域协调发展。",
+    "option": "",
+    "answer": "经济布局",
+    "id": "2127965667205316608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，建设____，巩固壮大实体经济根基。",
+    "option": "",
+    "answer": "现代化产业体系",
+    "id": "2127965666697805824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是我们的最大政治优势，是我国改革开放成功推进的根本保证，要把党的领导贯穿改革各方面全过程，确保改革始终沿着正确政治方向前进。",
+    "option": "",
+    "answer": "坚持党的全面领导",
+    "id": "1871089658889240576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "共产国际代表____和____出席了中共一大。",
+    "option": "",
+    "answer": "马林，尼克尔斯基",
+    "id": "2127965666374844416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1920年8月，​《共产党宣言》中文全译本出版，成为马克思主义在中国传播史上的一件大事。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665817001984",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了新时代中国特色社会主义的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠\r\n",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "D",
+    "id": "2127965669319245824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，加快农业农村现代化，扎实推进____。",
+    "option": "",
+    "answer": "乡村全面振兴",
+    "id": "2127965667125624832",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "五四运动中，中国____开始以独立的姿态登上政治舞台。",
+    "option": "",
+    "answer": "工人阶级",
+    "id": "2127965666215460864",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义必须中国化才能落地生根、本土化才能深入人心。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665233993728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，高质量发展是全面建设社会主义现代化国家的____。",
+    "option": "",
+    "answer": "首要任务",
+    "id": "2127965667884793856",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持和发展马克思主义，必须同____相结合、同____相结合。",
+    "option": "",
+    "answer": "中国具体实际，中华优秀传统文化",
+    "id": "1798736709186224129",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____由大革命失败到土地革命战争兴起的历史性转。",
+    "option": "",
+    "answer": "八七会议",
+    "id": "2127965666538422272",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，加快高水平____，引领发展____。",
+    "option": "",
+    "answer": "科技自立自强，新质生产力",
+    "id": "2127965666785886208",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进马克思主义中国化时代化，是马克思主义理论本身发展的____。",
+    "option": "",
+    "answer": "内在要求",
+    "id": "1798736709182029826",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____、____是发挥社会主义市场经济体制优势的内在要求。",
+    "option": "",
+    "answer": "科学的宏观调控，有效的政府治理",
+    "id": "1871089659350614016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了改革开放和社会主义现代化建设的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "C",
+    "id": "2127965669071781888",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "大革命的失败，从客观方面说，这时党还处在幼年时期，缺乏应对复杂环境的政治经验，还不善于将马克思主义基本原理同中国革命具体实际结合起来。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965665896693760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，____是中国式现代化的鲜明标识。",
+    "option": "",
+    "answer": "开放",
+    "id": "2127965668748820480",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，____、____、____是中国式现代化的基础性、战略性支撑。",
+    "option": "",
+    "answer": "教育，科技，人才",
+    "id": "2127965667964485632",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会强调，党的领导是进一步全面深化改革、推进中国式现代化的____。",
+    "option": "",
+    "answer": "根本保证",
+    "id": "2127965668669128704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，激发全民族文化____活力，繁荣发展社会主义文化。",
+    "option": "",
+    "answer": "创新创造",
+    "id": "2127965667293396992",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，高水平社会主义市场经济体制是中国式现代化的____。",
+    "option": "",
+    "answer": "重要保障",
+    "id": "2127965667800907776",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是改革的重要保障。",
+    "option": "",
+    "answer": "坚持全面依法治国",
+    "id": "1871089659103150080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "古田会议确立了____、____的原则。",
+    "option": "",
+    "answer": "思想建党，政治建军",
+    "id": "2127965666613919744",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，扩大高水平____，开创合作共赢新局面。",
+    "option": "",
+    "answer": "对外开放",
+    "id": "2127965667037544448",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会是新的历史起点上____、____的总动员、总部署。",
+    "option": "",
+    "answer": "进一步全面深化改革，推进中国式现代化",
+    "id": "1871089658796965888",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新文化运动是以社会主义为救国方案。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965665653424128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党的最早组织是在上海建立的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665099776000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，开放是中国式现代化的____。",
+    "option": "",
+    "answer": "鲜明标识",
+    "id": "2127965668224532480",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是改革的根本立场，要尊重人民主体地位和首创精神，人民有所呼、改革有所应，善于汇集民智、凝聚民心，使改革发展成果更多更公平惠及全体人民。",
+    "option": "",
+    "answer": "坚持以人民为中心",
+    "id": "1871089658952155136",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "《中共中央关于进一步全面深化改革、推进中国式现代化的决定》强调指出：推动____、____、____更好相适应，为中国式现代化提供强大动力和制度保障。",
+    "option": "",
+    "answer": "生产关系和生产力，上层建筑和经济基础，国家治理和社会发展",
+    "id": "1871089659497414656",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了新民主主义革命的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "A",
+    "id": "2127965669231165440",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义要在中国发挥指导作用，就必须中国化时代化。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665494040576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，推进国家安全体系和能力现代化，建设更高水平____。",
+    "option": "",
+    "answer": "平安中国",
+    "id": "2127965667545055232",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，加快构建高水平社会主义市场经济体制，增强____动力。",
+    "option": "",
+    "answer": "高质量发展",
+    "id": "2127965666957852672",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进马克思主义中国化时代化，是马克思主义理论本身发展的内在要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665410154496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____标志新民主主义革命的伟大开端。",
+    "option": "",
+    "answer": "五四运动",
+    "id": "2127965666139963392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进马克思主义中国化时代化，是解决中国实际问题的____。",
+    "option": "",
+    "answer": "客观需要",
+    "id": "1798736709186224128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是改革的重要思想方法和工作方法。",
+    "option": "",
+    "answer": "坚持系统观念",
+    "id": "1871089659157676032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1915年9月，陈独秀在上海创办《青年杂志》​，后改名《新青年》​，新文化运动由此发端。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665573732352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，发展全过程人民民主是中国式现代化的____。",
+    "option": "",
+    "answer": "本质要求",
+    "id": "2127965668304224256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会指出，进一步全面深化改革的总目标是继续完善和发展____，推进国家治理体系和治理能力____。",
+    "option": "",
+    "answer": "中国特色社会主义制度，现代化",
+    "id": "2127965667712827392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是改革的本质要求。",
+    "option": "",
+    "answer": "坚持守正创新",
+    "id": "1871089659002486784",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，加大保障和改善民生力度，扎实推进全体人民____。",
+    "option": "",
+    "answer": "共同富裕",
+    "id": "2127965667373088768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1920年3月，李大钊在北京大学组织成立马克思学说研究会，这是中国最早的学习和研究马克思主义的团体。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965665737310208",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "一百年来，党领导人民（）（），创造了社会主义革命和建设的伟大成就。",
+    "option": [
+      "浴血奋战、百折不挠",
+      "自力更生、发愤图强",
+      "解放思想、锐意进取",
+      "自信自强、守正创新"
+    ],
+    "answer": "B",
+    "id": "2127965669151473664",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是在中国举起十月革命旗帜的第一人，是中国最早的马克思主义传播者。",
+    "option": "",
+    "answer": "李大钊",
+    "id": "2127965666060271616",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是新时代全面深化改革的鲜明特点。",
+    "option": "",
+    "answer": "坚持以制度建设为主线",
+    "id": "1871089659052818432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，城乡融合发展是中国式现代化的____。",
+    "option": "",
+    "answer": "必然要求",
+    "id": "2127965668132257792",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届三中全会提出，在发展中保障和改善民生是中国式现代化的____。",
+    "option": "",
+    "answer": "重大任务",
+    "id": "2127965668476190720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届四中全会提出，如期实现建军一百年奋斗目标，高质量推进国防和军队____。",
+    "option": "",
+    "answer": "现代化",
+    "id": "2127965667633135616",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国式现代化的重要保障。",
+    "option": "",
+    "answer": "高水平社会主义市场经济体制",
+    "id": "1871089659455471616",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "最早酝酿在中国建立共产党的是____和____。",
+    "option": "",
+    "answer": "陈独秀，李大钊",
+    "id": "2127965666295152640",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，和人民群众紧密地联系在一起的作风，以及自我批评的作风，是中国共产党区别于其他任何政党的显著标志。",
+    "option": "",
+    "answer": "理论和实践相结合的作风",
+    "id": "1798736709198807040",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是我们党一切行动的根本出发点和落脚点，是我们党区别于其他一切政党的根本标志。",
+    "option": "",
+    "answer": "全心全意为人民服务",
+    "id": "1798736709203001345",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实事求是，是马克思主义的根本观点，是中国共产党人认识世界、改造世界的根本要求，是我们党的基本（）、（）、（）。",
+    "option": [
+      "思想方法",
+      "认识方法",
+      "工作方法",
+      "领导方法"
+    ],
+    "answer": "ACD",
+    "id": "2127965669403131904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____、____，是我们党的鲜明特色和光荣传统。",
+    "option": "",
+    "answer": "注重思想建党，理论强党",
+    "id": "1798736709194612737",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东在《中国革命和中国共产党》中论述了民主革命和社会主义革命的关系。他指出:“民主革命是社会主义革命的必要准备，社会主义革命是民主革命的必然趋势。”这两个革命阶段能够有机连接的原因是（）。",
+    "option": [
+      "资本主义道路在中国行不通",
+      "俄国十月革命为中国提供了经验",
+      "民主革命中包含了社会主义因素",
+      "中国国情决定中国革命必须分两步走"
+    ],
+    "answer": "C",
+    "id": "2127965671940685824",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "半殖民地半封建的社会性质决定了中国共产党领导的革命包括民主主义革命和社会主义革命两个阶段，这是两个性质相同的革命过程。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965670753697792",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东思想的活的灵魂，是贯串于上述各个组成部分的立场、观点和方法，它们有三个基本方面，即____、____、____。",
+    "option": "",
+    "answer": "实事求是，群众路线，独立自主",
+    "id": "1798736709198807041",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是毛泽东思想的基本点，是毛泽东思想的精髓。",
+    "option": "",
+    "answer": "实事求是",
+    "id": "1798736709198807042",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "群众路线，就是____，____，____，____，把党的正确主张变为群众的自觉行动。",
+    "option": "",
+    "answer": "一切为了群众，一切依靠群众，从群众中来，到群众中去",
+    "id": "1798736709203001344",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____都是我们党的生命线和根本工作路线，是我们党永葆青春活力和战斗力的重要传家宝。",
+    "option": "",
+    "answer": "群众路线",
+    "id": "1798736709207195648",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东指出，____、____和____，是中国共产党在中国革命中战胜敌人的三大法宝。",
+    "option": "",
+    "answer": "统一战线，武装斗争，党的建设",
+    "id": "1798736709190418434",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是团结全党进行伟大政治斗争的中心环节。",
+    "option": "",
+    "answer": "掌握思想教育",
+    "id": "1798736709194612736",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是解决中国革命问題的基本前提。",
+    "option": "",
+    "answer": "认清中国国情",
+    "id": "1798736709211389953",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命最基本的动力。",
+    "option": "",
+    "answer": "无产阶级",
+    "id": "2061279386945978368",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "革命的根本问题是____。",
+    "option": "",
+    "answer": "政权问题",
+    "id": "1798736709219778562",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命最基本的动力。",
+    "option": "",
+    "answer": "无产阶级",
+    "id": "1798736709219778560",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "城市小资产阶级，包括广大的____、小商人、____和自由职业者。",
+    "option": "",
+    "answer": "知识分子，手工业者",
+    "id": "2061279698469519360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命的特点和优点之一。",
+    "option": "",
+    "answer": "武装斗争",
+    "id": "1798736709236555776",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新民主主义革命总路线的内容，即无产阶级领导的，人民大众的，____、____和____的革命。",
+    "option": "",
+    "answer": "反对帝国主义，封建主义，官僚资本主义",
+    "id": "1798736709215584256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命的主力军。",
+    "option": "",
+    "answer": "农民",
+    "id": "1798736709219778561",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命的特点和优点之一。",
+    "option": "",
+    "answer": "武装斗争",
+    "id": "2061279873569128448",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是新民主主义革命的题中应有之义。",
+    "option": "",
+    "answer": "没收官僚资本归新民主主义国家所有",
+    "id": "1798736709228167168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命的主要形式，是农村根据地建设和土地革命的强有力保证",
+    "option": "",
+    "answer": "武装斗争",
+    "id": "1798736709228167170",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是新民主主义革命的主要内容。",
+    "option": "",
+    "answer": "没收封建地主阶级的土地归农民所有",
+    "id": "1798736709223972865",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是解决中国革命问題的基本前提。",
+    "option": "",
+    "answer": "认清中国国情",
+    "id": "2061279206393774080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命的基本内容。",
+    "option": "",
+    "answer": "土地革命",
+    "id": "1798736709228167169",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____社会，这是近代中国最基本的国情。",
+    "option": "",
+    "answer": "半殖民地半封建",
+    "id": "1798736709211389954",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国革命的首要对象。",
+    "option": "",
+    "answer": "帝国主义",
+    "id": "1798736709215584257",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共六届六中全会肯定了毛泽东在全党的领导地位，第一次完整提出民主集中制的“四个服从”原则：()。",
+    "option": [
+      "党员个人服从党的组织",
+      "少数服从多数",
+      "下级组织服从上级组织",
+      "全党各个组织和全体党员服从党的全国代表大会和中央委员会"
+    ],
+    "answer": "ABCD",
+    "id": "2127965674427908096",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新民主主义革命胜利的根本原因是（）。",
+    "option": [
+      "中国共产党的正确领导",
+      "国民政府反动统治的腐朽",
+      "战略战术正确",
+      "拥有一支人民军队并开展武装斗争"
+    ],
+    "answer": "A",
+    "id": "2127965672779546624",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1955年9月，中华人民共和国主席授予中国人民解放军军官以中华人民共和国元帅军衔及授予有功人员勋章典礼在北京隆重举行，朱德等10人被授予元帅军衔。十大元帅不包括（）。",
+    "option": [
+      "林彪",
+      "罗荣桓",
+      "叶剑英",
+      "粟裕"
+    ],
+    "answer": "D",
+    "id": "2127965670082609152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "农业合作化运动中，采取了依靠贫下中农、团结中农、限制富农的政策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965672020377600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党在过渡时期的总路线和总任务是()。",
+    "option": [
+      "实现对资本主义工商业的社会主义改造",
+      "实现对农业的社会主义改造",
+      "实现对手工业的社会主义改造",
+      "逐步实现国家的社会主义工业化"
+    ],
+    "answer": "ABCD",
+    "id": "2127965674767646720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1953年，党先后作出关于农业生产互助合作的决议和关于发展农业生产合作社的决议。两个决议要求按照积极发展、稳步前进的方针和（）的原则，采取典型示范和逐步推广的方法，把农业互助合作当作一件大事去做。",
+    "option": [
+      "集体所有",
+      "自愿互利",
+      "统一经营",
+      "民主讨论"
+    ],
+    "answer": "B",
+    "id": "2127965669826756608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立时，中国与外国政府建立外交关系的原则是（）。①原有外交关系有效②遵循平等互利原则③互相尊重领土主权④互相给予最惠国待遇",
+    "option": [
+      "②③",
+      "①④",
+      "①②③",
+      "②③④"
+    ],
+    "answer": "A",
+    "id": "2127965673182199808",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "从中华人民共和国成立，到____，这是一个过渡时期。",
+    "option": "",
+    "answer": "社会主义改造基本完成",
+    "id": "1798736709240750080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一个宣布与新中国建立外交关系的社会主义国家是（）。",
+    "option": [
+      "苏联",
+      "蒙古",
+      "朝鲜",
+      "罗马尼亚"
+    ],
+    "answer": "A",
+    "id": "2127965671173128192",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立第一个起到临时宪法作用的是（）。",
+    "option": [
+      "《中华民国临时约法》",
+      "《中华人民共和国宪法》",
+      "《土地改革法》",
+      "《共同纲领》"
+    ],
+    "answer": "D",
+    "id": "2127965673018621952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国新民主主义革命取得胜利的原因主要是有了无产阶级政党的领导。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675015110656",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国人民政治协商会议第一次全体会议决定，以《义勇军进行曲》为代国歌。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965674847338496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中华人民共和国成立的伟大意义是()。",
+    "option": [
+      "结束了100多年来帝国主义勾结封建统治者剥削压迫中国各族人民和内外战乱频繁、国家四分五裂的局面",
+      "实现了梦寐以求的民族解放和国家独立，开辟了中国历史的新纪元",
+      "深刻影响了世界历史发展进程，在约占世界人口1/4、领土面积位于世界第三的中国，冲破了帝国主义的东方战线",
+      "大大加强了世界和平民主和社会主义阵营的力量，极大地改变了世界政治格局"
+    ],
+    "answer": "ABCD",
+    "id": "2127965675266768896",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "过渡时期总路线所指的“过渡时期”是（）。",
+    "option": [
+      "从新中国成立到国民经济恢复",
+      "从国民经济恢复到社会主义改造基本完成",
+      "从新中国成立到社会主义改造基本完成",
+      "从新中国成立到社会主义现代化实现"
+    ],
+    "answer": "C",
+    "id": "2127965671600947200",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1950年5月1日颁行的《中华人民共和国婚姻法》是新中国制定的第一部法律。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965669734481920",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的七届二中全会提出了使中国“稳步地由农业国转变为工业国，____”即“两个转变”同时并举的思想。",
+    "option": "",
+    "answer": "由新民主主义国家转变为社会主义国家",
+    "id": "1798736709236555778",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立从根本上结束了100多年来中华民族受帝国主义侵略压迫的历史。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965672938930176",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在过渡时期总路线的主要内容被概括为“____”。",
+    "option": "",
+    "answer": "一化三改",
+    "id": "1928358277070979072",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中华人民共和国第一届全国人民代表大会召开时间是（）。",
+    "option": [
+      "1949年10月",
+      "1950年9月",
+      "1953年10月",
+      "1954年9月"
+    ],
+    "answer": "D",
+    "id": "2127965675354849280",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "关于新中国的对外关系，毛泽东在1949年的上半年先后提出了三条基本原则，并形象地概括为:＂另起炉灶”“打扫干净屋子再请客”和（）。",
+    "option": [
+      "“独辟蹊径”",
+      "“一边倒”",
+      "“礼尚往来”",
+      "＂赶鸭子上架”"
+    ],
+    "answer": "B",
+    "id": "2127965671340900352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义革命和建设时期周期为（）。",
+    "option": [
+      "1940年—1978年",
+      "1945年—1978年",
+      "1956年—1978年",
+      "1949年—1978年"
+    ],
+    "answer": "D",
+    "id": "2127965672188149760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "按照《中国人民政治协商会议共同纲领》规定，中华人民共和国实行的是工人阶级领导的，以工农联盟基础的、团结各民主阶级和国内各民族的（）的国家。",
+    "option": [
+      "人民民主专政",
+      "无产阶级专政",
+      "工农民主专政",
+      "工人阶级专政"
+    ],
+    "answer": "A",
+    "id": "2127965670674006016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国第一部社会主义类型的宪法通过并颁布实施是在（）年。",
+    "option": [
+      "1949",
+      "1952",
+      "1954",
+      "1982"
+    ],
+    "answer": "C",
+    "id": "2127965672355921920",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立后制定的第一部基本法律是（）。",
+    "option": [
+      "《中华人民共和国民族区域自治实施纲要》",
+      "《中华人民共和国婚姻法》",
+      "《中华人民共和国土地改革法》",
+      "《中华人民共和国工会法》"
+    ],
+    "answer": "B",
+    "id": "2127965673098313728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在新解放区进行的土地改革，是在人民革命战争已经取得全国胜利，统一的人民政权已经建立的条件下进行的。土地改革的目的是实行国家土地所有制。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965673752625152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国在20世纪50年代的主要外交活动有()。",
+    "option": [
+      "提出和平共处五项原则",
+      "参加日内瓦国际会议",
+      "参加万隆会议",
+      "提出三个世界的理论"
+    ],
+    "answer": "ABC",
+    "id": "2127965673341583360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "从1949年10月中华人民共和国成立到1956年基本完成社会主义改造，我国相继实现了()，()的两个历史性转变。",
+    "option": [
+      "从半殖民地半封建社会到民族独立、人民当家作主的新社会",
+      "从资本主义社会到民族独立、人民当家作主的新社会",
+      "从新民主主义到社会主义",
+      "从旧民主主义到新民主主义"
+    ],
+    "answer": "AC",
+    "id": "2127965670841778176",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共八大坚持了1956年5月党中央提出的()，即()的经济建设方针。",
+    "option": [
+      "既反保守又反冒进",
+      "在综合平衡中稳步前进",
+      "层层抬高计划指标",
+      "利用国际缓和形势加快建设步伐"
+    ],
+    "answer": "AB",
+    "id": "2127965674176249856",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1956年，社会主义基本制度的全面确立标志着中国进入开始全面建设社会主义的历史阶段。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965670334267392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国政府第一次公开提出和平解决台湾问题的方针，是在（）中。",
+    "option": [
+      "全国人大常委会《告台湾同胞书》",
+      "《论十大关系》",
+      "第26届联合国大会",
+      "中美上海公报"
+    ],
+    "answer": "A",
+    "id": "2127965675094802432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国社会主义改造提前完成，开始进入社会主义初级阶段的时间是（）。",
+    "option": [
+      "1956年春",
+      "1956年夏",
+      "1956年秋",
+      "1956年底"
+    ],
+    "answer": "D",
+    "id": "2127965672611774464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党提出了过渡时期总路线是在（）年。",
+    "option": [
+      "1956",
+      "1952",
+      "1953",
+      "1955"
+    ],
+    "answer": "C",
+    "id": "2127965670921469952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在对资本主义工商业的社会主义改造中，所谓初、中级国家资本主义的主要含义是，社会主义国家对资本主义工商业采取（）。",
+    "option": [
+      "公私合营的方式进行所有制改造",
+      "加工订货的方式纳入国家计划轨道",
+      "民主改革的方式使工人当家做主",
+      "通过财政税收信贷等手段干预生产过程"
+    ],
+    "answer": "B",
+    "id": "2127965673664544768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在中共八大发言中，陈云提出了（）的重要意见，受到重视，为大会决议所采纳，这是探索我国经济体制改革的尝试。",
+    "option": [
+      "既反保守，又反冒进",
+      "给地方和企业适当下放权力",
+      "加强宏观调控，保持综合平衡",
+      "“三个主体，三个补充\""
+    ],
+    "answer": "D",
+    "id": "2127965673836511232",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国人民政治协商会议第一届全体会议决定，以《义勇军进行曲》为（）。",
+    "option": [
+      "国歌",
+      "临时国歌",
+      "代国歌",
+      "会歌"
+    ],
+    "answer": "C",
+    "id": "2127965674935418880",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在1949年庆祝中国共产党成立28周年的时候，毛泽东指出:在过去28年的长时期中，我们仅仅做了一件事，这就是（）。",
+    "option": [
+      "取得了革命战争的基本胜利",
+      "取得了新民主主义革命的彻底胜利",
+      "取得了民族的彻底解放与独立",
+      "取得了社会主义革命的基本胜利"
+    ],
+    "answer": "A",
+    "id": "2127965673421275136",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立初期的“银圆之战”和“米棉之战”的直接目的是（）。",
+    "option": [
+      "恢复发展国民经济",
+      "巩固人民民主政权",
+      "解决财政困难",
+      "平抑物价，稳定市场"
+    ],
+    "answer": "D",
+    "id": "2127965672859238400",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共八大指出，在我国社会主义制度已经建立的情况下，国内的主要矛盾已经不是社会主义同资本主义的矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965674335633408",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在中共十一届三中全会前夕召开的中央工作会议上，邓小平作了（）的讲话，这实际上成为党的十一届三中全会的主题报告。",
+    "option": [
+      "《解放思想，实事求是，团结一致向前看》",
+      "《高举毛泽东思想旗帜，坚持实事求是的原则》",
+      "《坚持党的路线，改进工作方法》",
+      "《反对教条主义，坚持和发展马克思主义》"
+    ],
+    "answer": "A",
+    "id": "2127965673916203008",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一届全国人民代表大会选举的人大常委会委员长是董必武。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965671261208576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新中国成立之初，被毛泽东高度评价这个胜利”不亚于淮海战役”的胜利的是（）。",
+    "option": [
+      "解放海南岛",
+      "新解放区进行土地改革",
+      "稳定物价和统一财经",
+      "镇压反革命"
+    ],
+    "answer": "C",
+    "id": "2127965673261891584",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "针对执政党的特点，毛泽东始终把坚持实事求是和密切联系群众作为党风建设的重点。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965674004283392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“四马分肥”是社会主义改造中对资本主义企业的赎买方式，指企业利润按国家征收的所得税金、企业公积金、职工福利奖金和（）四部分。",
+    "option": [
+      "职工股份红利",
+      "资方红利",
+      "城市建设附加费",
+      "企业发展税后留存"
+    ],
+    "answer": "B",
+    "id": "2127965669570904064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一个五年计划的完成完全改变了我国工农业总产值中以农业为主的局面。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965671009550336",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "过渡时期社会主义建设总路线的主体是实现国家的工业化。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965671512866816",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1956年我国的社会主义改造对象是()。",
+    "option": [
+      "官僚资本主义的社会主义改造",
+      "个体农业的社会主义改造",
+      "手工业的社会主义改造",
+      "资本主义工商业的社会主义改造"
+    ],
+    "answer": "BCD",
+    "id": "2127965670241992704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国社会主义制度初步建立起来是在农业合作化基本完成以后。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965672699854848",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国第一颗人造地球卫星“东方红一号”成功发射是在（）4月。",
+    "option": [
+      "1969年",
+      "1970年",
+      "1972年",
+      "1976年"
+    ],
+    "answer": "B",
+    "id": "2127965672527888384",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "国民经济恢复任务完成后，中国社会的主要矛盾是（）。",
+    "option": [
+      "工人阶级同资产阶级的矛盾",
+      "农民阶级同资产阶级的矛盾",
+      "人民同地主资产阶级的矛盾",
+      "先进社会制度同落后的生产力的矛盾"
+    ],
+    "answer": "A",
+    "id": "2127965671433175040",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "人民代表大会制度作为我国的根本政治制度，是经由1954年9月召开的第一届全国人民代表大会第一次会议通过的（）正式确立的。",
+    "option": [
+      "《中国人民政治协商会议共同纲领》",
+      "《中华人民共和国宪法》",
+      "《中华人民共和国中央人民政府组织法》",
+      "《全国人民代表大会一届一次会议公报》"
+    ],
+    "answer": "B",
+    "id": "2127965672108457984",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1954年9月，第一届全国人民代表大会第一次会议召开，标志着（）在我国的建立。",
+    "option": [
+      "人民代表大会制度",
+      "社会主义制度",
+      "人民民主专政",
+      "人民政府"
+    ],
+    "answer": "A",
+    "id": "2127965669998723072",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在新民主主义社会中，存在着五种经济成分，即社会主义性质的国营经济、半社会主义性质的合作社经济、____、私人资本主义经济和国家资本主义经济。",
+    "option": "",
+    "answer": "农民和手工业者的个体经济",
+    "id": "1798736709236555777",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“一化”是指____。",
+    "option": "",
+    "answer": "社会主义工业化",
+    "id": "1928358277117116416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "农业社会主义改造大体上经历了____、____和高级社三个发展阶段。",
+    "option": "",
+    "answer": "互助组，初级社",
+    "id": "2061280062275059712",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "用____的方法改造资本主义工商业。",
+    "option": "",
+    "answer": "和平赎买",
+    "id": "1798736709244944385",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中华人民共和国成立，标志着中国社会主义初级阶段的开始。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965675187077120",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在这个过渡时期的总路线和总任务，是要在一个相当长的时期内，逐步实现国家的社会主义工业化，并逐步实现国家对农业、____的社会主义改造。",
+    "option": "",
+    "answer": "对手工业和对资本主义工商业",
+    "id": "1798736709240750081",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1953年至1957年是中国共产党和政府实施第一个五年计划的时期，也被称为新中国工业化的起步时期。在当时的历史条件下，“一五”计划把（）作为经济建设的中心环节。",
+    "option": [
+      "优先发展轻工业",
+      "优先发展重工业",
+      "轻工业、重工业并举",
+      "工业、农业并举"
+    ],
+    "answer": "B",
+    "id": "2127965669906448384",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "第一个五年计划开始实施的年份是（）。",
+    "option": [
+      "1949年",
+      "1951年",
+      "1953年",
+      "1955年"
+    ],
+    "answer": "C",
+    "id": "2127965671089242112",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在第一个五年计划实施中，成就最突出的行业是（）。",
+    "option": [
+      "交通运输业",
+      "商业",
+      "农业",
+      "工矿业"
+    ],
+    "answer": "D",
+    "id": "2127965673584852992",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "至1956年底，我国基本上完成了对生产资料私有制的社会主义改造，初步建立起（）占绝对优势的社会主义经济制度。",
+    "option": [
+      "公有制",
+      "共有制",
+      "私有制",
+      "集体所有制"
+    ],
+    "answer": "A",
+    "id": "2127965674083975168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“三改”是指对个体农业、____和____的社会主义改造。",
+    "option": "",
+    "answer": "手工业，资本主义工商业",
+    "id": "1928358277167448064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共八大确定的我国社会主义经济建设的方针是（）。",
+    "option": [
+      "在综合平衡中稳步前进",
+      "鼓足干劲、力争上游、多快好省",
+      "调整、巩固、充实、提高",
+      "以农业为基础、以工业为主导"
+    ],
+    "answer": "A",
+    "id": "2127965674255941632",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在党的八大上邓小平被选为党的总书记。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965673500966912",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义三大改造是指新中国成立初期，中国共产党在全国范围内组织的对于农业、手工业和资本主义工商业进行的社会主义改造。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965672276230144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "初级形式的国家资本主义是国家对私营工商业实行____、计划订货、____、经销代销等。",
+    "option": "",
+    "answer": "委托加工，统购包销",
+    "id": "2061280218546438144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "我国第一个五年计划的期限是（）。",
+    "option": [
+      "1949—1954年",
+      "1953—1957年",
+      "1952—1956年",
+      "1954—1958年"
+    ],
+    "answer": "B",
+    "id": "2127965672439808000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1955年率团出席亚非会议（万隆会议）的是（）。",
+    "option": [
+      "刘少奇",
+      "周恩来",
+      "陈毅",
+      "宋庆龄"
+    ],
+    "answer": "B",
+    "id": "2127965670162300928",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东在《论十大关系》中指出，在党与非党关系上，要实行（）。",
+    "option": [
+      "亲密合作，友好共事",
+      "长期共存，互相监督",
+      "肝胆相照，荣辱与共",
+      "团结奋斗，共谋大业"
+    ],
+    "answer": "B",
+    "id": "2127965671848411136",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党开始在实践中探索本国建设社会主义道路的标志是（）。",
+    "option": [
+      "第一个五年计划的制定",
+      "中共八大的召开",
+      "过渡时期总路线和总任务的公布",
+      "《论十大关系》的报告"
+    ],
+    "answer": "D",
+    "id": "2127965674675372032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对于政治思想领域的人民内部矛盾，实行“团结一批评—团结”的方针，坚持____、____的方法；",
+    "option": "",
+    "answer": "说服教育，讨论",
+    "id": "1798736709249138690",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "周恩来提出了____中的绝大部分是工人阶级一部分的观点。",
+    "option": "",
+    "answer": "知识分子",
+    "id": "1798736709261721602",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1964年10月16日，我国成功地爆炸了第一颗（），有力地打破了超级大国的核垄断和核讹诈，提高了我国的国际地位。",
+    "option": [
+      "中子弹",
+      "导弹",
+      "原子弹",
+      "氢弹"
+    ],
+    "answer": "C",
+    "id": "2127965670502039552",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东强调，____是社会主义国家政治生活的主题。",
+    "option": "",
+    "answer": "关于正确处理人民内部矛盾的问题",
+    "id": "1798736709257527296",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会前，取得探索中国社会主义建设的重要成果有()。",
+    "option": [
+      "《论十大关系》的发表",
+      "中共八大召开及其重要决策",
+      "《关于正确处理人民内部矛盾的问题》的发表",
+      "“大跃进”的发动"
+    ],
+    "answer": "ABC",
+    "id": "2127965674507599872",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1964年底，周恩来在三届全国人大一次会议上所作的政府工作报告中正式宣布，“把我国建设成为一个具有____、____、____的社会主义强国”。",
+    "option": "",
+    "answer": "现代农业，现代工业，现代国防和现代科学技术",
+    "id": "1798736709261721601",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东强调：在我们面前有两类社会矛盾，这就是____，这是两类性质完全不同的矛盾。",
+    "option": "",
+    "answer": "敌我矛盾和人民内部矛盾",
+    "id": "1798736709249138689",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“三反运动”是指新中国成立初期在中国共产党和国家机关内部开展的()的运动。",
+    "option": [
+      "反行贿",
+      "反贪污",
+      "反浪费",
+      "反官僚主义"
+    ],
+    "answer": "BCD",
+    "id": "2127965669487017984",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东在《关于正确处理人民内部矛盾的问题》中指出，社会主义社会存在敌我矛盾和人民内部矛盾两类性质根本不同的矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965671768719360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对于科学文化领域里的矛盾，实行“____、____”的方针，通过自由讨论和科学实践、艺术实践去解决。",
+    "option": "",
+    "answer": "百花齐放，百家争鸣",
+    "id": "1928358277314248704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对于共产党和民主党派的矛盾，实行在坚持社会主义道路和共产党领导的前提下“____、____”的方针。",
+    "option": "",
+    "answer": "长期共存，互相监督",
+    "id": "1798736709253332993",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "关于正确处理人民内部矛盾的方针。毛泽东指出，用____的方法解决人民内部矛盾，这是一个总方针。",
+    "option": "",
+    "answer": "民主",
+    "id": "1928358277217779712",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党解决我国民族问题的基本政策是（）。",
+    "option": [
+      "民族自治",
+      "民族区域自治",
+      "民族平等",
+      "民族团结"
+    ],
+    "answer": "B",
+    "id": "2127965674595680256",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国近代以来历史发展的必然要求，也是民族独立和国家富强的必要条件。",
+    "option": "",
+    "answer": "实现工业化",
+    "id": "1798736709257527297",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平提出了关于整顿工业企业，改善和加强企业管理，实行____等思想",
+    "option": "",
+    "answer": "职工代表大会制",
+    "id": "1798736709257527298",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "在探索过程中，虽然经历了严重曲折，但党在社会主义革命和建设中取得的独创性理论成果和巨大成就，为在新的历史时期开创中国特色社会主义提供了____、____、____。",
+    "option": "",
+    "answer": "宝贵经验，理论准备，物质基础",
+    "id": "1798736709265915904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1957年3月，毛泽东提出，要将我国建设成为“一个具有现代工业、现代农业和____的社会主义国家”。",
+    "option": "",
+    "answer": "现代科学文化",
+    "id": "1798736709261721600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1949年的《共同纲领》起了中华人民共和国临时宪法的作用。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965669654790144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1971年10月25日,第（）联合国大会通过决议，恢复中华人民共和国在联合国的合法席位。",
+    "option": [
+      "22届",
+      "24届",
+      "25届",
+      "26届"
+    ],
+    "answer": "D",
+    "id": "2127965670581731328",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "对于科学文化领域里的矛盾，实行“____、____”的方针，通过自由讨论和科学实践、艺术实践去解决；",
+    "option": "",
+    "answer": "百花齐放，百家争鸣",
+    "id": "1798736709253332992",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1956年9月，党的八大召开，标志着党对中国社会主义建设道路的探索的开始。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965670413959168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "毛泽东提出要把正确处理人民内部矛盾作为国家政治生活的主题。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965671680638976",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现社会主义现代化是一个阶梯式递进、不断发展进步的历史过程，需要不懈努力、接续奋斗。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678311833600",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "增强党性是全面从严治党的根本性任务。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677384892416",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，加强____建设是全面从严治党的长远之策、根本之策。",
+    "option": "",
+    "answer": "党内法规制度",
+    "id": "2127965677124845568",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，____是党的根本组织原则和领导制度，贯彻执行____是全面从严治党的内在要求。",
+    "option": "",
+    "answer": "民主集中制，民主集中制",
+    "id": "2127965676701220864",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "正风肃纪是全面从严治党的有力举措。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677884014592",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会审议通过了《中共中央关于____若干重大问题的决定》。",
+    "option": "",
+    "answer": "持之以恒推进全面从严治党",
+    "id": "2127965676533448704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在新时代的强军目标是建设一支____、____、____的人民军队，把人民军队建设成为世界一流军队。",
+    "option": "",
+    "answer": "听党指挥，能打胜仗，作风优良",
+    "id": "2127965680937467904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1978年12月召开的党的十一届三中全会，重新确立了____的思想路线。",
+    "option": "",
+    "answer": "实事求是",
+    "id": "1798736709274304512",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1982年邓小平在党的十二大开幕词中明确提出：走自己的道路，____。",
+    "option": "",
+    "answer": "建设有中国特色的社会主义",
+    "id": "1798736709274304514",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1978年12月召开的党的十一届三中全会，作出实行____的重大决策。",
+    "option": "",
+    "answer": "改革开放",
+    "id": "1798736709274304513",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“十五五”时期是基本实现社会主义现代化夯实基础、全面发力的关键时期。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678395719680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的十八大以来，中国特色社会主义进入____，这是我国发展新的历史方位。",
+    "option": "",
+    "answer": "新时代",
+    "id": "2127965681503698944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是党永葆青春活力的强大支撑。",
+    "option": "",
+    "answer": "自我革命精神",
+    "id": "2127965681264623616",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "建立最广泛的____，是党克敌制胜的重要法宝，也是党执政兴国的重要法宝。",
+    "option": "",
+    "answer": "统一战线",
+    "id": "2127965681172348928",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势。",
+    "option": "",
+    "answer": "中国共产党的领导",
+    "id": "2127965681671471104",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强制度建设是全面从严治党的长远之策、根本之策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965678055981056",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "持之以恒推进全面从严治党遵循的原则是：坚持服务使命任务，坚持以党的政治建设为统领，坚持全面从严，坚持问题导向，坚持守正创新，坚持以上率下，坚持依规治党。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678223753216",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，全面从严治党关键在____。",
+    "option": "",
+    "answer": "从严治吏",
+    "id": "2127965676793495552",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是在我们党领导的改革开放和社会主义现代化建设的生动实践中形成并不断发展的。",
+    "option": "",
+    "answer": "中国特色社会主义理论体系",
+    "id": "1798736709270110210",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____、和睦、____是中华文明五千多年来一直传承的理念。",
+    "option": "",
+    "answer": "和平，和谐",
+    "id": "2061280726791225344",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，持之以恒推进全面从严治党，必须进一步完善____。",
+    "option": "",
+    "answer": "党和国家监督体系",
+    "id": "2127965677212925952",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是共产党人精神上的“钙”，共产党人如果没有理想信念，精神上就会“缺钙”，就会得“软骨病”",
+    "option": "",
+    "answer": "理想信念",
+    "id": "2127965681017159680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "贯彻执行民主集中制是全面从严治党的内在要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677544275968",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "持之以恒推进全面从严治党，必须进一步完善党和国家监督体系。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677972094976",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平明确指出“应当把____问题提到全人类的高度来认识、要从这个高度去观察问题和解决问题”",
+    "option": "",
+    "answer": "发展",
+    "id": "1798736709265915905",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，是对待马克思主义唯一正确和科学的态度。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965680857776128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“十五五”时期在基本实现社会主义现代化进程中具有承前启后的重要地位。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678479605760",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党为什么能，中国特色社会主义为什么好，归根到底是____，是____。",
+    "option": "",
+    "answer": "马克思主义行，中国化时代化的马克思主义行",
+    "id": "2127965681424007168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，____是全面从严治党的主体。",
+    "option": "",
+    "answer": "党的各级组织",
+    "id": "2127965676873187328",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党关键在民主集中制。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965677636550656",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____、敢于胜利，是党和人民不可战胜的强大精神力量。",
+    "option": "",
+    "answer": "敢于斗争",
+    "id": "2127965681092657152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "民主集中制是党的根本组织原则和领导制度。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677464584192",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，一体推进____是全面从严治党的重要方略和反腐败斗争的基本方针。",
+    "option": "",
+    "answer": "不敢腐不能腐不想腐",
+    "id": "2127965677045153792",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会强调，持之以恒推进全面从严治党是全党的____。",
+    "option": "",
+    "answer": "共同政治责任",
+    "id": "2127965677292617728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强党内法规制度建设是全面从严治党的长远之策、根本之策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678144061440",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "要坚持古为今用、推陈出新，坚持____、____，深入挖掘和阐发中华优秀传统文化的精神内涵。",
+    "option": "",
+    "answer": "创造性转化，创新性发展",
+    "id": "2061280873935798272",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的二十届五中全会提出，____是全面从严治党的根本性任务。",
+    "option": "",
+    "answer": "增强党性",
+    "id": "2127965676621529088",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党关键在从严治吏。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677716242432",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面深化改革总目标是完善和发展____、推进国家治理体系和治理能力现代化。",
+    "option": "",
+    "answer": "中国特色社会主义制度",
+    "id": "2127965681751162880",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实现社会主义初级阶段奋斗目标的根本立足点",
+    "option": [
+      "自力更生",
+      "独立自主",
+      "艰苦奋斗",
+      "艰苦创业"
+    ],
+    "answer": "AD",
+    "id": "2127965680295739392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的各级组织是全面从严治党的主体。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965677804322816",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“一国两制”构想的提出，先是从解决台湾问题开始的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675862360064",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“一个中心、两个基本点”的关系是()",
+    "option": [
+      "经济建设是中心",
+      "改革开放是动力",
+      "四项基本原则是政治保证",
+      "经济建设是目的"
+    ],
+    "answer": "ABC",
+    "id": "2127965675694587904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是强国之路，是我们党和国家发展进步的活力源泉。",
+    "option": "",
+    "answer": "改革开放",
+    "id": "1798736709299470338",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）、（），是邓小平理论的精髓。",
+    "option": [
+      "解放思想",
+      "与时俱进",
+      "实事求是",
+      "求真务实"
+    ],
+    "answer": "AC",
+    "id": "2127965680048275456",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1979年，邓小平提出在改革开放过程中必须坚持的四项基本原则是()。",
+    "option": [
+      "坚持社会主义道路",
+      "坚持人民民主专政",
+      "坚持共产党的领导",
+      "坚持马列主义、毛泽东思想"
+    ],
+    "answer": "ABCD",
+    "id": "2127965676114018304",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“自力更生，____”是实现奋斗目标的根本立足点。",
+    "option": "",
+    "answer": "艰苦创业",
+    "id": "1798736709295276033",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会重新确立的思想路线是（）。",
+    "option": [
+      "解放思想，实事求是",
+      "一切从实际出发",
+      "理论联系实际",
+      "从中国的国情出发"
+    ],
+    "answer": "A",
+    "id": "2127965679809200128",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是国家繁荣富强和民族伟大复兴的基础。",
+    "option": "",
+    "answer": "实现祖国的完全统一",
+    "id": "1798736709312053250",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“任何一个民族、一个国家都要学习别的民族、别的国家的长处，学习人家的先进科学技术。”邓小平的这一席话主要强调了（）。",
+    "option": [
+      "实现民族伟大复兴的重要性",
+      "实行对外开放的重要性",
+      "赶超先进国家的重要性",
+      "进行国有企业改革的重要性"
+    ],
+    "answer": "B",
+    "id": "2127965675526815744",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____，是我们党明确阶段性中心任务、制定路线方针政策的根本依据。",
+    "option": "",
+    "answer": "正确认识党和人民事业所处的历史方位和发展阶段",
+    "id": "1798736709286887424",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十三大报告在总结中共十一届三中全会以来取得的历史成就的基础上，首次比较系统地阐明了（）。",
+    "option": [
+      "有计划的商品经济理论",
+      "社会主义初级阶段理论",
+      "社会主义市场经济理论",
+      "有市场的计划经济理论"
+    ],
+    "answer": "B",
+    "id": "2127965679326855168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在社会主义初级阶段的基本路线中，“以经济建设为中心”回答了社会主义____的问题。",
+    "option": "",
+    "answer": "根本任务",
+    "id": "1928358277406523392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在社会主义初级阶段的基本路线中，“以经济建设为中心，坚持____，坚持____”是实现奋斗目标的基本途径。",
+    "option": "",
+    "answer": "四项基本原则，改革开放",
+    "id": "1928358277360386048",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“____”回答了社会主义的发展动力和外部条件问题。",
+    "option": "",
+    "answer": "坚持改革开放",
+    "id": "1798736709291081730",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是社会发展的最根本的决定性因素，马克思主义始终高度重视生产力的发展。",
+    "option": "",
+    "answer": "生产力",
+    "id": "1798736709303664641",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“两个基本点”分别是什么",
+    "option": [
+      "坚持四项基本原则",
+      "坚持改革开放",
+      "坚持以经济建设为中心",
+      "坚持独立自主"
+    ],
+    "answer": "AB",
+    "id": "2127965680207659008",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会以后，率先进行经济体制改革的是（）。",
+    "option": [
+      "农村",
+      "城市",
+      "沿海地区",
+      "内地"
+    ],
+    "answer": "A",
+    "id": "2127965679565930496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“把马克思主义的普遍真理同我国的具体实际结合起来，走自己的路，建设有中国特色的社会主义”是邓小平在中共十一届三中全会上提出来的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675438735360",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "开放也是改革，____是建设中国特色社会主义的一项基本国策，和改革一起成为新时期最鲜明的特征。",
+    "option": "",
+    "answer": "对外开放",
+    "id": "1798736709312053248",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在社会主义初级阶段的基本路线中，“坚持四项基本原则”回答了解放和发展生产力的____问题。",
+    "option": "",
+    "answer": "政治保证",
+    "id": "1928358277461049344",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是党在改革开放和社会主义现代化建设新时期实现的最根本的拨乱反正。",
+    "option": "",
+    "answer": "以经济建设为中心",
+    "id": "1798736709299470336",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是国家的生命线、人民的幸福线。",
+    "option": "",
+    "answer": "党的基本路线",
+    "id": "1798736709303664640",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平在中共十二大致开幕词时，第一次提出了“建设有中国特色的社会主义”的崭新命题。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965680375431168",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "邓小平著名的南方谈话发表于（）年。",
+    "option": [
+      "1991",
+      "1992",
+      "1993",
+      "1994"
+    ],
+    "answer": "B",
+    "id": "2127965680455122944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____基于对中国国情的准确把握，揭示了当代中国的历史方位，是对马克思主义关于社会主义发展阶段理论的重大发展和重大突破，为建设中国特色社会主义提供了总依据。",
+    "option": "",
+    "answer": "社会主义初级阶段理论",
+    "id": "1798736709286887425",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1978年12月，中共中央召开了党的十一届三中全会，全会的中心议题是讨论（）。",
+    "option": [
+      "全党工作的重点转移到社会主义现代化建设上来",
+      "通过建立社会主义市场经济体制纲领",
+      "拨乱反正",
+      "确立解放思想、实事求是的思想路线"
+    ],
+    "answer": "A",
+    "id": "2127965675942051840",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实践证明，____是当代中国的鲜明标志和活力源泉，是决定中国命运的关键一招，也是实现中华民族伟大复兴的关键一招。",
+    "option": "",
+    "answer": "改革开放",
+    "id": "1798736709312053249",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会以来，以邓小平为主要代表的中国共产党人初步回答的首要的基本理论问题是()。",
+    "option": [
+      "什么是社会主义",
+      "建设什么样的党",
+      "怎样建设社会主义",
+      "怎样建设党"
+    ],
+    "answer": "AC",
+    "id": "2127965679645622272",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1980年5月16日，中共中央、国务院作出《关于广东、福建两省会议纪要》，决定在（）各划出一定范围的区域试办经济特区。",
+    "option": [
+      "深圳、珠海、汕头、福州",
+      "深圳、珠海、海南、厦门",
+      "深圳、珠海、汕头、厦门",
+      "深圳、东莞、厦门、海南"
+    ],
+    "answer": "C",
+    "id": "2127965676285984768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是一个民族最根本的事业，要面向现代化，面向世界，面向未来。",
+    "option": "",
+    "answer": "教育",
+    "id": "1798736709307858944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党第十三次全国代表大会的重要贡献是()",
+    "option": [
+      "分析了当前中国的国情，提出了社会主义初级阶段的理论",
+      "制定了社会主义初级阶段党的基本路线",
+      "提出了社会主义初级阶段经济发展的战略部署",
+      "制定了一部有中国特色的中华人民共和国宪法"
+    ],
+    "answer": "ABC",
+    "id": "2127965679888891904",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在社会主义初级阶段的基本路线中，“领导和团结各族人民”是实现奋斗目标的____和____。",
+    "option": "",
+    "answer": "领导力量，依靠力量",
+    "id": "1928358277599461376",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1978年5月1日，《光明日报》发表了题为（）的特约评论员文章，从根本上、理论上否定了“两个凡是＂的错误方针，揭开了真理标准问题讨论的序幕。",
+    "option": [
+      "“实践是检验真理的唯一标准”",
+      "“一切主观世界的东西都要接受实践的检验”",
+      "“马克思主义的一个最基本的原则”",
+      "“解放思想，实事求是”"
+    ],
+    "answer": "A",
+    "id": "2127965676030132224",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是立国之本，是我们党和国家生存发展的政治基石。",
+    "option": "",
+    "answer": "四项基本原则",
+    "id": "1798736709299470337",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“____”回答了解放和发展生产力的政治保证问题。",
+    "option": "",
+    "answer": "坚持四项基本原则",
+    "id": "1798736709291081729",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会以前，我们党对时代主题的认识可归结为:战争与革命。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965679725314048",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "改革开放与社会主义现代化建设的关系是（）。",
+    "option": [
+      "改革开放是社会主义现代化建设的目的",
+      "改革开放是社会主义现代化建设的动力",
+      "社会主义现代化建设是改革开放的前提",
+      "改革开放保证了现代化建设的方向"
+    ],
+    "answer": "B",
+    "id": "2127965680534814720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在社会主义初级阶段的基本路线中，“坚持改革开放”回答了社会主义的____和____问题。",
+    "option": "",
+    "answer": "发展动力，外部条件",
+    "id": "1928358277507186688",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十一届三中全会的中心议题是讨论把全党工作的重点转移到社会主义现代化建设上来。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965679486238720",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“一国两制”的基础是“一个中国”，表现在()。",
+    "option": [
+      "世界上只有一个中国",
+      "台湾、香港、澳门都是中国不可分割的组成部分",
+      "中国的中央政府在北京",
+      "台湾有自己的军队"
+    ],
+    "answer": "ABC",
+    "id": "2127965675774279680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是社会主义社会发展的直接动力。",
+    "option": "",
+    "answer": "改革",
+    "id": "1798736709307858945",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党在社会主义初级阶段的基本路线中，“____，____”是实现奋斗目标的根本立足点。",
+    "option": "",
+    "answer": "自力更生，艰苦创业",
+    "id": "1928358277553324032",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“____”是邓小平在坚持四项基本原则的基础上，从中国的实际出发提出的实现祖国和平统一的伟大构想。",
+    "option": "",
+    "answer": "一国两制",
+    "id": "1798736709316247552",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1979年4月5日至28日,中共中央召开工作会议，主要讨论经济调整问题。会议通过了中央提出的调整国民经济的八字方针，即（）。",
+    "option": [
+      "调整、巩固、充实、提高",
+      "调整、改革、充实、提高",
+      "调整、改革、整顿、提高",
+      "调整、改革、整顿、发展"
+    ],
+    "answer": "C",
+    "id": "2127965676193710080",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“____”回答了社会主义的根本任务问题。",
+    "option": "",
+    "answer": "以经济建设为中心",
+    "id": "1798736709291081728",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1986年，科学家王大珩、王涂昌、陈芳允等上书中共中央，提出发展高科技的建议。这一建议后来被称为著名的（）。",
+    "option": [
+      "星火计划",
+      "菜篮子工程",
+      "\"863\"计划",
+      "\"985\"计划"
+    ],
+    "answer": "C",
+    "id": "2127965676361482240",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强____，是发展先进文化的重要内容和中心环节。",
+    "option": "",
+    "answer": "社会主义思想道德建设",
+    "id": "1798736709328830464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国特色社会主义文化“三个面向”是指什么()",
+    "option": [
+      "面向现代化",
+      "面向世界",
+      "面向未来",
+      "面向国际"
+    ],
+    "answer": "ABC",
+    "id": "2127965679968583680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1989年12月,中共中央发出《关于坚持和完善中国共产党领导的多党合作和政治协商制度的意见》指出:中国共产党同各民主党派合作的基本方针是()。",
+    "option": [
+      "长期共存",
+      "互相监督",
+      "肝胆相照",
+      "荣辱与共"
+    ],
+    "answer": "ABCD",
+    "id": "2127965676453756928",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "歌曲“我们唱着东方红，当家作主站起来，我们讲着春天的故事，改革开放富起来”中，带领中国人民”站起来”和“富起来”的伟大领袖分别是（）。",
+    "option": [
+      "毛泽东、周恩来",
+      "毛泽东、邓小平",
+      "周恩来、邓小平",
+      "江泽民、胡锦涛"
+    ],
+    "answer": "B",
+    "id": "2127965680614506496",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持中国共产党的领导，核心是坚持党的____。",
+    "option": "",
+    "answer": "先进性",
+    "id": "1798736709337219073",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是生产力中最活跃的因素。",
+    "option": "",
+    "answer": "人",
+    "id": "1798736709320441856",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是经济工作和其他一切工作的生命线，是我们党和社会主义国家的重要政治优势。",
+    "option": "",
+    "answer": "思想政治工作",
+    "id": "1798736709328830465",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "发展先进文化，必须坚持____在意识形态领域的指导地位",
+    "option": "",
+    "answer": "马克思主义",
+    "id": "1798736709324636161",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "“三个代表”重要思想的提出，是我们党在自身建设问题上的一个重大理论突破。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965675606507520",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十五大载入史册的标志是（）。",
+    "option": [
+      "在理论认识上突破姓“资＂姓“社”和姓“公”姓“私”的束缚",
+      "提出社会主义初级阶段的基本纲领",
+      "高举邓小平理论的伟大旗帜",
+      "制定跨世纪的宏伟蓝图"
+    ],
+    "answer": "C",
+    "id": "2127965679406546944",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进党的建设新的伟大工程，重点是加强党的____。",
+    "option": "",
+    "answer": "执政能力建设",
+    "id": "1798736709341413376",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "建设____，发展社会主义民主政治，是社会主义现代化建设的重要目标。",
+    "option": "",
+    "answer": "社会主义政治文明",
+    "id": "1798736709337219072",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "发展____，是实现社会主义现代化的战略任务。",
+    "option": "",
+    "answer": "先进文化",
+    "id": "1798736709324636160",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____问题是改革开放面临的重要问题。",
+    "option": "",
+    "answer": "经济体制",
+    "id": "1798736709333024770",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是我们党一贯坚持的根本组织制度和领导制度。",
+    "option": "",
+    "answer": "民主集中制",
+    "id": "1798736709341413377",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是发展先进文化极为重要的任务。",
+    "option": "",
+    "answer": "弘扬民族精神",
+    "id": "1798736709324636162",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的____是党的全部工作和战斗力的基础。",
+    "option": "",
+    "answer": "基层组织",
+    "id": "1798736709341413378",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六大提出，我们一定要坚持党要管党、从严治党的方针，进一步解决提高()这两大历史性课题。",
+    "option": [
+      "党的领导水平和执政水平",
+      "拒腐防变和抵御风险能力",
+      "理论水平和业务素质",
+      "依法行政和执政为民"
+    ],
+    "answer": "AB",
+    "id": "2127965678647377920",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持科学发展观，就不能强调以经济建设为中心，强调以经济建设为中心，就很难坚持科学发展，很难做到科学、全面、可持续发展。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127965680778084352",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是社会主义的生命，是我们党始终高扬的光辉旗帜。",
+    "option": "",
+    "answer": "人民民主",
+    "id": "1798736709358190592",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六届三中全会明确提出的科学发展观，是指()。",
+    "option": [
+      "树立全面的发展观",
+      "坚持以人为本，促进经济社会和人的全面发展",
+      "树立协调的发展观",
+      "树立可持续的发展观"
+    ],
+    "answer": "ABCD",
+    "id": "2127965678731264000",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是兴国之魂。",
+    "option": "",
+    "answer": "社会主义核心价值体系",
+    "id": "1798736709366579200",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六届三中全会以邓小平理论和“三个代表”重要思想为指导，提出了（）的科学发展观。",
+    "option": [
+      "统筹经济社会发展",
+      "以人为本、全面协调可持续发展",
+      "以经济建设为中心",
+      "人与社会和谐发展"
+    ],
+    "answer": "B",
+    "id": "2127965678810955776",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六届三中全会以邓小平理论和“三个代表”重要思想为指导，提出了以人为本、全面协调可持续发展的科学发展观。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678903230464",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是加快转变经济发展方式的关键。",
+    "option": "",
+    "answer": "全面深化经济体制改革",
+    "id": "1798736709353996290",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大报告指出，我们党召开具有重大历史意义的十一届三中全会，开启了改革开放历史新时期。新时期最显著的成就是（）。",
+    "option": [
+      "改革开放",
+      "快速发展",
+      "与时俱进",
+      "社会和谐"
+    ],
+    "answer": "B",
+    "id": "2127965679062614016",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____、____、____、____、____、____，是构建社会主义和谐社会的总要求。",
+    "option": "",
+    "answer": "民主法治，公平正义，诚信友爱，充满活力，安定有序，人与自然和谐相处",
+    "id": "1798736709362384896",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "____是经济社会发展中最活跃、最具革命性的因素，是先进生产力的集中体现和主要标志。",
+    "option": "",
+    "answer": "科学技术",
+    "id": "1798736709345607682",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大指出，国家发展战略的核心、提高综合国力的关键是提高自主创新能力，建设创新型国家。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965679238774784",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "坚持科学发展，必须加快转变____。",
+    "option": "",
+    "answer": "经济发展方式",
+    "id": "1798736709345607681",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "构建社会主义和谐社会的重点是解决社会矛盾。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965680698392576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大报告指出，科学发展、社会和谐是发展中国特色社会主义的基本要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678982922240",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "（）、（）、（）、（）是科学发展观最鲜明的精神实质。",
+    "option": [
+      "解放思想",
+      "",
+      "实事求是与时俱进",
+      "求真务实"
+    ],
+    "answer": "ABCD",
+    "id": "2127965680127967232",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "multipleChoice",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "实施____，是转变经济发展方式的重大战略决策。",
+    "option": "",
+    "answer": "创新驱动发展战略",
+    "id": "1798736709366579201",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "科学发展观最鲜明的精神实质是____、____、____、____、。",
+    "option": "",
+    "answer": "解放思想，实事求是，与时俱进，求真务实",
+    "id": "1798736709362384897",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "社会主义民主政治的本质和核心是____。",
+    "option": "",
+    "answer": "人民当家作主",
+    "id": "1798736709358190593",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "fillingBlank",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十六大关于我国进入和建设小康社会的判断，是根据我国现代化建设的客观进程和社会经济发展阶段性变化的实际作出的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127965678567686144",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中共十七大关于党章（修正案）决议，第一次将（）写入党章。",
+    "option": [
+      "科学发展观",
+      "“三个代表”重要思想",
+      "全面建设小康社会",
+      "中国特色社会主义理论体系"
+    ],
+    "answer": "A",
+    "id": "2127965679154888704",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "MaoIntro",
+    "type": "singleChoice",
+    "collectedAt": "2026-12-21"
   }
 ]
