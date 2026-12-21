@@ -1618,5 +1618,313 @@
     "collectedAt": "2026-06-01",
     "appearCount": 246,
     "type": "rightWrong"
+  },
+  {
+    "questionStem": "马克思主义必须中国化才能落地生根、本土化才能深入人心。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967151988932608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "中国共产党的最早组织是在上海建立的。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967151850520576",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1915年9月，陈独秀在上海创办《青年杂志》​，后改名《新青年》​，新文化运动由此发端。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152349642752",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1920年3月，李大钊在北京大学组织成立马克思学说研究会，这是中国最早的学习和研究马克思主义的团体。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152517414912",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的七大指出毛泽东思想是“中国化的马克思主义”。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152081207296",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "新文化运动是以社会主义为救国方案。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127967152433528832",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "推进马克思主义中国化时代化，是马克思主义理论本身发展的内在要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152169287680",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1927年11月，湘赣边界第一个红色政权——茶陵县工农兵政府成立。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152764878848",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "马克思主义要在中国发挥指导作用，就必须中国化时代化。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152265756672",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "大革命的失败，从客观方面说，这时党还处在幼年时期，缺乏应对复杂环境的政治经验，还不善于将马克思主义基本原理同中国革命具体实际结合起来。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127967152680992768",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "1920年8月，​《共产党宣言》中文全译本出版，成为马克思主义在中国传播史上的一件大事。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967152597106688",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党关键在民主集中制。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127967155306627072",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强制度建设是全面从严治党的长远之策、根本之策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "错误",
+    "id": "2127967155726057472",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "党的各级组织是全面从严治党的主体。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155474399232",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "民主集中制是党的根本组织原则和领导制度。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155134660608",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "增强党性是全面从严治党的根本性任务。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155050774528",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "全面从严治党关键在从严治吏。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155390513152",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "加强党内法规制度建设是全面从严治党的长远之策、根本之策。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155809943552",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "持之以恒推进全面从严治党，必须进一步完善党和国家监督体系。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155642171392",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "持之以恒推进全面从严治党遵循的原则是：坚持服务使命任务，坚持以党的政治建设为统领，坚持全面从严，坚持问题导向，坚持守正创新，坚持以上率下，坚持依规治党。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155893829632",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "正风肃纪是全面从严治党的有力举措。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155558285312",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
+  },
+  {
+    "questionStem": "贯彻执行民主集中制是全面从严治党的内在要求。",
+    "option": [
+      "正确",
+      "错误"
+    ],
+    "answer": "正确",
+    "id": "2127967155218546688",
+    "likeFlag": false,
+    "markFlag": false,
+    "abbreviationSubject": "CCPH",
+    "type": "rightWrong",
+    "collectedAt": "2026-12-21"
   }
 ]
